@@ -4,11 +4,11 @@ name: Oil price (Brent)
 domain: markets
 order: 20
 measures: Global benchmark crude price per barrel.
-value: Below $89 (Nov 24)
-asOf: '2026-11-24'
-trend: down
+value: ≈$91.50 (Nov 30)
+asOf: '2026-11-30'
+trend: up
 leans: neutral
-note: Fell below $89 on Nov 24, the lowest since late August, as Trump put off new strikes on Iran. Hormuz is still mostly shut; Kpler put flows at about 9.5M barrels a day in mid-November. Secondary source.
+note: Rose to about $91.50 on Nov 30 after its first weekly gain of November, as Iran said three tankers hit mines near Hormuz. It is still down about 13% on the month. Secondary source.
 watch: Above $130 for weeks points to Fracture or Hangover. Below $80 eases inflation.
 cadence: Daily
 source: Trading Economics (market news)

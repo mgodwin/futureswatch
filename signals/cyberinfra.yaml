@@ -4,12 +4,12 @@ name: AI attacks on infrastructure
 domain: ai
 order: 39
 measures: Confirmed attacks on critical infrastructure that used AI-built tools or AI agents.
-value: AI tool behind 10-day EU Commission outage
-asOf: '2026-11-19'
+value: Swiss confirm 4 successful AI-agent attacks
+asOf: '2026-11-24'
 trend: up
 leans: neutral
-note: Attackers using the ARTEX AI framework knocked the European Commission's payroll, leave and medical claims systems offline for over 10 days. No damage figure was given, and the FBI counts 1,600+ exposed ARTEX consoles.
+note: Switzerland's cyber office confirmed five attacks run by AI agents, four of them successful, including two on critical infrastructure operators, with no major disruption. The EU Commission outage from the ARTEX tool came first.
 watch: A confirmed AI-driven attack with $1B+ in damage or a multi-day outage means a Major incident. Months without new alerts ease it.
 cadence: As reported
-source: The Register
-url: https://www.theregister.com/cyber-crime/2026/11/19/european-commission-scrambles-to-contain-ai-assisted-cyberattack/5311103
+source: The Hacker News
+url: https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html

@@ -119,8 +119,8 @@
   why: September prices rose 2.1% from a year earlier, behind 3.7% inflation, a 16th month of real declines.
   url: https://calculatedrisk.substack.com/p/case-shiller-national-house-price-3e2
 - id: 2026-10-12-update
-  date: '2026-11-30'
-  when: Nov 30
+  date: '2026-12-07'
+  when: Dec 7
   event: Next Futures Watch update
   why: Weekly re-check of every signal and the odds.
   url: null
@@ -130,12 +130,24 @@
   event: November jobs report
   why: The last jobs data before the Fed decides on a December hike.
   url: https://www.bls.gov/schedule/news_release/empsit.htm
+- id: 2026-12-04-arcprize
+  date: '2026-12-04'
+  when: Dec 4
+  event: ARC Prize 2026 results
+  why: Final ARC-AGI-3 standings, a check on how fast reasoning benchmarks fall.
+  url: https://arcprize.org/leaderboard
 - id: 2026-12-09-fomc
   date: '2026-12-09'
   when: Dec 8–9
   event: Fed rate decision
-  why: Markets price about 94% for a hike; resolves the Fed-hike check.
+  why: Markets price about 95% for a hike; resolves the Fed-hike check.
   url: https://predictionmarketspicks.com/tools/fed-rate-tracker/december-2026
+- id: 2026-12-09-pjm
+  date: '2026-12-09'
+  when: Dec 9–15
+  event: PJM capacity auction for 2029/30
+  why: A third straight shortfall would mean data centers keep outrunning grid supply.
+  url: https://www.utilitydive.com/news/ratepayer-advocates-pjm-market-monitor-capacity-auction/875165/
 - id: 2026-12-10-cpi
   date: '2026-12-10'
   when: Dec 10

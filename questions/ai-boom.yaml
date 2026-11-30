@@ -11,14 +11,14 @@ outcomes:
   label: Sustained build-out
   says: No, AI spending keeps climbing
   prob: 29
-  prevProb: 30
+  prevProb: 29
   desc: Capex keeps rising through 2029; dips are brief.
   ifThen: Chip, power and data-center businesses keep booming, and AI adoption accelerates.
 - key: correction
   label: Sharp correction, then recovery
   says: AI stocks crash 35% or more, then recover
   prob: 46
-  prevProb: 45
+  prevProb: 46
   desc: AI-heavy stocks fall 35% or more from their peak and/or hyperscalers cut capex, then recover.
   ifThen: A rough year for tech jobs and portfolios, then the build-out resumes.
 - key: bust

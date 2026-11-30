@@ -1,0 +1,89 @@
+date: '2026-11-30'
+week: 8
+headline: Markets lift 2027 recession odds to 26% and Metaculus pushes its AGI date back, so Hangover gains a point and Steady Climb and Takeoff tie at 27%.
+summary: This update covers Nov 24 to 30. Kalshi's 2027 recession odds jumped five points despite strong Q3 growth, moving recession and Hangover odds up, and Metaculus pushed its AGI median back nine months, trimming transformative AI to 33%. Steady Climb and Takeoff now tie at 27%.
+changes:
+- target: 'Recession: No recession'
+  from: 51
+  to: 49
+  why: Kalshi's 2027 recession odds rose to 26% from 21%, a cited market move, though Q3 growth was revised up to 4.3%.
+  url: https://kalshi.com/economics/recession-odds
+- target: 'Recession: Mild recession'
+  from: 33
+  to: 35
+  why: Same Kalshi move; strong GDP and low jobless claims argue against a severe path, so the points go to a mild one.
+  url: https://kalshi.com/economics/recession-odds
+- target: 'AI capability: Transformative'
+  from: 34
+  to: 33
+  why: Metaculus moved its AGI median to Nov 2031 from Feb 2031; METR's faster task horizons pull the other way, so one point.
+  url: https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/
+- target: 'AI capability: Jagged'
+  from: 58
+  to: 59
+  why: Same Metaculus shift; one point.
+  url: https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/
+- target: 'AI cyber: Contained'
+  from: 54
+  to: 53
+  why: Switzerland confirmed four successful AI-agent attacks, two on critical infrastructure, but with no major disruption and no market move, so one point.
+  url: https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html
+- target: 'AI cyber: Major incident'
+  from: 38
+  to: 39
+  why: Same Swiss report; it does not cross the $1B or multi-day outage mark, so one point.
+  url: https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html
+- target: 'World: Steady Climb'
+  from: 28
+  to: 27
+  why: Higher market recession odds shift a point to Hangover; strong Q3 growth keeps the drop to one point.
+  url: https://kalshi.com/economics/recession-odds
+- target: 'World: Hangover'
+  from: 24
+  to: 25
+  why: Recession odds rose two points on a cited market move and CoreWeave bonds neared 19%; one point.
+  url: https://www.basisreport.com/news/crwv-coreweave-insiders-sell-bond-yields-19-percent
+- target: 'Check: The Fed raises rates again by Dec 31'
+  from: 94
+  to: 95
+  why: Kalshi now prices about 95% for a December hike.
+  url: https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec
+- target: 'Check: The Fed hikes at its January meeting'
+  from: 54
+  to: 55
+  why: Kalshi prices about 55% for a January hike.
+  url: https://www.frenzycap.com/predictions/kalshi/KXFEDDECISION-27JAN-H25
+- target: 'Check: NASA ranks 2026 the warmest year'
+  from: 92
+  to: 95
+  why: Polymarket rose to about 95% that 2026 ranks first.
+  url: https://polymarket.com/event/where-will-2026-rank-among-the-hottest-years-on-record
+- target: 'Check: Google has the top model on LMArena'
+  from: 80
+  to: 78
+  why: Polymarket cut Google to about 78%; Anthropic is at 16% and OpenAI 3%.
+  url: https://www.frenzycap.com/predictions/event/polymarket/which-company-has-best-ai-model-end-of-2026
+- target: 'Check: Russia and Ukraine agree a ceasefire by Mar 31'
+  from: 29
+  to: 26
+  why: Polymarket fell to about 26% as no new talks were scheduled, despite Zelensky offering a front-line ceasefire.
+  url: https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by
+news:
+- text: Kalshi's odds of a US recession in 2027 rose to 26% from 21%, even as Q3 growth was revised up to 4.3%.
+  date: '2026-11-30'
+  url: https://stockanalysis.com/news/us-gdp-revised-up-q3-2026/
+- text: Metaculus forecasters moved their median for general AI to November 2031, nine months later than in October.
+  date: '2026-11-30'
+  url: https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/
+- text: METR's new task suite puts frontier AI at up to 27 hours of autonomous work, doubling about every 110 days.
+  date: '2026-11-20'
+  url: https://www.unite.ai/metr-finds-ai-time-horizons-doubling-as-research-judgment-lags/
+- text: Switzerland confirmed five cyberattacks run by AI agents, four successful, two on critical infrastructure.
+  date: '2026-11-27'
+  url: https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html
+- text: Zelensky said Ukraine is ready for a ceasefire along the front line; the Kremlin has set no date for new talks.
+  date: '2026-11-30'
+  url: https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise
+- text: Iran said three tankers hit mines near Hormuz, and Brent rose back above $91.
+  date: '2026-11-30'
+  url: https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says
