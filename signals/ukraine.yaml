@@ -4,12 +4,12 @@ name: Russia–Ukraine war
 domain: world
 order: 29
 measures: Front-line momentum and the state of peace talks.
-value: Abu Dhabi talks yield swap, no ceasefire
-asOf: '2026-11-17'
+value: Zelensky offers front-line ceasefire; no date for talks
+asOf: '2026-11-30'
 trend: flat
 leans: neutral
-note: Three-way talks on Nov 10–11 agreed a prisoner exchange but no ceasefire, and no next round is set. Long-range strikes escalated. Polymarket gives about 10% for a ceasefire by year-end.
+note: Zelensky said Ukraine is ready for a ceasefire along the current front line, calling it a big compromise. The Kremlin expects another round before year-end but has set no date. Polymarket gives 9% by year-end.
 watch: Talks resuming or a ceasefire points to a durable deal. Russian gains above 500 km² a month, or NATO casualties, point to escalation.
 cadence: Daily
-source: Al Jazeera; Polymarket
-url: https://www.aljazeera.com/news/2026/11/17/ukraine-holds-peace-talks-with-us-europe-as-conflict-escalates
+source: Meduza; Polymarket
+url: https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise

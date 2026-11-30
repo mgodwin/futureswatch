@@ -5,10 +5,10 @@ domain: markets
 order: 18
 measures: The Fed's policy rate and consumer price inflation.
 value: 3.75–4.00% · CPI 3.7%
-asOf: '2026-11-24'
+asOf: '2026-11-30'
 trend: up
 leans: hangover
-note: No new inflation data this week; September CPI was 3.7% and October rose 0.4% on the month. Kalshi prices about 94% for a December hike, down slightly from 96%, and 54% for another in January.
+note: No new CPI this week, but the economy grew at a revised 4.3% pace in Q3. Kalshi prices about 95% for a December hike and 55% for another in January.
 watch: More hikes, or core inflation above 3%, point to Hangover. Cuts with inflation under 3% ease it.
 cadence: Monthly CPI; Fed every six weeks or so
 source: BLS; Kalshi

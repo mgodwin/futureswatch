@@ -1,16 +1,16 @@
 title: Futures Watch 2030
 repo: mgodwin/futureswatch
 horizon: '2029-12-31'
-week: 7
-updatedAt: '2026-11-24'
-nextUpdate: '2026-11-30'
-headline: A wild week for AI stocks and an AI-run hack of the EU Commission nudge a few AI odds, while every world holds and Steady Climb stays most likely at 28%.
+week: 8
+updatedAt: '2026-11-30'
+nextUpdate: '2026-12-07'
+headline: Markets lift 2027 recession odds to 26% and Metaculus pushes its AGI date back, so Hangover gains a point and Steady Climb and Takeoff tie at 27%.
 thisWeek:
-- 'This short update covers the five days since Nov 19, after the Nov 23 run was skipped. Every world held: Steady Climb is still most likely at 28%, then Takeoff at 27%, Hangover at 24% and Fracture at 21%. Black Mirror and Cyberpunk stay tied as the likeliest sci-fi futures at 29% each.'
-- AI stocks had their roughest week of the boom. The Nasdaq fell 5.3% on Nov 20 and Nvidia 14% amid an SEC review of its accounting, then the Nasdaq jumped 6.5% on Nov 23 when Nvidia rehired Jensen Huang. A crash-and-recover path edged up to 46%; bust and recession odds held, and Kalshi's 2027 recession odds slipped to 21%.
-- An attack using the ARTEX AI hacking framework kept European Commission staff systems down for over 10 days, and more than two dozen OpenAI and Anthropic insiders said their unreleased models are hard to control. Major AI-cyber odds rose to 38%, emergency brakes to 19% and a lab slowdown to 32%, one point each, since no market moved.
-- 'No question changed its leading outcome or focus band. Most likely 2030 now covers the four newest questions: US debt holds calmly, no major power tests a nuclear weapon, the 2028 handover goes normally and tariffs stay high without hardening blocs. No checks resolved, so the running Brier score stays 0.07 over four checks; the January Fed hike check fell to 54%.'
-- 'Next week: the November jobs report on Dec 4 and the Fed on Dec 9, where a hike is priced near 94%. Also watch whether Iran talks restart under Trump''s early-2027 deadline and whether AI stocks hold their rebound.'
+- This update covers the six days since Nov 24. Hangover gains a point to 25%, and Steady Climb slips to 27%, tying Takeoff. Fracture holds at 21%. Black Mirror and Cyberpunk stay tied as the likeliest sci-fi futures at 29% each.
+- Kalshi's odds of a 2027 recession jumped to 26% from 21%, even though Q3 growth was revised up to 4.3% and jobless claims fell to a year low of 189,000. That cited market move took no-recession odds down to 49% and mild-recession odds up to 35%. CoreWeave's bonds neared a 19% yield.
+- In AI, Metaculus pushed its AGI median back nine months to November 2031, while METR's new task suite measured frontier models at up to 27 hours of autonomous work. Transformative AI slipped a point to 33%. Switzerland confirmed four successful AI-agent attacks, two on critical infrastructure, so major AI-cyber odds rose a point to 39%.
+- No question changed its leading outcome or focus band, so Most likely 2030 is unchanged. No checks resolved, and the running Brier score stays 0.07 over four checks. Ukraine ceasefire odds by March fell to 26% on Polymarket, and NASA's 2026 record-year check rose to 95%. No contributor proposals were pending.
+- 'Next week: the November jobs report on Dec 4, ARC Prize results the same day, and the Fed on Dec 9, where a hike is priced near 95%. Also watch PJM''s capacity auction from Dec 9 and whether Iran''s offer to reopen Hormuz goes anywhere.'
 scorecard:
 - brier: 0.203
   forecast: 55

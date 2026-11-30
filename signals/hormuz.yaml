@@ -4,12 +4,12 @@ name: Strait of Hormuz
 domain: world
 order: 30
 measures: Whether the Gulf's oil shipping lane is open, the main channel from the Iran war to world prices.
-value: Closed; tankers hit; deal deadline early 2027
-asOf: '2026-11-23'
+value: Closed; tankers hit by mines; deal deadline early 2027
+asOf: '2026-11-30'
 trend: flat
 leans: fracture
-note: Iran still controls traffic and tankers were hit on Nov 20 and 21. Trump said he wants a permanent deal and gave Iran until early 2027, holding off strikes, while Treasury added sanctions.
+note: Iran said three tankers hit naval mines on Nov 29. Foreign Minister Araghchi said a two-day plan to reopen the strait is still on the table, but talks with Washington have stalled.
 watch: Attacks on shipping or Gulf states point to Fracture. Transits reopening ease oil and inflation.
 cadence: Daily
-source: Alhurra; CBS News
-url: https://alhurra.com/en/57025
+source: Al Jazeera
+url: https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says
