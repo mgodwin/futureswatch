@@ -5,19 +5,19 @@ short: US grid stress from data-center demand by the end of 2029.
 domain: energy
 area: tech
 order: 7
-read: During July's record peak, PJM came within one step of cutting power to large loads, and the 2028/29 capacity shortfall says the squeeze is structural.
+read: During July's record peak, PJM came within one step of cutting power to large loads, and the 2028/29 capacity shortfall says the squeeze is structural. Congress passed a permitting overhaul on Dec 1 that speeds transmission and makes data centers pay for their own power.
 outcomes:
 - key: keepsup
   label: Grid keeps up
   says: Yes, with modest price rises
-  prob: 30
+  prob: 31
   prevProb: 30
   desc: No forced cuts to large loads; prices rise modestly.
   ifThen: Gas, solar, batteries and restarts fill the gap, and AI growth isn't power-limited.
 - key: strained
   label: Strained
   says: Strained, with emergency cutoffs to data centers
-  prob: 45
+  prob: 44
   prevProb: 45
   desc: At least one grid operator actually cuts power to data centers in an emergency, and prices spike in hot spots.
   ifThen: Higher bills in places like the PJM region and Texas, and local pushback against data centers.
@@ -49,6 +49,10 @@ anchors:
   what: Residential prices rise 5.2% in 2026 to 18.2 cents per kWh.
   date: 2026-10
   url: https://www.eia.gov/outlooks/steo/report/elec_coal_renew.php
+- who: US Congress (via Fortune)
+  what: Passed a permitting overhaul on Dec 1 that speeds transmission reviews and makes data centers pay for their own power; Trump has pledged to sign it.
+  date: 2026-12
+  url: https://fortune.com/2026/12/01/congress-approves-baaja-milestone-legislation-super-charge-data-centers-renewables-fossil-fuels/
 signals:
 - pjm
 - elecprice

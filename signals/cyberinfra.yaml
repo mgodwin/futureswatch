@@ -4,12 +4,12 @@ name: AI attacks on infrastructure
 domain: ai
 order: 39
 measures: Confirmed attacks on critical infrastructure that used AI-built tools or AI agents.
-value: Swiss confirm 4 successful AI-agent attacks
-asOf: '2026-11-24'
+value: FBI warns of AI attacks on infrastructure
+asOf: '2026-12-05'
 trend: up
 leans: neutral
-note: Switzerland's cyber office confirmed five attacks run by AI agents, four of them successful, including two on critical infrastructure operators, with no major disruption. The EU Commission outage from the ARTEX tool came first.
+note: The FBI warned that hackers are using autonomous AI tools such as ARTEX against government, police and infrastructure targets worldwide. It named no victims and no damage figures.
 watch: A confirmed AI-driven attack with $1B+ in damage or a multi-day outage means a Major incident. Months without new alerts ease it.
 cadence: As reported
 source: The Hacker News
-url: https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html
+url: https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html

@@ -1,0 +1,99 @@
+date: '2026-12-07'
+week: 9
+headline: Anthropic pauses its next training run and Nvidia delays its filing, nudging six questions a point each while every world holds and Steady Climb and Takeoff stay tied at 27%.
+summary: This update covers Nov 30 to Dec 7. Anthropic paused its next frontier training run and OpenAI floated capability ceilings, AI stocks fell after Nvidia delayed its quarterly filing, and November ran above 2°C for the first time. Six questions moved a point each on judgment; recession odds held at 26%, so no world moved.
+changes:
+- target: 'AI race: Racing continues'
+  from: 55
+  to: 54
+  why: Anthropic paused its next pretraining run for at least six weeks; no market moved and no lab joined, so one point.
+  url: https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/
+- target: 'AI race: Labs pace themselves'
+  from: 32
+  to: 33
+  why: Anthropic paused alone and OpenAI proposed capability ceilings, short of a six-month multi-lab deal; one point.
+  url: https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/
+- target: 'AI boom: Sustained build-out'
+  from: 29
+  to: 28
+  why: Nvidia delayed its 10-Q over control weaknesses and OpenAI's revenue was reported flat near $50B; no cited market moved, so one point.
+  url: https://casrai.org/news/nvidia-12b-25-late-10-q-material-weaknesses-huang-probe-taiwan-shipments-2026
+- target: 'AI boom: Sharp correction, then recovery'
+  from: 46
+  to: 47
+  why: Same news; recession odds held, so the point goes to a correction rather than a bust.
+  url: https://casrai.org/news/nvidia-12b-25-late-10-q-material-weaknesses-huang-probe-taiwan-shipments-2026
+- target: 'Gulf war: Settled'
+  from: 46
+  to: 45
+  why: Trump said the US no longer needs a deal with Iran and mediation stalled; no market or threshold, so one point.
+  url: https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war
+- target: 'Gulf war: Simmering'
+  from: 38
+  to: 39
+  why: Qatar's prime minister called daily attacks on ships a new normal; the war has not spread, so the point goes here.
+  url: https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war
+- target: 'Climate: 1.5–1.6°C'
+  from: 71
+  to: 70
+  why: November hit 2.05°C, the first month above 2°C; the 1.6°C watch line is not crossed, so one point.
+  url: https://casrai.org/news/copernicus-november-2026-record-global-temperature-above-2c-el-nino
+- target: 'Climate: Above 1.6°C'
+  from: 18
+  to: 19
+  why: Same record month, as a record El Niño builds toward 2027.
+  url: https://casrai.org/news/copernicus-november-2026-record-global-temperature-above-2c-el-nino
+- target: 'Power grid: Grid keeps up'
+  from: 30
+  to: 31
+  why: Congress passed a permitting overhaul that speeds transmission and makes data centers pay for their power; one point.
+  url: https://fortune.com/2026/12/01/congress-approves-baaja-milestone-legislation-super-charge-data-centers-renewables-fossil-fuels/
+- target: 'Power grid: Strained'
+  from: 45
+  to: 44
+  why: Same law; the PJM shortfall still stands, so one point.
+  url: https://fortune.com/2026/12/01/congress-approves-baaja-milestone-legislation-super-charge-data-centers-renewables-fossil-fuels/
+- target: 'Trade blocs: Rolled back'
+  from: 30
+  to: 29
+  why: Yale Budget Lab puts tariffs at 11.2%, up from 10.9%, and proposed Section 301 tariffs would lift them to 13.9%; one point.
+  url: https://www.edwardconard.com/macro-roundup/the-state-of-u-s-tariffs-november-25-2026/
+- target: 'Trade blocs: Stays high'
+  from: 55
+  to: 56
+  why: Same estimate; no sign of blocs forming, so the point goes here.
+  url: https://www.edwardconard.com/macro-roundup/the-state-of-u-s-tariffs-november-25-2026/
+- target: 'Check: The Fed raises rates again by Dec 31'
+  from: 95
+  to: 98
+  why: Kalshi now prices about 98% for a December hike.
+  url: https://kalshi.com/economics/fed-rate-odds
+- target: 'Check: Google has the top model on LMArena'
+  from: 78
+  to: 84
+  why: Polymarket rose to about 84% for Google; Anthropic is at 12% and OpenAI 3%.
+  url: https://www.frenzycap.com/predictions/event/polymarket/which-company-has-best-ai-model-end-of-2026
+- target: 'Check: Russia and Ukraine agree a ceasefire by Mar 31'
+  from: 26
+  to: 21
+  why: Polymarket fell to about 21% as the Kremlin said no new talks are agreed before New Year.
+  url: https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by
+news:
+- text: Anthropic delayed pretraining of its next frontier model at least six weeks and moved 100+ staff to safety; OpenAI proposed capability ceilings.
+  date: '2026-11-30'
+  url: https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/
+- text: Payrolls slipped 6,000 in November, but unemployment dipped to 4.0% and jobless claims hit their lowest since 1969.
+  date: '2026-12-04'
+  url: https://www.bls.gov/news.release/empsit.nr0.htm
+- text: Nvidia delayed its quarterly filing citing internal-control weaknesses; its shares fell 7.8% and the Nasdaq 2.4%.
+  date: '2026-12-04'
+  url: https://casrai.org/news/nvidia-12b-25-late-10-q-material-weaknesses-huang-probe-taiwan-shipments-2026
+- text: AI labs and US agencies urged a faster move to post-quantum encryption after AI found flaws in some systems in use; RSA was not broken.
+  date: '2026-12-04'
+  url: https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know
+- text: Copernicus data put November 2.05°C above preindustrial, the first month ever above 2°C.
+  date: '2026-12-02'
+  url: https://casrai.org/news/copernicus-november-2026-record-global-temperature-above-2c-el-nino
+- text: Congress passed a permitting overhaul that speeds transmission and makes data centers pay for their own power.
+  date: '2026-12-01'
+  url: https://fortune.com/2026/12/01/congress-approves-baaja-milestone-legislation-super-charge-data-centers-renewables-fossil-fuels/

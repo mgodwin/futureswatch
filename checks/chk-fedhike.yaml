@@ -1,10 +1,10 @@
 id: chk-fedhike
 label: 'Check · by Dec 31, 2026: the Fed raises rates again'
 order: 10
-prob: 95
-prevProb: 94
+prob: 98
+prevProb: 95
 resolvesBy: '2026-12-31'
 resolved: null
-note: Kalshi prices about 95% for a quarter-point hike at the Dec 8–9 meeting, up from 94%, after Q3 growth was revised up to 4.3%. Resolves after the December decision.
+note: Kalshi prices about 98% for a quarter-point hike at the Dec 8–9 meeting, up from 95%, even after November payrolls slipped. Resolves after the December decision.
 source: Kalshi
-url: https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec
+url: https://kalshi.com/economics/fed-rate-odds

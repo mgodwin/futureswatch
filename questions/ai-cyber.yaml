@@ -11,14 +11,14 @@ outcomes:
   label: Contained
   says: More attacks, but none causes $1B in damage
   prob: 53
-  prevProb: 54
+  prevProb: 53
   desc: AI-assisted attacks keep growing, but no single AI-driven incident causes $1B in damage or 100 deaths.
   ifThen: Cyber stays a cost of doing business; defenders' AI keeps pace.
 - key: major
   label: Major incident
   says: One causes $1B in damage or 100 deaths
   prob: 39
-  prevProb: 38
+  prevProb: 39
   desc: At least one attack led by AI causes $1B+ in damage or 100+ deaths, without lasting national disruption.
   ifThen: Fast rules on agent access and model release; a strong push toward Emergency brakes.
 - key: systemic
