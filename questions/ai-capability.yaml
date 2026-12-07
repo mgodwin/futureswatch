@@ -11,14 +11,14 @@ outcomes:
   label: Transformative AI
   says: AI does most expert desk work
   prob: 33
-  prevProb: 34
+  prevProb: 33
   desc: Does most remote knowledge work at expert level and is deployed at scale, or automates most AI research.
   ifThen: 'The Takeoff world: fast productivity gains, deep disruption in software, finance, law, media and support work, and governments racing to control frontier models.'
 - key: jagged
   label: Powerful but jagged
   says: Powerful but uneven, not replacing most experts
   prob: 59
-  prevProb: 58
+  prevProb: 59
   desc: Agents handle multi-day tasks and beat experts in niches like coding and math, but don't replace knowledge workers wholesale.
   ifThen: 'Steady Climb territory: big gains for people who direct AI, with uneven displacement concentrated at entry level.'
 - key: plateau

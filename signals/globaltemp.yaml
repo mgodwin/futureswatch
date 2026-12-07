@@ -4,12 +4,12 @@ name: Global temperature
 domain: energy
 order: 25
 measures: Monthly global surface temperature above preindustrial (1850–1900).
-value: +1.75°C in October
-asOf: 2026-10
+value: +2.05°C in November
+asOf: 2026-11
 trend: up
 leans: neutral
-note: Warmest October on record and the third month in a row above 1.5°C. The 12-month average is 1.51°C.
+note: The first month ever above 2°C, beating the record set in December 2023 by more than 0.25°C, as El Niño builds. Copernicus still sees 2026 most likely as the second-warmest year. Secondary source.
 watch: A 12-month average above 1.6°C during 2027 all but locks the five-year average above 1.5°C.
 cadence: Monthly
-source: Copernicus
-url: https://climate.copernicus.eu/surface-air-temperature-october-2026
+source: Copernicus, via CASRAI
+url: https://casrai.org/news/copernicus-november-2026-record-global-temperature-above-2c-el-nino

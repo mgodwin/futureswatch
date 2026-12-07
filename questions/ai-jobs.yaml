@@ -53,6 +53,10 @@ anchors:
   what: Warned AI could eliminate half of entry-level white-collar jobs and push unemployment to 10–20% within one to five years.
   date: 2025-05
   url: https://dc.fortune.com/2025/05/28/anthropic-ceo-warning-ai-job-loss/
+- who: Challenger, Gray & Christmas (via FourWeekMBA)
+  what: Employers cited AI for 28% of November job cuts and about 21% of cuts so far in 2026.
+  date: 2026-12
+  url: https://fourweekmba.com/ai-blamed-for-20992-us-job-cuts-in-november-28-of-total/
 signals:
 - unemp
 - payrolls

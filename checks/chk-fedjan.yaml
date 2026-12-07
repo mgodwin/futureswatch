@@ -2,9 +2,9 @@ id: chk-fedjan
 label: 'Check · by Jan 27, 2027: the Fed raises rates at its January meeting'
 order: 17
 prob: 55
-prevProb: 54
+prevProb: 55
 resolvesBy: '2027-01-27'
 resolved: null
-note: Kalshi prices about 55% for a quarter-point hike at the Jan 26–27 meeting, up from 54%, with 41% for a hold. A second straight hike would mean inflation is not cooling.
-source: Kalshi, via Frenzy Capital
-url: https://www.frenzycap.com/predictions/kalshi/KXFEDDECISION-27JAN-H25
+note: Kalshi prices about 55% for a quarter-point hike at the Jan 26–27 meeting, unchanged, with 43% for a hold. A second straight hike would mean inflation is not cooling.
+source: Kalshi
+url: https://kalshi.com/economics/fed-rate-odds

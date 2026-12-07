@@ -5,7 +5,7 @@ short: The Russia–Ukraine war at the end of 2029.
 domain: geopolitics
 area: world
 order: 10
-read: Three-way talks in Abu Dhabi on Nov 10–11 agreed a prisoner swap but no ceasefire, and long-range strikes escalated. Markets cut the odds of a ceasefire by the end of 2027.
+read: Talks have produced a prisoner swap but no ceasefire, and the Kremlin says no new three-way round is agreed before New Year. Markets cut the odds of a deal by March but still see one as likely by the end of 2027.
 outcomes:
 - key: ceasefire
   label: Durable ceasefire or deal
@@ -37,10 +37,10 @@ anchors:
   what: Trump waived nearly all sanctions in the Graham Act on Oct 16, two days before they took effect; Zelensky criticized the move.
   date: 2026-10
   url: https://www.rferl.org/a/trump-waives-graham-act-sanctions-on-russia/33878335.html
-- who: White House / PBS
-  what: Trump announced an immediate energy ceasefire on Oct 11; Russia had not confirmed it and Kyiv reported new strikes.
-  date: 2026-10
-  url: https://www.pbs.org/newshour/world/trump-claims-russia-and-ukraine-agree-to-energy-ceasefire-despite-continued-attacks
+- who: Kremlin (via TASS)
+  what: No new three-way round is agreed before New Year, though the Kremlin says talks have not stalled.
+  date: 2026-12
+  url: https://tass.com/politics/2230707
 - who: Metaculus forecasters
   what: About 15% for a ceasefire in 2026; the median ceasefire date is November 2027.
   date: 2026-07
@@ -54,9 +54,9 @@ anchors:
   date: 2026-09
   url: https://www.kuow.org/npr-news/2026-09-15/nato-jets-down-drone-in-lithuanian-airspace
 - who: Polymarket
-  what: About 9.5% for a ceasefire by the end of 2026, 17.5% by March 2027 and 44% by the end of 2027.
-  date: 2026-11
-  url: https://www.riotimesonline.com/ukraine-ceasefire-odds-fall-polymarket-2026/
+  what: About 6% for a ceasefire agreement by the end of 2026, 21% by March 2027 and 67% by the end of 2027.
+  date: 2026-12
+  url: https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by
 signals:
 - ukraine
 - gpr

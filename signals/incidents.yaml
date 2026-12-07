@@ -4,12 +4,12 @@ name: Release holds & AI incidents
 domain: ai
 order: 7
 measures: 'Friction on deploying frontier AI: safety holds, government gating and real incidents.'
-value: Lab staff warn on unreleased models
-asOf: '2026-11-24'
+value: AI finds flaws in live encryption
+asOf: '2026-12-03'
 trend: up
 leans: neutral
-note: Axios reports more than two dozen OpenAI and Anthropic insiders fear their internal models are hard to control, with some urging no public release or a training pause. Both labs said they may slow releases.
+note: OpenAI, Anthropic, Apple and Google urged a faster move to post-quantum encryption after AI found flaws in some systems in use. US agencies saw no immediate widespread threat, and RSA was not broken.
 watch: A major real-world AI incident or a licensing law points to Emergency brakes. Holds shrinking to weeks points to an open race.
 cadence: As events happen
-source: The Next Web, citing Axios
-url: https://thenextweb.com/news/anthropic-openai-staff-fear-unreleased-models-unsafe-axios
+source: Al Jazeera
+url: https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know
