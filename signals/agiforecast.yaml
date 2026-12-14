@@ -5,10 +5,10 @@ domain: ai
 order: 6
 measures: Metaculus forecasters' median date for the first general AI system.
 value: Nov 2031
-asOf: '2026-11-30'
-trend: up
+asOf: '2026-12-07'
+trend: flat
 leans: neutral
-note: Nine months later than the Feb 2031 median of Oct 19, with 1,421 forecasters. Implies roughly a third by the end of 2029, on a strict definition that includes robotics.
+note: Unchanged from last week, after moving nine months later from Feb 2031. 1,421 forecasters; implies roughly a third by the end of 2029 on a strict definition that includes robotics.
 watch: A median before 2029 points to Takeoff. After 2033 points to slower progress.
 cadence: Continuous
 source: Metaculus

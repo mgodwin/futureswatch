@@ -53,6 +53,10 @@ anchors:
   what: At the Nov 19 Shenzhen meeting, Trump said the US does not support Taiwan independence; both sides will draft a strategic-stability plan.
   date: 2026-11
   url: https://www.mfa.gov.cn/eng./xw/zyxw/202611/t20261119_12063139.html
+- who: Taiwan Security Monitor (George Mason University)
+  what: 294 PLA aircraft sorties around Taiwan in November, the year's monthly high, with no declared drill.
+  date: 2026-12
+  url: https://tsm.schar.gmu.edu/strait-snapshot-november-2026-update/
 signals:
 - taiwanodds
 - uschina

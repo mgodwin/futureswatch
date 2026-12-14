@@ -5,19 +5,19 @@ short: AI investment and AI-heavy stocks through 2029.
 domain: economy
 area: money
 order: 4
-read: 'AI stocks had their roughest week of the boom: the Nasdaq fell 5.3% on Nov 20 amid an SEC review of Nvidia''s accounting, then jumped 6.5% when Nvidia rehired Jensen Huang. Demand is still real, but cash is thin and rates are high.'
+read: AI stocks fell again on Dec 4 after Nvidia delayed its quarterly filing over control weaknesses and OpenAI's revenue was reported flat near $50B. Demand is still real, but cash is thin, credit spreads are widening and rates are high.
 outcomes:
 - key: sustained
   label: Sustained build-out
   says: No, AI spending keeps climbing
-  prob: 29
+  prob: 28
   prevProb: 29
   desc: Capex keeps rising through 2029; dips are brief.
   ifThen: Chip, power and data-center businesses keep booming, and AI adoption accelerates.
 - key: correction
   label: Sharp correction, then recovery
   says: AI stocks crash 35% or more, then recover
-  prob: 46
+  prob: 47
   prevProb: 46
   desc: AI-heavy stocks fall 35% or more from their peak and/or hyperscalers cut capex, then recover.
   ifThen: A rough year for tech jobs and portfolios, then the build-out resumes.
@@ -29,10 +29,10 @@ outcomes:
   desc: The unwind feeds a recession, with losses on data-center debt.
   ifThen: 'The Hangover world: layoffs, falling asset prices and a slower AI rollout.'
 anchors:
-- who: Financial Times, via TechCrunch
-  what: OpenAI told investors its annualized revenue is approaching $50B, about $20B below an earlier reported figure.
-  date: 2026-10
-  url: https://techcrunch.com/2026/10/08/openais-revenue-is-reportedly-20-billion-less-than-previously-projected/
+- who: Wall Street Journal (via Yahoo Finance)
+  what: OpenAI's annualized revenue was about $50B at the end of November, roughly flat for two months and below its internal plan.
+  date: 2026-12
+  url: https://finance.yahoo.com/markets/stocks/articles/openai-stalled-near-50-billion-123812026.html
 - who: Financial Times, via Implicator
   what: Anthropic told investors Q3 revenue was $16.8B, up 45% from Q2, with growth slowing from about 147%.
   date: 2026-10
@@ -45,10 +45,10 @@ anchors:
   what: Q3 data-center revenue was $107.6B, up 110% from a year earlier, with $130B in total revenue guided for next quarter.
   date: 2026-11
   url: https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx
-- who: Charles Schwab
-  what: On Nov 20 the Nasdaq fell 5.3% and Nvidia 14%, leaving the main indexes in correction territory; they rebounded on Nov 23.
-  date: 2026-11
-  url: https://www.schwab.com/learn/story/market-volatility
+- who: Nvidia SEC filing (via CASRAI)
+  what: Delayed its quarterly 10-Q on Dec 4 citing material weaknesses in internal controls; shares fell 7.8% and the Nasdaq 2.4%.
+  date: 2026-12
+  url: https://casrai.org/news/nvidia-12b-25-late-10-q-material-weaknesses-huang-probe-taiwan-shipments-2026
 - who: IMF
   what: Flagged circular AI deals worth about $1.4T in promised revenue as a risk that could deepen a market correction.
   date: 2026-10

@@ -4,12 +4,12 @@ name: Oil price (Brent)
 domain: markets
 order: 20
 measures: Global benchmark crude price per barrel.
-value: ≈$91.50 (Nov 30)
-asOf: '2026-11-30'
-trend: up
+value: $91.63 (Dec 4)
+asOf: '2026-12-04'
+trend: flat
 leans: neutral
-note: Rose to about $91.50 on Nov 30 after its first weekly gain of November, as Iran said three tankers hit mines near Hormuz. It is still down about 13% on the month. Secondary source.
+note: Settled at $91.63 on Dec 4, down 1.4% on the weak jobs report and rising US stocks, despite daily tanker attacks near Hormuz. Secondary source.
 watch: Above $130 for weeks points to Fracture or Hangover. Below $80 eases inflation.
 cadence: Daily
-source: Trading Economics (market news)
-url: https://tradingeconomics.com/commodity/brent-crude-oil
+source: Nation Thailand (market report)
+url: https://www.nationthailand.com/news/world/40074290

@@ -4,12 +4,12 @@ name: Outbreaks (Ebola, H5N1)
 domain: world
 order: 31
 measures: Spread of the outbreaks most likely to become pandemics.
-value: 'Ebola: 12,021 cases, 5,904 deaths'
-asOf: '2026-11-24'
+value: 'Ebola: 12,484 cases, 6,162 deaths'
+asOf: '2026-12-01'
 trend: up
 leans: neutral
-note: DRC confirmed totals as of Nov 24, up about 650 cases in nine days, with eight provinces hit. Africa CDC says the outbreak is not under control.
+note: DRC confirmed totals as of Dec 2, up about 460 cases in a week, with community spread in eight provinces. Uganda has ended its outbreak; Kenya has 9 cases.
 watch: Sustained Ebola spread outside Africa, or any human-to-human H5N1 cluster, raises pandemic risk.
 cadence: Weekdays
 source: ECDC
-url: https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda
+url: https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026

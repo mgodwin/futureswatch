@@ -2,10 +2,10 @@ id: climb
 name: Steady Climb
 order: 1
 prob: 27
-prevProb: 28
+prevProb: 27
 tagline: AI keeps getting better. The world absorbs it unevenly.
 summary: 'Frontier AI keeps improving fast but stays jagged: superhuman at coding, math and narrow tasks, unreliable at long open-ended work. Adoption spreads through companies over years, not months. Entry-level white-collar hiring stays weak and some careers shrink, but unemployment stays roughly between 4% and 6%. Markets wobble without breaking, and crises stay contained.'
-read: Q3 growth was revised up to 4.3% and jobless claims hit a year low, which fits this world. But higher market recession odds shift a point to Hangover, so it ties Takeoff at 27%.
+read: Unemployment dipped to 4.0% and jobless claims hit their lowest since 1969, which fits this world, even as payrolls slipped. With recession odds flat, it holds at 27%, tied with Takeoff.
 signposts:
 - Benchmarks keep climbing while real-work measures like the Remote Labor Index stall below 30–40%
 - Unemployment holds between 4% and 5.5%, and the gap for young workers in AI-exposed jobs stops widening

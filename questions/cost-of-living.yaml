@@ -45,9 +45,9 @@ anchors:
   date: 2026-09
   url: https://federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm
 - who: Treasury market (5-year breakeven)
-  what: Bond prices imply about 2.2% yearly CPI inflation over the next five years.
-  date: 2026-11
-  url: https://fred.stlouisfed.org/series/T5YIE
+  what: Bond prices imply about 2.1% yearly CPI inflation over the next five years.
+  date: 2026-12
+  url: https://data.finzdata.com/macro/t5yie
 - who: Fannie Mae Economic and Strategic Research
   what: Expects CPI inflation of 1.6% year over year in the fourth quarter of 2027, down from 1.9% (as reported by Scotsman Guide).
   date: 2026-11

@@ -5,11 +5,11 @@ domain: ai
 order: 4
 measures: Annualized revenue at the leading AI labs, a proxy for real adoption.
 value: OpenAI ≈$50B · Anthropic ≈$81B
-asOf: '2026-10-31'
-trend: up
-leans: takeoff
-note: Anthropic's run rate reached about $81B at the end of October, up $10B in a month, and it priced the largest IPO on record at $83 a share on Nov 18. OpenAI last reported about $50B in late September.
+asOf: '2026-11-30'
+trend: flat
+leans: neutral
+note: The Wall Street Journal says OpenAI's run rate was about $50B at the end of November, flat for two months and below its own plan. Anthropic's last reported figure is about $81B at the end of October.
 watch: A combined $400B+ by the end of 2027 points to Takeoff. Growth under 1.5× a year points to Hangover or Steady Climb.
 cadence: Monthly press reports
-source: CNBC
-url: https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html
+source: Wall Street Journal, via Yahoo Finance
+url: https://finance.yahoo.com/markets/stocks/articles/openai-stalled-near-50-billion-123812026.html

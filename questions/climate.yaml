@@ -5,7 +5,7 @@ short: Average global temperature for 2025–2029 above preindustrial, as measur
 domain: energy
 area: world
 order: 8
-read: October set a record at 1.75°C above preindustrial, and El Niño hit the +2.5°C record mark. A very hot 2027 now looks likely, pulling the five-year average toward 1.6°C.
+read: November hit 2.05°C above preindustrial, the first month ever above 2°C, as a record El Niño builds. A very hot 2027 now looks likely, pulling the five-year average toward 1.6°C.
 outcomes:
 - key: below
   label: Below 1.5°C
@@ -17,14 +17,14 @@ outcomes:
 - key: over
   label: 1.5–1.6°C
   says: Just past the 1.5°C line, at 1.5 to 1.6°C
-  prob: 71
+  prob: 70
   prevProb: 71
   desc: The 1.5°C level is exceeded on a five-year average.
   ifThen: '1.5°C is effectively crossed: more heat waves, rising insurance costs and food-price swings.'
 - key: wellover
   label: Above 1.6°C
   says: Above 1.6°C, running hot
-  prob: 18
+  prob: 19
   prevProb: 18
   desc: Warming runs hot, with 2027 setting a large new record and little cooling after.
   ifThen: Faster-than-expected warming, stronger extremes and harder fights over adaptation costs.
@@ -49,6 +49,10 @@ anchors:
   what: 70% that the 2025–2029 average exceeds 1.5°C, rising to 75% for 2026–2030.
   date: 2026-05
   url: https://wmo.int/node/38645
+- who: Copernicus (via CASRAI)
+  what: November 2026 hit 2.05°C above preindustrial, the first month above 2°C and a record by more than 0.25°C.
+  date: 2026-12
+  url: https://casrai.org/news/copernicus-november-2026-record-global-temperature-above-2c-el-nino
 signals:
 - globaltemp
 - enso

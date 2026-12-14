@@ -4,12 +4,12 @@ name: 10-year Treasury yield
 domain: markets
 order: 17
 measures: The US government's long-term borrowing cost, which sets the price of money for everyone else.
-value: ≈4.98%
-asOf: '2026-11-30'
+value: ≈5.01%
+asOf: '2026-12-04'
 trend: up
 leans: neutral
-note: Rose to about 4.98% on Nov 30, from 4.92% on Nov 24, as AI stocks rebounded and oil firmed. Traders see a December hike as fully priced. Secondary source; FRED is blocked from here.
+note: Closed at 5.01% on Dec 4, down 7 basis points on the day after the weak jobs report but up from 4.98% a week earlier. Secondary source; FRED is blocked from here.
 watch: Above 5.5% points to Hangover. Below 4.5% eases the pressure.
 cadence: Daily
-source: Trading Economics; Dow Jones via Morningstar
-url: https://tradingeconomics.com/united-states/government-bond-yield
+source: US Treasury, via FactIQ
+url: https://www.factiq.com/updates/us-treasury-yields-fall-7-basis-points-on-dec-4-2026-10-year-yield-at-5-01-1825

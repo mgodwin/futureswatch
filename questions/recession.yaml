@@ -5,20 +5,20 @@ short: The US economy through 2029.
 domain: economy
 area: money
 order: 5
-read: Kalshi's 2027 recession odds jumped to 26% even as Q3 growth was revised up to 4.3% and jobless claims hit a year low. Markets see a December hike as nearly certain and another in January as likely.
+read: Kalshi's 2027 recession odds held at 26% after a jumpy week. Payrolls slipped 6,000 in November, but unemployment fell to 4.0% and jobless claims hit their lowest since 1969, and markets see a December hike as nearly certain.
 outcomes:
 - key: none
   label: No recession
   says: No recession
   prob: 49
-  prevProb: 51
+  prevProb: 49
   desc: Growth continues; any slowdown stays shallow.
   ifThen: Rates and yields stay relatively high, and AI investment carries growth.
 - key: mild
   label: Mild recession
   says: A short, mild recession
   prob: 35
-  prevProb: 33
+  prevProb: 35
   desc: A short downturn; unemployment rises one to two points.
   ifThen: A year or so of layoffs and hiring freezes, followed by rate cuts.
 - key: severe
@@ -30,13 +30,13 @@ outcomes:
   ifThen: Deep job losses, falling asset prices and a heavy policy response.
 anchors:
 - who: Kalshi / Polymarket
-  what: About 26% for a US recession in 2027 on Kalshi, up from 21% a week earlier; it resolves on two quarters of falling GDP.
-  date: 2026-11
+  what: About 26% for a US recession in 2027 on Kalshi, unchanged on the week after swinging between 24% and 31%; it resolves on two quarters of falling GDP.
+  date: 2026-12
   url: https://kalshi.com/economics/recession-odds
 - who: BLS / Kalshi
-  what: Kalshi prices about 95% for a December hike and 55% for another in January.
-  date: 2026-11
-  url: https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec
+  what: Kalshi prices about 98% for a December hike and 55% for another in January.
+  date: 2026-12
+  url: https://kalshi.com/economics/fed-rate-odds
 - who: BEA, via StockAnalysis
   what: Q3 real GDP growth was revised up to a 4.3% annual rate from 3.4%, the fastest in three years.
   date: 2026-11
@@ -53,6 +53,10 @@ anchors:
   what: US recessions have started about once every six to seven years since 1945, roughly 30–40% for a three-year window.
   date: null
   url: https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions
+- who: Bureau of Labor Statistics
+  what: Payrolls fell 6,000 in November and earlier months were revised down 78,000, but unemployment dipped to 4.0%.
+  date: 2026-12
+  url: https://www.bls.gov/news.release/empsit.nr0.htm
 signals:
 - unemp
 - payrolls

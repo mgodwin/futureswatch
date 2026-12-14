@@ -4,12 +4,12 @@ name: Russia–Ukraine war
 domain: world
 order: 29
 measures: Front-line momentum and the state of peace talks.
-value: Zelensky offers front-line ceasefire; no date for talks
-asOf: '2026-11-30'
-trend: flat
+value: No talks set this year; ceasefire odds fall
+asOf: '2026-12-07'
+trend: down
 leans: neutral
-note: Zelensky said Ukraine is ready for a ceasefire along the current front line, calling it a big compromise. The Kremlin expects another round before year-end but has set no date. Polymarket gives 9% by year-end.
+note: The Kremlin said on Dec 7 no new three-way round is agreed before New Year, though talks have not stalled. Polymarket gives 21% for a ceasefire deal by March, down from 26%.
 watch: Talks resuming or a ceasefire points to a durable deal. Russian gains above 500 km² a month, or NATO casualties, point to escalation.
 cadence: Daily
-source: Meduza; Polymarket
-url: https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise
+source: TASS; Polymarket
+url: https://tass.com/politics/2230707

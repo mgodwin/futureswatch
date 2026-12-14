@@ -4,12 +4,12 @@ name: Coordinated AI slowdown
 domain: ai
 order: 60
 measures: Whether labs and governments are moving toward a deliberate, coordinated slowdown of frontier AI.
-value: Labs willing · no deal
-asOf: '2026-11-19'
+value: Anthropic pauses alone · no deal
+asOf: '2026-11-30'
 trend: up
 leans: neutral
-note: No pacing deal has emerged. Anthropic, OpenAI and Google all shipped new frontier models in mid-November, and Trump told APEC on Nov 19 the US won't let regulation stifle AI.
+note: Anthropic delayed its next pretraining run at least six weeks and moved 100+ staff to safety. OpenAI proposed capability ceilings the same day, but no other lab joined the pause.
 watch: An antitrust waiver, a signed multi-lab pacing agreement or a verified US–China training limit points to a real slowdown. Labs releasing on a normal schedule through 2027 points to the race continuing.
 cadence: As events happen
-source: Startup Fortune
-url: https://startupfortune.com/trump-tells-apec-in-shenzhen-he-wont-let-regulation-stifle-the-ai-industry/
+source: The Decoder
+url: https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/

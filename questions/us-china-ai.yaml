@@ -49,6 +49,10 @@ anchors:
   what: Kimi K3's index score sat about 10 points below GPT-6 Astra, the widest gap since 2023.
   date: 2026-10
   url: https://officechai.com/ai/gap-between-us-and-open-chinese-models-is-now-among-the-largest-in-last-2-years/
+- who: Senate Banking Committee hearing (via How Machines Think)
+  what: Nvidia chairman Jensen Huang conceded GPUs are likely being smuggled into China and that Nvidia cannot track where chips end up.
+  date: 2026-12
+  url: https://howmachinesthink.substack.com/p/ai-update-december-week-1
 signals:
 - chinagap
 - chinachips

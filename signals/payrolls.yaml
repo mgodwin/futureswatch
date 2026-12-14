@@ -4,11 +4,11 @@ name: Job growth (3-month average)
 domain: jobs
 order: 9
 measures: Average monthly change in US payroll jobs.
-value: +137k a month
-asOf: 2026-10
-trend: up
-leans: climb
-note: October added 165k, and August and September were revised up by a combined 84k. The average for August to October is the strongest in months.
+value: −6k in November
+asOf: 2026-11
+trend: down
+leans: neutral
+note: Payrolls slipped 6k in November, against forecasts near +90k. September was revised down to +3k and October to +144k, 78k lower combined.
 watch: Read against breakeven, now near zero. Sustained negative readings with rising unemployment point to Hangover. Above +100k supports Steady Climb.
 cadence: Monthly, first Friday
 source: Bureau of Labor Statistics

@@ -118,12 +118,6 @@
   event: Case-Shiller home prices (September)
   why: September prices rose 2.1% from a year earlier, behind 3.7% inflation, a 16th month of real declines.
   url: https://calculatedrisk.substack.com/p/case-shiller-national-house-price-3e2
-- id: 2026-10-12-update
-  date: '2026-12-07'
-  when: Dec 7
-  event: Next Futures Watch update
-  why: Weekly re-check of every signal and the odds.
-  url: null
 - id: 2026-12-04-jobs
   date: '2026-12-04'
   when: Dec 4
@@ -140,14 +134,20 @@
   date: '2026-12-09'
   when: Dec 8–9
   event: Fed rate decision
-  why: Markets price about 95% for a hike; resolves the Fed-hike check.
-  url: https://predictionmarketspicks.com/tools/fed-rate-tracker/december-2026
+  why: Markets price about 98% for a hike; resolves the Fed-hike check.
+  url: https://kalshi.com/economics/fed-rate-odds
 - id: 2026-12-09-pjm
   date: '2026-12-09'
   when: Dec 9–15
   event: PJM capacity auction for 2029/30
   why: A third straight shortfall would mean data centers keep outrunning grid supply.
   url: https://www.utilitydive.com/news/ratepayer-advocates-pjm-market-monitor-capacity-auction/875165/
+- id: 2026-12-09-nvidia-10q
+  date: '2026-12-09'
+  when: Dec 9
+  event: Nvidia's delayed quarterly filing due
+  why: Nvidia cited internal-control weaknesses when it delayed its 10-Q; a further delay or restatement would test the AI boom.
+  url: https://casrai.org/news/nvidia-12b-25-late-10-q-material-weaknesses-huang-probe-taiwan-shipments-2026
 - id: 2026-12-10-cpi
   date: '2026-12-10'
   when: Dec 10
@@ -160,6 +160,18 @@
   event: NOAA El Niño update
   why: A strong-to-very strong El Niño is likely through early 2027, which drives 2027 heat odds.
   url: https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml
+- id: 2026-12-11-funding
+  date: '2026-12-11'
+  when: Dec 11
+  event: US federal funding runs out
+  why: A shutdown or a bill that limits Iran war funding would shift recession and Gulf odds.
+  url: https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war
+- id: 2026-10-12-update
+  date: '2026-12-14'
+  when: Dec 14
+  event: Next Futures Watch update
+  why: Weekly re-check of every signal and the odds.
+  url: null
 - id: 2026-12-10-g20
   date: '2026-12-14'
   when: Dec 14–15
@@ -182,7 +194,7 @@
   date: '2026-12-31'
   when: Dec 31
   event: Year-end LMArena leaderboard
-  why: Resolves the top-model check; markets favor Google about 83%.
+  why: Resolves the top-model check; markets favor Google about 84%.
   url: https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026
 - id: 2027-01-03-congress
   date: '2027-01-03'
@@ -220,6 +232,12 @@
   event: Trump's deadline for an Iran deal
   why: Trump warned large-scale strikes could resume if no deal is reached; past deadlines have slipped.
   url: https://alhurra.com/en/57025
+- id: 2027-01-15-anthropic-pretraining
+  date: '2027-01-15'
+  when: January 2027
+  event: Anthropic decides whether to resume pretraining
+  why: Anthropic paused its next frontier training run until at least January; an extension, or other labs joining, would move the AI race question.
+  url: https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/
 - id: 2027-01-27-fomc
   date: '2027-01-27'
   when: Jan 26–27, 2027
