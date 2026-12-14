@@ -4,12 +4,12 @@ name: AI attacks on infrastructure
 domain: ai
 order: 39
 measures: Confirmed attacks on critical infrastructure that used AI-built tools or AI agents.
-value: FBI warns of AI attacks on infrastructure
-asOf: '2026-12-05'
+value: Suspected AI attacks hit jobless portals in 17 states
+asOf: '2026-12-11'
 trend: up
 leans: neutral
-note: The FBI warned that hackers are using autonomous AI tools such as ARTEX against government, police and infrastructure targets worldwide. It named no victims and no damage figures.
+note: Suspected AI-assisted attacks disrupted unemployment systems in at least 17 states, and Maryland declared an emergency. AI involvement is not confirmed in every case, and no damage figure is public.
 watch: A confirmed AI-driven attack with $1B+ in damage or a multi-day outage means a Major incident. Months without new alerts ease it.
 cadence: As reported
-source: The Hacker News
-url: https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html
+source: wpnews (AP reporting)
+url: https://wpnews.pro/news/trump-orders-federal-cybersecurity-review-after-suspected-ai-assisted-attacks-in

@@ -1,12 +1,12 @@
 id: dystopia
 name: Dystopia
 order: 6
-prob: 15
+prob: 16
 prevProb: 15
 tagline: The state is watching.
 inspiredBy: Nineteen Eighty-Four, Minority Report
 summary: Emergency powers and mass surveillance shape daily life in major countries. A war, an AI crisis or a security scare drives the clampdown.
-read: Gulf escalation and slightly higher emergency-brake odds for AI push this up a point.
+read: Suspected AI attacks on 17 states' jobless systems brought a state emergency and a White House order, and emergency-brake odds for AI rose a point. This edges up to 16%.
 signs:
 - An AI incident triggers sweeping emergency rules
 - A Gulf or Taiwan crisis brings wartime controls

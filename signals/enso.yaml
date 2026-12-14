@@ -4,12 +4,12 @@ name: El Niño strength
 domain: energy
 order: 26
 measures: Sea-surface temperature anomaly in the central Pacific (Niño-3.4).
-value: +2.5°C
-asOf: 2026-10
-trend: up
+value: +2.3°C
+asOf: 2026-11
+trend: down
 leans: neutral
-note: October's monthly Niño-3.4 value hit the +2.5°C record mark. NOAA's Nov 12 update gives about 60% odds of a historic event for October–December.
+note: November's Niño-3.4 value eased from October's +2.5°C record. NOAA's Dec 10 update cut the odds of a record event to about 1 in 4 but expects a very strong peak within two months.
 watch: 2.5°C or more makes a record-warm 2027 near-certain.
-cadence: 'Monthly (next: Dec 10)'
-source: NOAA
-url: https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml
+cadence: 'Monthly (next: Jan 14)'
+source: NOAA, via CASRAI
+url: https://casrai.org/news/noaa-el-nino-record-odds-1-in-4-december-2026

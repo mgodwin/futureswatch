@@ -4,12 +4,12 @@ name: TSMC monthly revenue
 domain: tech
 order: 99
 measures: TSMC's monthly sales, the earliest hard number on AI chip demand.
-value: NT$586.9B, +59.7% y/y
-asOf: 2026-10
+value: NT$561.9B, +63.5% y/y
+asOf: 2026-11
 trend: up
 leans: takeoff
-note: A record month, 14.7% above September. January to October sales are up 43% on 2025.
+note: Its best November ever, up 63.5% from a year earlier but 4.3% below October's record month.
 watch: Two months of falling year-on-year sales point to Hangover. Growth above 30% supports the build-out. A sudden stop would mean a Taiwan shock.
 cadence: Monthly, around the 10th
-source: TSMC, via Focus Taiwan
-url: https://focustaiwan.tw/business/202611100014
+source: TSMC
+url: https://pr.tsmc.com/english/news/3361

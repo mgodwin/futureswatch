@@ -4,12 +4,12 @@ name: Strait of Hormuz
 domain: world
 order: 30
 measures: Whether the Gulf's oil shipping lane is open, the main channel from the Iran war to world prices.
-value: Closed; daily attacks; Trump says no deal needed
-asOf: '2026-12-07'
+value: Mines and attacks; Houthis hit Saudi sites
+asOf: '2026-12-13'
 trend: flat
 leans: fracture
-note: Iran says more tankers hit mines, and Qatar's prime minister called daily attacks a new normal. Trump said on Dec 1 the US is not looking for a deal; mediation has stalled.
+note: Iran says five tankers hit mines, and the Houthis claimed strikes on a Saudi pipeline and Jeddah port. Israel's new prime minister is seen as less hawkish on Iran, and Gulf exports are recovering.
 watch: Attacks on shipping or Gulf states point to Fracture. Transits reopening ease oil and inflation.
 cadence: Daily
-source: Al Jazeera
-url: https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war
+source: Khaleej Times; The Defense Post
+url: https://thedefensepost.com/2026/12/13/houthis-claim-five-attacks-on-saudi-pipeline-jeddah-port-riyadh/

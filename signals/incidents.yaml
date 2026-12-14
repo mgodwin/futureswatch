@@ -4,12 +4,12 @@ name: Release holds & AI incidents
 domain: ai
 order: 7
 measures: 'Friction on deploying frontier AI: safety holds, government gating and real incidents.'
-value: AI finds flaws in live encryption
-asOf: '2026-12-03'
+value: State jobless systems hit; White House orders fixes
+asOf: '2026-12-11'
 trend: up
 leans: neutral
-note: OpenAI, Anthropic, Apple and Google urged a faster move to post-quantum encryption after AI found flaws in some systems in use. US agencies saw no immediate widespread threat, and RSA was not broken.
+note: After suspected AI-assisted attacks on state unemployment systems, a White House memo gave agencies 30 days to list exposed systems and 90 to fix them. California ordered work toward a cap on recursive self-improvement.
 watch: A major real-world AI incident or a licensing law points to Emergency brakes. Holds shrinking to weeks points to an open race.
 cadence: As events happen
-source: Al Jazeera
-url: https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know
+source: Industrial Cyber
+url: https://industrialcyber.co/threats-attacks/white-house-issues-nspm-19-to-address-super-intelligence-enabled-cyber-threats-strengthen-critical-infrastructure-defenses/

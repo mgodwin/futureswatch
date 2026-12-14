@@ -11,14 +11,14 @@ outcomes:
   label: Settled
   says: 'Yes: Hormuz reopens and a ceasefire holds'
   prob: 45
-  prevProb: 46
+  prevProb: 45
   desc: Hormuz reopens and a durable ceasefire or deal holds.
   ifThen: Oil drifts back toward $70–80 and inflation pressure eases.
 - key: simmering
   label: Simmering
   says: On-and-off fighting, with Hormuz closing again and again
   prob: 39
-  prevProb: 38
+  prevProb: 39
   desc: On-and-off fighting with recurring Hormuz disruptions.
   ifThen: Oil stays volatile and elevated, a lasting drag through inflation.
 - key: regional

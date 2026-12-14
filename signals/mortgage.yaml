@@ -4,11 +4,11 @@ name: 30-year mortgage rate
 domain: home
 order: 81
 measures: Freddie Mac's weekly average rate on a 30-year fixed mortgage.
-value: 7.21%
-asOf: '2026-12-03'
+value: 7.23%
+asOf: '2026-12-10'
 trend: flat
 leans: neutral
-note: Unchanged from a week earlier and up from about 6.3% a year ago. Rates track the 10-year yield, which sits near 5%.
+note: Up 2 basis points on the week, the day after the Fed hike, and about a point above 6.22% a year ago.
 watch: Above 7.5% for months keeps sales frozen and prices soft. Below 6.5% would revive demand and lift prices.
 cadence: Weekly (Thursday)
 source: Freddie Mac
