@@ -5,26 +5,26 @@ short: AI investment and AI-heavy stocks through 2029.
 domain: economy
 area: money
 order: 4
-read: AI stocks fell again on Dec 4 after Nvidia delayed its quarterly filing over control weaknesses and OpenAI's revenue was reported flat near $50B. Demand is still real, but cash is thin, credit spreads are widening and rates are high.
+read: Nscale paused a West Virginia data center for lack of financing, and junk-bond spreads widened to 3.8 points. Nvidia filed its delayed quarterly report with material control weaknesses, and markets now price a real chance of a neocloud default.
 outcomes:
 - key: sustained
   label: Sustained build-out
   says: No, AI spending keeps climbing
-  prob: 28
-  prevProb: 29
+  prob: 27
+  prevProb: 28
   desc: Capex keeps rising through 2029; dips are brief.
   ifThen: Chip, power and data-center businesses keep booming, and AI adoption accelerates.
 - key: correction
   label: Sharp correction, then recovery
   says: AI stocks crash 35% or more, then recover
   prob: 47
-  prevProb: 46
+  prevProb: 47
   desc: AI-heavy stocks fall 35% or more from their peak and/or hyperscalers cut capex, then recover.
   ifThen: A rough year for tech jobs and portfolios, then the build-out resumes.
 - key: bust
   label: Deep bust
   says: It bursts and helps cause a recession
-  prob: 25
+  prob: 26
   prevProb: 25
   desc: The unwind feeds a recession, with losses on data-center debt.
   ifThen: 'The Hangover world: layoffs, falling asset prices and a slower AI rollout.'
@@ -45,18 +45,18 @@ anchors:
   what: Q3 data-center revenue was $107.6B, up 110% from a year earlier, with $130B in total revenue guided for next quarter.
   date: 2026-11
   url: https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx
-- who: Nvidia SEC filing (via CASRAI)
-  what: Delayed its quarterly 10-Q on Dec 4 citing material weaknesses in internal controls; shares fell 7.8% and the Nasdaq 2.4%.
+- who: Nvidia SEC filing (via Axios)
+  what: Filed its delayed 10-Q on Dec 9 with material weaknesses in internal controls; shares are down nearly 30% this year.
   date: 2026-12
-  url: https://casrai.org/news/nvidia-12b-25-late-10-q-material-weaknesses-huang-probe-taiwan-shipments-2026
+  url: https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed
 - who: IMF
   what: Flagged circular AI deals worth about $1.4T in promised revenue as a risk that could deepen a market correction.
   date: 2026-10
   url: https://thenextweb.com/news/imf-circular-ai-deals-financial-stability-report
-- who: Bond market
-  what: CoreWeave's 2032 notes yielded above 16% on Nov 6; the company then said it would avoid new unsecured debt at these yields.
-  date: 2026-11
-  url: https://www.tikr.com/blog/coreweave-bonds-now-yield-over-17-lenders-are-pricing-a-neocloud-in-distress
+- who: Polymarket (via Macro Weekly)
+  what: About 35% that Nscale defaults before 2028, after it paused a West Virginia data center for lack of financing.
+  date: 2026-12
+  url: https://reflectionsofreality.substack.com/p/polymarketkalshi-macro-weekly-2026-058
 signals:
 - capex
 - nvda

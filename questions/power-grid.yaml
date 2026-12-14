@@ -11,14 +11,14 @@ outcomes:
   label: Grid keeps up
   says: Yes, with modest price rises
   prob: 31
-  prevProb: 30
+  prevProb: 31
   desc: No forced cuts to large loads; prices rise modestly.
   ifThen: Gas, solar, batteries and restarts fill the gap, and AI growth isn't power-limited.
 - key: strained
   label: Strained
   says: Strained, with emergency cutoffs to data centers
   prob: 44
-  prevProb: 45
+  prevProb: 44
   desc: At least one grid operator actually cuts power to data centers in an emergency, and prices spike in hot spots.
   ifThen: Higher bills in places like the PJM region and Texas, and local pushback against data centers.
 - key: crisis

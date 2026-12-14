@@ -5,19 +5,19 @@ short: The US economy through 2029.
 domain: economy
 area: money
 order: 5
-read: Kalshi's 2027 recession odds held at 26% after a jumpy week. Payrolls slipped 6,000 in November, but unemployment fell to 4.0% and jobless claims hit their lowest since 1969, and markets see a December hike as nearly certain.
+read: Kalshi's 2027 recession odds rose to about 28% after the Fed hiked to 4.00–4.25% and its officials penciled in two more hikes for 2027. Jobless claims stay near historic lows and unemployment is 4.0%, so the labor market has not cracked.
 outcomes:
 - key: none
   label: No recession
   says: No recession
-  prob: 49
+  prob: 48
   prevProb: 49
   desc: Growth continues; any slowdown stays shallow.
   ifThen: Rates and yields stay relatively high, and AI investment carries growth.
 - key: mild
   label: Mild recession
   says: A short, mild recession
-  prob: 35
+  prob: 36
   prevProb: 35
   desc: A short downturn; unemployment rises one to two points.
   ifThen: A year or so of layoffs and hiring freezes, followed by rate cuts.
@@ -29,22 +29,22 @@ outcomes:
   desc: Unemployment above 7%, or a recession with inflation above 5%.
   ifThen: Deep job losses, falling asset prices and a heavy policy response.
 anchors:
-- who: Kalshi / Polymarket
-  what: About 26% for a US recession in 2027 on Kalshi, unchanged on the week after swinging between 24% and 31%; it resolves on two quarters of falling GDP.
+- who: Kalshi
+  what: About 28% for a US recession in 2027, up from 26% a week earlier; it resolves on two quarters of falling GDP.
   date: 2026-12
-  url: https://kalshi.com/economics/recession-odds
+  url: https://www.frenzycap.com/predictions/event/kalshi/KXRECSSNBER-27
 - who: BLS / Kalshi
-  what: Kalshi prices about 98% for a December hike and 55% for another in January.
+  what: November CPI held at 3.7% with core at 2.9%; Kalshi prices about 74% for a January hike.
   date: 2026-12
-  url: https://kalshi.com/economics/fed-rate-odds
+  url: https://unusualwhales.com/news/fed-january-hike-odds-rise-2026-12-12
 - who: BEA, via StockAnalysis
   what: Q3 real GDP growth was revised up to a 4.3% annual rate from 3.4%, the fastest in three years.
   date: 2026-11
   url: https://stockanalysis.com/news/us-gdp-revised-up-q3-2026/
 - who: Federal Reserve
-  what: Held its range at 3.75–4.00% on Oct 28 in a 10–2 vote; two members wanted another hike.
-  date: 2026-10
-  url: https://hackernoon.com/fed-holds-rates-at-375percent-400percent-in-a-10-2-vote-how-qqq-spy-and-bitcoin-reacted
+  what: Raised its range to 4.00–4.25% on Dec 9 in a 12–0 vote; the median official sees 4.6% by end-2027.
+  date: 2026-12
+  url: https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026
 - who: Fed Governor Christopher Waller
   what: Backs a quarter-point hike on Dec 9 and says a half point should be considered if core prices keep rising 0.3% a month.
   date: 2026-11

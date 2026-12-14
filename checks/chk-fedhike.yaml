@@ -1,10 +1,10 @@
 id: chk-fedhike
 label: 'Check · by Dec 31, 2026: the Fed raises rates again'
 order: 10
-prob: 98
-prevProb: 95
+prob: 100
+prevProb: 98
 resolvesBy: '2026-12-31'
-resolved: null
-note: Kalshi prices about 98% for a quarter-point hike at the Dec 8–9 meeting, up from 95%, even after November payrolls slipped. Resolves after the December decision.
-source: Kalshi
-url: https://kalshi.com/economics/fed-rate-odds
+resolved: 'yes'
+note: Resolved yes on 2026-12-09; last forecast 98%. The Fed raised its range a quarter point to 4.00–4.25% in a 12–0 vote.
+source: Federal Reserve, via StockTitan
+url: https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026

@@ -5,19 +5,19 @@ short: How much AI accelerates the labs' own research by the end of 2029, from a
 domain: ai
 area: ai
 order: 22
-read: METR's mostly redacted review of Anthropic found capability progress running about twice its earlier pace, about 80% thanks to AI, with no clear bottleneck for a year. That is still under 3 times, and AI's autonomous share of the most important training research is not yet large.
+read: Anthropic says its unreleased Model 7 crossed its warning line for automated AI research on observed evidence, and it delayed its next training run to January. METR measured about twice the earlier pace, still under 3 times.
 outcomes:
 - key: tool
   label: A strong tool
   says: It helps, but research runs under 3× faster
-  prob: 44
+  prob: 43
   prevProb: 44
   desc: AI handles most coding and many experiments, but overall AI research moves less than 3 times faster than it would without AI, and people still set the direction.
   ifThen: Steady, fast progress on today's trend. Labs stay human-led and gains show up as faster products rather than sudden jumps.
 - key: major
   label: A major speedup
   says: Yes, research runs 3 to 10× faster
-  prob: 40
+  prob: 41
   prevProb: 40
   desc: A lab credibly reports AI running most research end to end, or a measured speedup of 3 to 10 times, close to OpenAI's goal of an automated AI researcher by March 2028.
   ifThen: Capabilities improve noticeably faster each year, small research teams can do what big ones did, and pressure grows for oversight of AI-run research.
@@ -41,10 +41,10 @@ anchors:
   what: Says by its own measures it reached an automated research intern that handles multi-day tasks, and still aims for an automated AI researcher by March 2028.
   date: 2026-09
   url: https://engadget.com/2251859/openai-says-it-reached-its-goal-of-creating-an-automated-research-intern/
-- who: METR survey
-  what: The median of 349 technical workers put AI's boost to the value of their work at 1.4 to 2 times; self-reports likely run high.
-  date: 2026-05
-  url: https://evals.alignment.org/blog/2026-05-11-ai-usage-survey/
+- who: Anthropic (via The Decoder)
+  what: Says Model 7 crossed its automated AI research threshold on observed evidence and raised that risk from low to uncertain.
+  date: 2026-12
+  url: https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/
 - who: AI Futures Project
   what: Puts today's coding speedup at about 2 times, against roughly 20 times needed for a fully automated coder; the medians for that coder range from late 2027 to 2030.
   date: 2026-08

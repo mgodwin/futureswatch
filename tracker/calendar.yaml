@@ -166,18 +166,24 @@
   event: US federal funding runs out
   why: A shutdown or a bill that limits Iran war funding would shift recession and Gulf odds.
   url: https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war
-- id: 2026-10-12-update
-  date: '2026-12-14'
-  when: Dec 14
-  event: Next Futures Watch update
-  why: Weekly re-check of every signal and the odds.
-  url: null
 - id: 2026-12-10-g20
   date: '2026-12-14'
   when: Dec 14–15
   event: G20 summit, Miami
-  why: Another US–China touchpoint before the trade truce runs out.
+  why: Trump meets Xi as the trade truce is due to be extended; a fourth meeting this year.
   url: https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20
+- id: 2026-10-12-update
+  date: '2026-12-21'
+  when: Dec 21
+  event: Next Futures Watch update
+  why: Weekly re-check of every signal and the odds.
+  url: null
+- id: 2026-12-22-pjm-results
+  date: '2026-12-22'
+  when: Dec 22
+  event: PJM capacity auction results for 2029/30
+  why: A fourth straight clear at the price cap and another shortfall would keep the grid strained.
+  url: https://wp.optionbeast.com/2026/12/13/pjms-capacity-auction-closes-tuesday-five-states-tried-to-stop-it/
 - id: 2026-12-29-caseshiller
   date: '2026-12-29'
   when: Dec 29
@@ -194,8 +200,14 @@
   date: '2026-12-31'
   when: Dec 31
   event: Year-end LMArena leaderboard
-  why: Resolves the top-model check; markets favor Google about 84%.
+  why: Resolves the top-model check; markets favor Google about 88%.
   url: https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026
+- id: 2026-12-31-ukraine-truce
+  date: '2026-12-31'
+  when: Dec 31–Jan 2
+  event: Russia–Ukraine New Year truce
+  why: Whether the first agreed truce holds tests the odds of a longer ceasefire.
+  url: https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold
 - id: 2027-01-03-congress
   date: '2027-01-03'
   when: Jan 3, 2027
@@ -212,7 +224,7 @@
   date: '2027-01-10'
   when: Jan 10, 2027
   event: US–China tariff truce expires
-  why: The extended truce lapses unless renewed or replaced; a major Taiwan and trade signal.
+  why: Trump said on Dec 10 the truce will be extended but gave no length; a lapse would be a major Taiwan and trade signal.
   url: https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/092426-us-says-trade-truce-with-china-extended-till-jan-10-2027-ahead-of-trump-xi-meet
 - id: 2027-01-13-cpi
   date: '2027-01-13'
@@ -242,7 +254,7 @@
   date: '2027-01-27'
   when: Jan 26–27, 2027
   event: Fed rate decision
-  why: Markets price about 54% for another hike; resolves the January Fed check.
+  why: Markets price about 74% for another hike; resolves the January Fed check.
   url: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 - id: 2027-03-31-ascend
   date: '2027-03-31'

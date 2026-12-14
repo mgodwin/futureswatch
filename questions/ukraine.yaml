@@ -5,7 +5,7 @@ short: The Russia–Ukraine war at the end of 2029.
 domain: geopolitics
 area: world
 order: 10
-read: Talks have produced a prisoner swap but no ceasefire, and the Kremlin says no new three-way round is agreed before New Year. Markets cut the odds of a deal by March but still see one as likely by the end of 2027.
+read: Both sides agreed short truces over New Year and Orthodox Christmas and a large prisoner swap, but no lasting deal. Markets cut the odds of a ceasefire of 10 days or more to about 11% by March and 33% by the end of 2027.
 outcomes:
 - key: ceasefire
   label: Durable ceasefire or deal
@@ -37,10 +37,10 @@ anchors:
   what: Trump waived nearly all sanctions in the Graham Act on Oct 16, two days before they took effect; Zelensky criticized the move.
   date: 2026-10
   url: https://www.rferl.org/a/trump-waives-graham-act-sanctions-on-russia/33878335.html
-- who: Kremlin (via TASS)
-  what: No new three-way round is agreed before New Year, though the Kremlin says talks have not stalled.
+- who: Al Jazeera
+  what: Russia and Ukraine backed truces for Dec 31–Jan 2 and Jan 6–8 and a 3,404-prisoner swap; no wider talks are set.
   date: 2026-12
-  url: https://tass.com/politics/2230707
+  url: https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold
 - who: Metaculus forecasters
   what: About 15% for a ceasefire in 2026; the median ceasefire date is November 2027.
   date: 2026-07
@@ -54,9 +54,9 @@ anchors:
   date: 2026-09
   url: https://www.kuow.org/npr-news/2026-09-15/nato-jets-down-drone-in-lithuanian-airspace
 - who: Polymarket
-  what: About 6% for a ceasefire agreement by the end of 2026, 21% by March 2027 and 67% by the end of 2027.
+  what: About 11% for a ceasefire of 10+ days by March 2027 and 33% by the end of 2027; a ceasefire-agreement market settled yes on the holiday truces.
   date: 2026-12
-  url: https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by
+  url: https://polymarket.com/event/russia-x-ukraine-ceasefire-by
 signals:
 - ukraine
 - gpr

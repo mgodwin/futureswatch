@@ -1,0 +1,10 @@
+id: chk-ukrtruce
+label: 'Check · by Mar 31, 2027: Russia and Ukraine hold a ceasefire of 10+ days'
+order: 20
+prob: 11
+prevProb: 11
+resolvesBy: '2027-03-31'
+resolved: null
+note: Polymarket prices about 11% for a general ceasefire lasting at least 10 days by Mar 31, 2027. The short holiday truces agreed in December would not count on their own.
+source: Polymarket
+url: https://polymarket.com/event/russia-x-ukraine-ceasefire-by

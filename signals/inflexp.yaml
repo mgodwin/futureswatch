@@ -4,11 +4,11 @@ name: Inflation expectations (5-year)
 domain: markets
 order: 84
 measures: Average yearly CPI inflation over the next five years implied by Treasury bond prices.
-value: 2.12%
-asOf: '2026-12-04'
+value: 2.09%
+asOf: '2026-12-11'
 trend: down
 leans: neutral
-note: Down from 2.20% on Dec 1 as oil and jobs data softened. Markets still expect energy-driven inflation to fade. Secondary source mirroring FRED.
+note: Down from 2.12% a week earlier as oil fell 7.5%, even though core CPI rose to 2.9%. Secondary source mirroring FRED.
 watch: Above 2.8% says inflation is becoming entrenched. Below 2% would point to cheaper living ahead.
 cadence: Daily
 source: FRED data, via FinzData

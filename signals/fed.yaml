@@ -4,12 +4,12 @@ name: Fed rate & inflation
 domain: markets
 order: 18
 measures: The Fed's policy rate and consumer price inflation.
-value: 3.75–4.00% · CPI 3.7%
-asOf: '2026-12-07'
+value: 4.00–4.25% · CPI 3.7%
+asOf: '2026-12-10'
 trend: up
 leans: hangover
-note: No new CPI yet; November inflation lands Dec 10. Kalshi prices about 98% for a quarter-point hike on Dec 9 and 55% for another in January.
+note: The Fed raised rates a quarter point on Dec 9 in a 12–0 vote, and its median official sees two more hikes in 2027. November CPI held at 3.7% while core rose to 2.9%. Kalshi prices about 74% for another hike in January.
 watch: More hikes, or core inflation above 3%, point to Hangover. Cuts with inflation under 3% ease it.
 cadence: Monthly CPI; Fed every six weeks or so
-source: BLS; Kalshi
-url: https://kalshi.com/economics/fed-rate-odds
+source: Federal Reserve; BLS; Kalshi
+url: https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026

@@ -1,16 +1,16 @@
 title: Futures Watch 2030
 repo: mgodwin/futureswatch
 horizon: '2029-12-31'
-week: 9
-updatedAt: '2026-12-07'
-nextUpdate: '2026-12-14'
-headline: Anthropic pauses its next training run and Nvidia delays its filing, nudging six questions a point each while every world holds and Steady Climb and Takeoff stay tied at 27%.
+week: 10
+updatedAt: '2026-12-14'
+nextUpdate: '2026-12-21'
+headline: The Fed hikes and AI credit worries spread, so Hangover rises to tie Steady Climb at 26% and Takeoff leads alone at 27%; two checks resolve yes.
 thisWeek:
-- 'This update covers Nov 30 to Dec 7. No world moved: Steady Climb and Takeoff stay tied at 27%, Hangover holds at 25% and Fracture at 21%. Black Mirror and Cyberpunk stay tied as the likeliest sci-fi futures at 29% each. No world has moved the same way three updates running, so no drift check was needed.'
-- Anthropic paused its next frontier training run for at least six weeks and OpenAI proposed capability ceilings, so a lab-led slowdown rose a point to 33%. AI stocks fell after Nvidia delayed its quarterly filing over control weaknesses and OpenAI's revenue was reported flat, so a crash-and-recover path rose a point to 47%. Kalshi's 2027 recession odds held at 26% after swinging between 24% and 31%, as payrolls slipped 6,000 but unemployment fell to 4.0%.
-- Elsewhere, Trump said the US no longer needs a deal with Iran, nudging the Gulf a point toward simmering. November ran 2.05°C above preindustrial, the first month above 2°C, and a hotter-than-1.6°C path rose to 19%. A new permitting law and higher tariff estimates moved the grid and trade-bloc questions a point each. No question changed its leading outcome or focus band, so Most likely 2030 is unchanged.
-- No checks resolved, and the running Brier score stays 0.07 over four checks. Kalshi now prices a December Fed hike at 98%, Google's odds of the top model at year-end rose to 84%, and Ukraine ceasefire odds by March fell to 21%. No contributor proposals or issues were pending.
-- 'Next week: the Fed decides on Dec 9, which resolves the Fed-hike check, and Nvidia''s delayed filing is due the same day. November inflation lands Dec 10, federal funding runs out Dec 11, PJM''s capacity auction runs Dec 9–15 and Trump and Xi may meet at the G20 in Miami on Dec 14–15.'
+- This update covers Dec 7 to Dec 14. Hangover rises a point to 26% and Steady Climb slips to 26%, so Takeoff now leads alone at 27%. Fracture holds at 21%. Cyberpunk now leads the sci-fi lens alone at 29%, with Black Mirror at 28%. No world has moved the same way three updates running, so no drift check was needed.
+- The Fed raised rates to 4.00–4.25% on Dec 9, and its median official sees two more hikes in 2027. November CPI held at 3.7% while core rose to 2.9%. Kalshi's 2027 recession odds rose to about 28%, so no-recession odds fell a point to 48%. Nscale paused a data center for lack of financing and junk spreads widened to 3.76 points, so a deep AI bust rose a point to 26%.
+- In AI, Anthropic said its unreleased Model 7 crossed its warning line for automated AI research and delayed its next training run to January; a major research speedup rose a point to 41%. Suspected AI-assisted attacks disrupted jobless systems in 17 states, so a major AI-cyber incident rose to 40% and emergency brakes to 20%. No question changed its leading outcome or focus band, so Most likely 2030 is unchanged.
+- 'Two checks resolved yes: the December Fed hike (forecast 98%) and a Russia–Ukraine ceasefire agreement by March (forecast 21%), after both sides agreed short holiday truces. The running Brier score rises to 0.15 over six checks. A new check tracks a ceasefire of 10+ days by March, at 11%. The Fed''s January hike check rose to 74%. No contributor proposals or issues were pending.'
+- 'Next week: PJM''s capacity auction results on Dec 22, whether the US–China truce extension gets a length after Trump meets Xi at the G20, and the Ukraine prisoner swap set for Dec 15–16. Also watch whether the Houthi strikes on Saudi oil sites widen the Gulf war.'
 scorecard:
 - brier: 0.203
   forecast: 55
@@ -36,3 +36,15 @@ scorecard:
   label: 'Check · by Dec 31, 2026: Anthropic shares start trading'
   outcome: 'yes'
   resolvedOn: '2026-11-19'
+- brier: 0.0
+  forecast: 98
+  id: chk-fedhike
+  label: 'Check · by Dec 31, 2026: the Fed raises rates again'
+  outcome: 'yes'
+  resolvedOn: '2026-12-09'
+- brier: 0.624
+  forecast: 21
+  id: chk-ukrceasefire
+  label: 'Check · by Mar 31, 2027: Russia and Ukraine agree a ceasefire'
+  outcome: 'yes'
+  resolvedOn: '2026-12-12'

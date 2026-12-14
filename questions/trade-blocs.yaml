@@ -11,14 +11,14 @@ outcomes:
   label: Rolled back
   says: Tariffs come back down toward normal
   prob: 29
-  prevProb: 30
+  prevProb: 29
   desc: The average effective tariff rate is under 8% at the end of 2029, after deals, court rulings or a new administration cut tariffs.
   ifThen: Goods prices ease, supply chains stop reshuffling, and trade is no longer a source of Fracture risk.
 - key: stayshigh
   label: Stays high
   says: Tariffs stay high, but trade keeps flowing
   prob: 56
-  prevProb: 55
+  prevProb: 56
   desc: The rate stays between 8% and 20%, with truces renewed and no broad decoupling from China.
   ifThen: A permanent tax on imports that keeps goods inflation sticky, but no split into rival blocs.
 - key: blocs

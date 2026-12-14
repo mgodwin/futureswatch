@@ -1,0 +1,119 @@
+date: '2026-12-14'
+week: 10
+headline: The Fed hikes and AI credit worries spread, so Hangover rises to tie Steady Climb at 26% and Takeoff leads alone at 27%; two checks resolve yes.
+summary: This update covers Dec 7 to Dec 14. The Fed hiked and penciled in two more hikes, Kalshi's 2027 recession odds rose to 28%, and AI builders' credit got tighter as Nscale paused a data center. Hangover rises a point to tie Steady Climb, and the Fed and Ukraine checks both resolved yes.
+changes:
+- target: 'Recession: No recession'
+  from: 49
+  to: 48
+  why: Kalshi's 2027 recession odds rose to about 28% from 26% after the Fed hiked and signaled two more hikes (rule a); one point.
+  url: https://www.frenzycap.com/predictions/event/kalshi/KXRECSSNBER-27
+- target: 'Recession: Mild recession'
+  from: 35
+  to: 36
+  why: Same market move; claims stay near record lows, so the point goes to a mild downturn.
+  url: https://www.frenzycap.com/predictions/event/kalshi/KXRECSSNBER-27
+- target: 'AI boom: Sustained build-out'
+  from: 28
+  to: 27
+  why: Nscale paused a data center for lack of financing and junk spreads widened to 3.76 points; no cited market moved, so one point.
+  url: https://reflectionsofreality.substack.com/p/polymarketkalshi-macro-weekly-2026-058
+- target: 'AI boom: Deep bust'
+  from: 25
+  to: 26
+  why: Same news, plus rising recession odds; Polymarket gives about 35% that Nscale defaults before 2028.
+  url: https://reflectionsofreality.substack.com/p/polymarketkalshi-macro-weekly-2026-058
+- target: 'AI cyber: Contained'
+  from: 53
+  to: 52
+  why: Suspected AI-assisted attacks disrupted jobless systems in 17 states; AI's role and the damage are unconfirmed, so one point.
+  url: https://wpnews.pro/news/trump-orders-federal-cybersecurity-review-after-suspected-ai-assisted-attacks-in
+- target: 'AI cyber: Major incident'
+  from: 39
+  to: 40
+  why: Same attacks, which led Maryland to declare an emergency; no $1B damage figure, so the watch line is not crossed.
+  url: https://wpnews.pro/news/trump-orders-federal-cybersecurity-review-after-suspected-ai-assisted-attacks-in
+- target: 'AI control: Managed release'
+  from: 65
+  to: 64
+  why: The White House ordered agencies to fix exposed systems and California moved toward a cap on recursive self-improvement; judgment, one point.
+  url: https://industrialcyber.co/threats-attacks/white-house-issues-nspm-19-to-address-super-intelligence-enabled-cyber-threats-strengthen-critical-infrastructure-defenses/
+- target: 'AI control: Emergency brakes'
+  from: 19
+  to: 20
+  why: A higher major-cyber risk moves control toward brakes, as the consistency rules require.
+  url: https://industrialcyber.co/threats-attacks/white-house-issues-nspm-19-to-address-super-intelligence-enabled-cyber-threats-strengthen-critical-infrastructure-defenses/
+- target: 'AI self-improvement: A strong tool'
+  from: 44
+  to: 43
+  why: Anthropic says Model 7 crossed its automated AI research threshold on observed evidence; no measured 3× speedup, so one point.
+  url: https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/
+- target: 'AI self-improvement: A major speedup'
+  from: 40
+  to: 41
+  why: Same report; Anthropic raised that risk from low to uncertain and delayed its next training run.
+  url: https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/
+- target: 'World: Steady Climb'
+  from: 27
+  to: 26
+  why: Recession odds rose and the Fed signaled more hikes, so a point moves to Hangover.
+  url: https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026
+- target: 'World: Hangover'
+  from: 25
+  to: 26
+  why: Recession odds up two points and AI bust odds up one, with tighter credit for AI builders.
+  url: https://www.frenzycap.com/predictions/event/kalshi/KXRECSSNBER-27
+- target: Black Mirror (sci-fi)
+  from: 29
+  to: 28
+  why: Tracks Steady Climb, which slipped a point.
+  url: https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026
+- target: Dystopia (sci-fi)
+  from: 15
+  to: 16
+  why: Emergency-brake odds rose and a state declared an emergency over AI-assisted attacks; one point.
+  url: https://wpnews.pro/news/trump-orders-federal-cybersecurity-review-after-suspected-ai-assisted-attacks-in
+- target: 'Check: The Fed raises rates again by Dec 31'
+  from: 98
+  to: 100
+  why: 'Resolved yes: the Fed raised its range to 4.00–4.25% on Dec 9.'
+  url: https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026
+- target: 'Check: Russia and Ukraine agree a ceasefire by Mar 31'
+  from: 21
+  to: 100
+  why: 'Resolved yes: both sides agreed holiday truces on Dec 11–12, and Polymarket''s agreement market settled yes.'
+  url: https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold
+- target: 'Check: The Fed hikes at its January meeting'
+  from: 55
+  to: 74
+  why: Kalshi and Polymarket both price about 74% after the December hike and a 2.9% core CPI.
+  url: https://unusualwhales.com/news/fed-january-hike-odds-rise-2026-12-12
+- target: 'Check: Google has the top model on LMArena'
+  from: 84
+  to: 88
+  why: Polymarket rose to about 88% for Google; Anthropic is at 8% and OpenAI 3%.
+  url: https://www.frenzycap.com/predictions/event/polymarket/which-company-has-best-ai-model-end-of-2026
+- target: 'Check: NASA ranks 2026 the warmest year'
+  from: 95
+  to: 96
+  why: Polymarket edged up to about 96%.
+  url: https://polymarket.com/event/where-will-2026-rank-among-the-hottest-years-on-record
+news:
+- text: The Fed raised rates a quarter point to 4.00–4.25% in a 12–0 vote, and its median official sees two more hikes in 2027.
+  date: '2026-12-09'
+  url: https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026
+- text: November CPI held at 3.7% as gasoline fell, while core inflation rose to 2.9%.
+  date: '2026-12-10'
+  url: https://www.cbsnews.com/news/cpi-report-inflation-november-2026/
+- text: Anthropic said its unreleased Model 7 crossed its warning line for automated AI research and delayed its next training run to January.
+  date: '2026-12-10'
+  url: https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/
+- text: Suspected AI-assisted attacks disrupted unemployment systems in at least 17 states, and the White House ordered agencies to fix exposed systems.
+  date: '2026-12-11'
+  url: https://wpnews.pro/news/trump-orders-federal-cybersecurity-review-after-suspected-ai-assisted-attacks-in
+- text: Russia and Ukraine agreed Trump-brokered truces over New Year and Orthodox Christmas, plus a 3,404-prisoner swap.
+  date: '2026-12-12'
+  url: https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold
+- text: Brent fell 7.5% on the week to $84.77 as Israel's new prime minister was seen as less hawkish on Iran.
+  date: '2026-12-11'
+  url: https://buttondown.com/bertbeck/archive/energy-edge-after-market-recap-friday-december-11/

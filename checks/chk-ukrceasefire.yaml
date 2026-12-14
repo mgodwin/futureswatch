@@ -1,10 +1,10 @@
 id: chk-ukrceasefire
 label: 'Check · by Mar 31, 2027: Russia and Ukraine agree a ceasefire'
 order: 16
-prob: 21
-prevProb: 26
+prob: 100
+prevProb: 21
 resolvesBy: '2027-03-31'
-resolved: null
-note: Polymarket prices about 21% for a ceasefire agreement by Mar 31, 2027, down from 26%, and 6% by year-end. The Kremlin says no new three-way round is agreed before New Year.
+resolved: 'yes'
+note: Resolved yes on 2026-12-12; last forecast 21%. Both sides agreed Trump-brokered truces for Dec 31–Jan 2 and Jan 6–8, and Polymarket's ceasefire-agreement market settled yes. They are short pauses, not a lasting deal.
 source: Polymarket
 url: https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by
