@@ -1,0 +1,17 @@
+id: hivemind
+name: Hive Mind
+order: 8
+prob: 5
+prevProb: 5
+tagline: Comfortable, connected, and less and less our own.
+inspiredBy: Star Trek's Borg, E. M. Forster's The Machine Stops, WALL-E
+summary: 'People hand more and more of their thinking and choices to a few shared AI systems: what to read, buy, believe and say. Nothing is forced and life gets easier, but tastes and opinions converge and individual agency quietly fades. Unlike Cyberpunk, it is smooth and uniform rather than fractured and unequal.'
+read: New this week. It splits off the far end of Black Mirror, where AI assistants and companions stop being tools and start doing the deciding. About a quarter of US adults already use a chatbot daily, but nothing yet shows people giving up their own judgment at scale, so it starts small at 5%.
+signs:
+- Most adults use an AI assistant daily, and a few systems handle most searches, purchases and messages
+- AI companions and agents act for people by default, not on request
+- Studies find opinions, writing and tastes converging, and skills fading among heavy users
+drivers:
+- ai-capability
+- ai-boom
+- ai-control

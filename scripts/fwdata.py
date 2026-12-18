@@ -18,7 +18,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 WORLD_IDS = ["climb", "takeoff", "hangover", "fracture"]
-SCIFI_IDS = ["utopia", "solarpunk", "singularity", "cyberpunk", "blackmirror", "dystopia", "collapse"]
+SCIFI_IDS = ["utopia", "solarpunk", "singularity", "cyberpunk", "blackmirror", "dystopia", "hivemind", "collapse"]
 LEANS = set(WORLD_IDS) | {"neutral"}
 TRENDS = {"up", "down", "flat"}
 TRACKING = {"active", "proposed"}

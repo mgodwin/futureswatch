@@ -1,6 +1,6 @@
 # Futures Watch 2030
 
-An open scenario forecast for the years to the end of 2029. It gives odds on four ways the period could go (Steady Climb, Takeoff, Hangover and Fracture), reads the same evidence as seven sci-fi futures, and tracks the big what-ifs, signals and milestones behind them. Everything is re-scored every week against prediction markets, expert forecasts and live data.
+An open scenario forecast for the years to the end of 2029. It gives odds on four ways the period could go (Steady Climb, Takeoff, Hangover and Fracture), reads the same evidence as eight sci-fi futures, and tracks the big what-ifs, signals and milestones behind them. Everything is re-scored every week against prediction markets, expert forecasts and live data.
 
 The site rebuilds from the files in this repo. The odds are refreshed every Monday, and each weekly update arrives as a pull request, so you can see every number that moved and why.
 
@@ -10,7 +10,7 @@ The site rebuilds from the files in this repo. The odds are refreshed every Mond
 
 ```
 worlds/        the four worlds, one file each, odds sum to 100
-scifi/         the seven sci-fi futures, odds sum to 100
+scifi/         the eight sci-fi futures, odds sum to 100
 questions/     the big what-ifs: outcomes, forecaster anchors, linked signals
 signals/       indicators re-checked weekly: latest reading, thresholds, source
 readings/      one CSV per signal: every weekly reading, for the history charts
