@@ -1,0 +1,15 @@
+id: dailyai
+tracking: active
+name: Daily AI chatbot use
+domain: ai
+order: 107
+measures: Share of US adults who use an AI chatbot at least once a day, from Pew Research Center's survey.
+value: 24%
+asOf: 2026-02
+trend: up
+leans: takeoff
+note: Half of US adults now use chatbots at all, up from a third in 2024. 4% say they use them almost constantly, 10% for emotional support or advice and 4% for companionship. ChatGPT alone was nearing a billion weekly users by mid-2026.
+watch: Daily use above 40%, or companionship use in double digits, points toward the Hive Mind sci-fi future and fast diffusion. Use flattening near a quarter of adults supports Black Mirror and Steady Climb.
+cadence: Yearly
+source: Pew Research Center
+url: https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026-chatbots-smart-devices-and-views-on-impact/

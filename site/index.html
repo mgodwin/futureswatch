@@ -23,7 +23,7 @@
   --bar: #33424b; --bar-soft: #a9b6be;
   --w-climb: #2a78d6; --w-takeoff: #eb6834; --w-hangover: #1baf7a; --w-fracture: #eda100;
   --sf-utopia: #3f6fd8; --sf-solarpunk: #3d9a45; --sf-singularity: #8a52e0; --sf-cyberpunk: #d63a8e;
-  --sf-blackmirror: #56636b; --sf-dystopia: #b9521c; --sf-collapse: #8f6a1e;
+  --sf-blackmirror: #56636b; --sf-dystopia: #b9521c; --sf-hivemind: #1f8a7a; --sf-collapse: #8f6a1e;
   --c1: #33424b; --c2: #178a8d; --c3: #9a4d8f; --c4: #b07a12;
   --f-display: "Archivo", "Arial Narrow", system-ui, sans-serif;
   --f-body: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -38,7 +38,7 @@
     --bar: #cdd6db; --bar-soft: #4b5861;
     --w-climb: #3987e5; --w-takeoff: #d95926; --w-hangover: #199e70; --w-fracture: #c98500;
     --sf-utopia: #6b93ee; --sf-solarpunk: #5cb865; --sf-singularity: #a782f0; --sf-cyberpunk: #ec64aa;
-    --sf-blackmirror: #8a979f; --sf-dystopia: #dc7442; --sf-collapse: #c09544;
+    --sf-blackmirror: #8a979f; --sf-dystopia: #dc7442; --sf-hivemind: #3fbfa8; --sf-collapse: #c09544;
     --c1: #cdd6db; --c2: #3fc0c2; --c3: #d08ac4; --c4: #e0a83a;
   --a-ai: #86b6ff; --a-work: #f2a865; --a-money: #62d3a2; --a-health: #f394b0; --a-tech: #c4a8ff; --a-world: #e9c862;
     color-scheme: dark;
@@ -51,7 +51,7 @@
   --bar: #cdd6db; --bar-soft: #4b5861;
   --w-climb: #3987e5; --w-takeoff: #d95926; --w-hangover: #199e70; --w-fracture: #c98500;
   --sf-utopia: #6b93ee; --sf-solarpunk: #5cb865; --sf-singularity: #a782f0; --sf-cyberpunk: #ec64aa;
-  --sf-blackmirror: #8a979f; --sf-dystopia: #dc7442; --sf-collapse: #c09544;
+  --sf-blackmirror: #8a979f; --sf-dystopia: #dc7442; --sf-hivemind: #3fbfa8; --sf-collapse: #c09544;
   --c1: #cdd6db; --c2: #3fc0c2; --c3: #d08ac4; --c4: #e0a83a;
   --a-ai: #86b6ff; --a-work: #f2a865; --a-money: #62d3a2; --a-health: #f394b0; --a-tech: #c4a8ff; --a-world: #e9c862;
   color-scheme: dark;
@@ -418,7 +418,7 @@ footer p { margin: 0 0 6px; }
 (function () {
   "use strict";
   var WORLD_IDS = ["climb", "takeoff", "hangover", "fracture"];
-  var SF_IDS = ["utopia", "solarpunk", "singularity", "cyberpunk", "blackmirror", "dystopia", "collapse"];
+  var SF_IDS = ["utopia", "solarpunk", "singularity", "cyberpunk", "blackmirror", "dystopia", "hivemind", "collapse"];
   var Q_DOMAINS = { ai: "AI", economy: "Economy", energy: "Energy and climate", geopolitics: "Geopolitics", politics: "Politics", tech: "Tech", education: "Education", health: "Health" };
   var S_DOMAINS = { ai: "AI", jobs: "Jobs", markets: "Markets", energy: "Energy and climate", world: "Geopolitics and health", politics: "Politics", tech: "Tech", education: "Education" };
   var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -659,7 +659,7 @@ footer p { margin: 0 0 6px; }
       return '<li class="sf"><span class="nm"><span class="sw" style="background:' + sfcolor(f.id) + '"></span>' + esc(f.name) + '</span><span class="pc">' + num(f.prob) + "%" + deltaHtml(f.prob, f.prevProb) + "</span>" +
         bar(f.prob, sfcolor(f.id)) + '<p class="tg">' + esc(f.tagline) + "</p>" + det("sf-" + f.id, "The story and what it's built from", body) + "</li>";
     }).join("") + "</ol>";
-    return section("scifi", "Which sci-fi future are we in?", "The same evidence read as fiction: which story the end of 2029 would most resemble. Seven futures, odds add up to 100%.", h);
+    return section("scifi", "Which sci-fi future are we in?", "The same evidence read as fiction: which story the end of 2029 would most resemble. Eight futures, odds add up to 100%.", h);
   }
 
   function chipRow(map, present, key, label) {
@@ -809,7 +809,7 @@ footer p { margin: 0 0 6px; }
     D.milestones.concat(D.checks).forEach(function (m) { add(m.url, m.source || m.label); });
     var h = "<ol>" +
       "<li>The four worlds are classified in priority order. A war or pandemic that dominates the period counts as Fracture. Otherwise transformative AI counts as Takeoff. Otherwise an AI bust or recession that defines the period counts as Hangover. Everything else is Steady Climb.</li>" +
-      "<li>The sci-fi lens reads the same evidence as fiction, in priority order: Collapse, Singularity, Dystopia, Utopia, Solarpunk, Cyberpunk, and Black Mirror for the rest. No market prices these, so the odds are judgment built on the what-ifs.</li>" +
+      "<li>The sci-fi lens reads the same evidence as fiction, in priority order: Collapse, Singularity, Dystopia, Hive Mind, Utopia, Solarpunk, Cyberpunk, and Black Mirror for the rest. No market prices these, so the odds are judgment built on the what-ifs.</li>" +
       "<li>Starting odds come from forecasting platforms (Metaculus, Polymarket, Kalshi, Manifold), expert and institutional forecasts and historical base rates.</li>" +
       "<li>Every week each signal is re-checked against its thresholds. An outcome moves 2 points or more only when a cited market or forecast moved the same way, or a signal crossed its threshold. Moves are capped at 5 points a week unless a major event happens. Every change is logged with its reason and source.</li>" +
       "<li>These are judgment calls. Some markets trade thinly, some figures come from secondary reports, and lab-reported benchmarks are not independently verified.</li></ol>" +

@@ -43,13 +43,14 @@ Some questions don't feed the worlds directly but must stay consistent with othe
 
 ## The sci-fi lens
 
-The same evidence, read as fiction: which story would the world at the end of 2029 most resemble? The seven futures sum to 100 and are classified in priority order:
+The same evidence, read as fiction: which story would the world at the end of 2029 most resemble? The eight futures sum to 100 and are classified in priority order:
 
 | Future | Defined by | Weighed against |
 |---|---|---|
 | Collapse | A catastrophe breaks basic systems across a major region | Nuclear use, a pandemic over 1M deaths with breakdown, a NATO–Russia or US–China war. Stays well below Fracture. |
 | Singularity | AI systems do most research and key decisions | A slice of Takeoff; `ai-capability` transformative, `ai-control` open |
 | Dystopia | Emergency powers and mass surveillance define life in major countries | `ai-control` brakes, `gulf` regional, `taiwan` blockade, new surveillance or emergency-power laws |
+| Hive Mind | People hand their thinking and choices to a few shared AI systems, and individual agency fades | `ai-capability` transformative or jagged, `ai-boom` sustained, `ai-control` open; daily AI use (`dailyai`), AI companions and agents acting by default. Mostly a slice of Black Mirror; voluntary and uniform, unlike Dystopia (coerced) or Cyberpunk (fractured) |
 | Utopia | Transformative AI with broadly shared gains | A slice of Takeoff; `ai-control` managed, `ai-jobs` not mass |
 | Solarpunk | Clean energy and climate progress define the period | `climate` below, `power-grid` keeps up, `fusion` |
 | Cyberpunk | Tech races ahead while gains concentrate and work grows precarious | `ai-boom` sustained, `ai-jobs` absorbed or mass, `ai-cyber` major, AI market concentration |
