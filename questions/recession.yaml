@@ -11,14 +11,14 @@ outcomes:
   label: No recession
   says: No recession
   prob: 48
-  prevProb: 49
+  prevProb: 48
   desc: Growth continues; any slowdown stays shallow.
   ifThen: Rates and yields stay relatively high, and AI investment carries growth.
 - key: mild
   label: Mild recession
   says: A short, mild recession
   prob: 36
-  prevProb: 35
+  prevProb: 36
   desc: A short downturn; unemployment rises one to two points.
   ifThen: A year or so of layoffs and hiring freezes, followed by rate cuts.
 - key: severe

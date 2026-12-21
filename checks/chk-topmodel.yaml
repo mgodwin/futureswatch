@@ -1,10 +1,10 @@
 id: chk-topmodel
 label: 'Check · by Dec 31, 2026: Google has the top model on LMArena'
 order: 19
-prob: 88
-prevProb: 84
+prob: 9
+prevProb: 88
 resolvesBy: '2026-12-31'
 resolved: null
-note: Polymarket prices about 88% for Google, 8% for Anthropic and 3% for OpenAI to lead the LMArena text leaderboard at year-end, up from 84%. A Gemini 4 model holds first place now.
-source: Polymarket, via Frenzy Capital
-url: https://www.frenzycap.com/predictions/event/polymarket/which-company-has-best-ai-model-end-of-2026
+note: OpenAI's GPT-6.3 Astra took first place on LMArena's text board on Dec 15 at 1549, 21 points ahead of Gemini 4 Carbon. Polymarket now gives Google about 9%, OpenAI 74% and Anthropic 16%.
+source: Polymarket, via CoinStats
+url: https://coinstats.app/prediction-markets/odds/tech/which-company-has-best-ai-model-end-of-2026/

@@ -4,12 +4,12 @@ name: Russia–Ukraine war
 domain: world
 order: 29
 measures: Front-line momentum and the state of peace talks.
-value: Holiday truces agreed; no lasting deal
-asOf: '2026-12-12'
-trend: up
+value: Largest prisoner swap; truces stand
+asOf: '2026-12-17'
+trend: flat
 leans: neutral
-note: Both sides backed Trump-brokered truces over New Year and Orthodox Christmas and a 3,404-prisoner swap. Polymarket gives 11% for a ceasefire lasting 10+ days by March, down from 12%.
+note: Russia and Ukraine swapped 1,002 prisoners on Dec 16–17, the most of the war, and US envoys met both sides on truce violations. The New Year and Orthodox Christmas truces still stand; no wider talks are set.
 watch: Talks resuming or a ceasefire points to a durable deal. Russian gains above 500 km² a month, or NATO casualties, point to escalation.
 cadence: Daily
-source: Al Jazeera; Polymarket
-url: https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold
+source: The Defense Post
+url: https://thedefensepost.com/2026/12/17/kushner-witkoff-talks-ukraine-russia/

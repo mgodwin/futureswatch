@@ -5,19 +5,19 @@ short: The Russia–Ukraine war at the end of 2029.
 domain: geopolitics
 area: world
 order: 10
-read: Both sides agreed short truces over New Year and Orthodox Christmas and a large prisoner swap, but no lasting deal. Markets cut the odds of a ceasefire of 10 days or more to about 11% by March and 33% by the end of 2027.
+read: Russia and Ukraine made their largest prisoner swap of the war, and US envoys met both sides on policing the holiday truces. Markets give about 14% for a ceasefire of 10 days or more by March and 36% by the end of 2027, up from 33%.
 outcomes:
 - key: ceasefire
   label: Durable ceasefire or deal
   says: A ceasefire or deal holds
-  prob: 52
+  prob: 53
   prevProb: 52
   desc: Fighting has largely stopped under a ceasefire or settlement.
   ifThen: Lower energy and security risk in Europe, and a reconstruction boom.
 - key: continues
   label: War continues
   says: Still fighting at today's pace
-  prob: 44
+  prob: 43
   prevProb: 44
   desc: Active fighting continues at roughly today's intensity.
   ifThen: An ongoing drain on Europe, with periodic escalation scares.
@@ -54,9 +54,9 @@ anchors:
   date: 2026-09
   url: https://www.kuow.org/npr-news/2026-09-15/nato-jets-down-drone-in-lithuanian-airspace
 - who: Polymarket
-  what: About 11% for a ceasefire of 10+ days by March 2027 and 33% by the end of 2027; a ceasefire-agreement market settled yes on the holiday truces.
+  what: About 14% for a ceasefire of 10+ days by March 2027 and 36% by the end of 2027.
   date: 2026-12
-  url: https://polymarket.com/event/russia-x-ukraine-ceasefire-by
+  url: https://www.frenzycap.com/predictions/event/polymarket/russia-x-ukraine-ceasefire-by
 signals:
 - ukraine
 - gpr

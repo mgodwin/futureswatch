@@ -4,12 +4,12 @@ name: US electricity prices
 domain: energy
 order: 24
 measures: Average residential price per kilowatt-hour.
-value: 18.2¢ in 2026
-asOf: '2026-11-10'
+value: 18.15¢ in 2026
+asOf: '2026-12-08'
 trend: up
 leans: neutral
-note: EIA's November outlook keeps its 2026 estimate, up from 17.2¢ in 2025, with 18.7¢ forecast for 2027. The CPI electricity index rose 0.9% in October, seasonally adjusted.
+note: EIA's December outlook puts 2026 at 18.15¢, up from 17.2¢ in 2025, with 18.66¢ forecast for 2027, a 2.8% rise. Secondary report of EIA's table.
 watch: Rises above 5% a year signal stress. Under 3% signals the grid is keeping up.
 cadence: Monthly
-source: EIA; BLS
-url: https://www.eia.gov/outlooks/steo/report/elec_coal_renew.php
+source: EIA, via Global Oil Shock
+url: https://globaloilshock.com/en/countries/united-states/electricity-prices-2027/

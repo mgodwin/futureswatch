@@ -5,12 +5,12 @@ short: The Iran war and the Strait of Hormuz by the end of 2029.
 domain: geopolitics
 area: world
 order: 11
-read: Hormuz stays shut, with tanker attacks now a near-daily event. Trump said on Dec 1 the US no longer needs a deal with Iran, and Qatari and Pakistani mediation has stalled.
+read: Iran's Guards said four more tankers exploded around Hormuz on Dec 19, and a Houthi drone hit a gas facility in Jeddah the next day. Brent rose 6% on the week to $90, and no talks are under way.
 outcomes:
 - key: settled
   label: Settled
   says: 'Yes: Hormuz reopens and a ceasefire holds'
-  prob: 45
+  prob: 44
   prevProb: 45
   desc: Hormuz reopens and a durable ceasefire or deal holds.
   ifThen: Oil drifts back toward $70–80 and inflation pressure eases.
@@ -24,15 +24,15 @@ outcomes:
 - key: regional
   label: Regional war
   says: A wider Gulf war, with oil over $150
-  prob: 16
+  prob: 17
   prevProb: 16
   desc: A sustained wider war involving Gulf states, with oil above $150 for months.
   ifThen: An oil shock big enough to tip the world into recession.
 anchors:
-- who: CBS News
-  what: Houthi attacks over about a week killed at least 19 people in Saudi Arabia and targeted Riyadh's airport and Aramco's headquarters.
-  date: 2026-10
-  url: https://www.cbsnews.com/live-updates/iran-war-us-trump-strait-of-hormuz-yemen-houthis-saudi-arabia/
+- who: Al Jazeera
+  what: A Houthi drone hit the Khazeen gas facility in Jeddah on Dec 20, after a strike on a Jazan power station.
+  date: 2026-12
+  url: https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility
 - who: UK Maritime Trade Operations, via CBS
   what: October is the worst month for attacks on Hormuz shipping since March, with 10 in one week and one ship sunk.
   date: 2026-10

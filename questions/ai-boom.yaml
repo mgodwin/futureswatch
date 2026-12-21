@@ -11,7 +11,7 @@ outcomes:
   label: Sustained build-out
   says: No, AI spending keeps climbing
   prob: 27
-  prevProb: 28
+  prevProb: 27
   desc: Capex keeps rising through 2029; dips are brief.
   ifThen: Chip, power and data-center businesses keep booming, and AI adoption accelerates.
 - key: correction
@@ -25,7 +25,7 @@ outcomes:
   label: Deep bust
   says: It bursts and helps cause a recession
   prob: 26
-  prevProb: 25
+  prevProb: 26
   desc: The unwind feeds a recession, with losses on data-center debt.
   ifThen: 'The Hangover world: layoffs, falling asset prices and a slower AI rollout.'
 anchors:

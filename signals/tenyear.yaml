@@ -4,12 +4,12 @@ name: 10-year Treasury yield
 domain: markets
 order: 17
 measures: The US government's long-term borrowing cost, which sets the price of money for everyone else.
-value: ≈4.88%
-asOf: '2026-12-11'
-trend: down
+value: ≈4.98%
+asOf: '2026-12-18'
+trend: up
 leans: neutral
-note: Closed at 4.88% on Dec 11, a two-week low, down about 10 basis points on the week as oil fell after the Fed hike. Secondary source; FRED is blocked from here.
+note: Closed at 4.98% on Dec 18, up about 10 basis points on the week as oil rebounded and January hike odds rose. Secondary source; FRED is blocked from here.
 watch: Above 5.5% points to Hangover. Below 4.5% eases the pressure.
 cadence: Daily
-source: US Treasury market, via TechSSlash
-url: https://techsslash.com/treasury-yields-two-week-low-december-11/
+source: US Treasury market, via RiskCurve
+url: https://riskcurve.markets/10-year-treasury-yield

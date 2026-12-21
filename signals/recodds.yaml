@@ -5,10 +5,10 @@ domain: markets
 order: 19
 measures: Prediction-market probability of a US recession.
 value: ≈28% for 2027
-asOf: '2026-12-14'
-trend: up
+asOf: '2026-12-20'
+trend: flat
 leans: neutral
-note: Kalshi, up from 26% a week ago after the Fed hiked and signaled two more hikes in 2027. It traded near 30% in early December. It resolves on two quarters of falling GDP, not an NBER call.
+note: Kalshi, unchanged from a week ago at about 28%. Jobless claims at a 57-year low offset more expected Fed hikes. It resolves on two quarters of falling GDP, not an NBER call.
 watch: 2027 recession odds above 40% point to Hangover. Below 15% supports Steady Climb.
 cadence: Live
 source: Kalshi, via Frenzy Capital

@@ -1,0 +1,226 @@
+{
+ "date": "2026-12-21",
+ "milestones": {
+  "agiclaim": 70,
+  "aidrug": 5,
+  "chk-anthropicipo": 100,
+  "chk-enroll": 100,
+  "chk-fedhike": 100,
+  "chk-fedjan": 85,
+  "chk-hottest": 97,
+  "chk-house": 100,
+  "chk-senate": 100,
+  "chk-sparc": 25,
+  "chk-topmodel": 9,
+  "chk-ukrceasefire": 100,
+  "chk-ukrtruce": 14,
+  "fusiongrid": 5,
+  "humanoid": 65,
+  "mars": 10,
+  "moon": 40,
+  "nuclear": 3,
+  "quantum": 3,
+  "robotaxi": 75
+ },
+ "questions": {
+  "ai-boom": {
+   "sustained": 27,
+   "correction": 47,
+   "bust": 26
+  },
+  "ai-capability": {
+   "transformative": 35,
+   "jagged": 57,
+   "plateau": 8
+  },
+  "ai-control": {
+   "open": 15,
+   "managed": 64,
+   "brakes": 21
+  },
+  "ai-cyber": {
+   "contained": 51,
+   "major": 41,
+   "systemic": 8
+  },
+  "ai-jobs": {
+   "minimal": 41,
+   "absorbed": 47,
+   "mass": 12
+  },
+  "ai-loss-of-control": {
+   "contained": 71,
+   "major": 26,
+   "catastrophe": 3
+  },
+  "ai-race": {
+   "race": 54,
+   "paced": 33,
+   "binding": 13
+  },
+  "ai-self-improvement": {
+   "tool": 43,
+   "major": 41,
+   "runaway": 16
+  },
+  "climate": {
+   "below": 11,
+   "over": 70,
+   "wellover": 19
+  },
+  "cost-of-living": {
+   "cheaper": 19,
+   "normal": 47,
+   "sticky": 23,
+   "high": 11
+  },
+  "creative-work": {
+   "displaced": 22,
+   "reshaped": 60,
+   "intact": 18
+  },
+  "drivers": {
+   "stall": 8,
+   "spreading": 40,
+   "mainstream": 47,
+   "jobs-fall": 5
+  },
+  "energy-bills": {
+   "faster": 55,
+   "pace": 32,
+   "cheaper": 13
+  },
+  "fusion": {
+   "grid": 5,
+   "netgain": 35,
+   "neither": 60
+  },
+  "gulf": {
+   "settled": 44,
+   "simmering": 39,
+   "regional": 17
+  },
+  "higher-ed": {
+   "adapts": 50,
+   "squeezed": 40,
+   "unbundled": 10
+  },
+  "housing": {
+   "rise": 15,
+   "hold": 38,
+   "slide": 37,
+   "drop": 10
+  },
+  "humanoid-robots": {
+   "scale": 20,
+   "niche": 60,
+   "stall": 20
+  },
+  "inequality": {
+   "concentrate": 67,
+   "recover": 25,
+   "floor": 8
+  },
+  "longevity": {
+   "breakthrough": 3,
+   "rise": 46,
+   "stall": 40,
+   "fall": 11
+  },
+  "medicine": {
+   "incremental": 50,
+   "few": 40,
+   "wave": 10
+  },
+  "nuclear-restraint": {
+   "restraint": 75,
+   "test": 22,
+   "use": 3
+  },
+  "orbital-compute": {
+   "demos": 70,
+   "early": 24,
+   "scale": 6
+  },
+  "pandemic": {
+   "no": 94,
+   "yes": 6
+  },
+  "permanent-underclass": {
+   "reabsorbed": 52,
+   "scarred": 38,
+   "underclass": 10
+  },
+  "power-grid": {
+   "keepsup": 31,
+   "strained": 44,
+   "crisis": 25
+  },
+  "recession": {
+   "none": 48,
+   "mild": 36,
+   "severe": 16
+  },
+  "software-engineers": {
+   "grows": 25,
+   "squeeze": 55,
+   "decline": 20
+  },
+  "taiwan": {
+   "quo": 81,
+   "blockade": 14,
+   "war": 5
+  },
+  "trade-blocs": {
+   "rolledback": 29,
+   "stayshigh": 56,
+   "blocs": 15
+  },
+  "ukraine": {
+   "ceasefire": 53,
+   "continues": 43,
+   "nato": 4
+  },
+  "us-china-ai": {
+   "uslead": 56,
+   "parity": 37,
+   "chinalead": 7
+  },
+  "us-debt": {
+   "orderly": 55,
+   "stress": 35,
+   "crisis": 10
+  },
+  "us-power": {
+   "dtrifecta": 43,
+   "divided": 46,
+   "rtrifecta": 11
+  },
+  "us-transfer": {
+   "normal": 75,
+   "contested": 15,
+   "crisis": 10
+  },
+  "xr-glasses": {
+   "niche": 25,
+   "growing": 60,
+   "mainstream": 15
+  }
+ },
+ "scifi": {
+  "blackmirror": 23,
+  "collapse": 5,
+  "cyberpunk": 29,
+  "dystopia": 16,
+  "hivemind": 5,
+  "singularity": 10,
+  "solarpunk": 4,
+  "utopia": 8
+ },
+ "worlds": {
+  "climb": 25,
+  "fracture": 21,
+  "hangover": 26,
+  "takeoff": 28
+ }
+}
