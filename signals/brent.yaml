@@ -4,12 +4,12 @@ name: Oil price (Brent)
 domain: markets
 order: 20
 measures: Global benchmark crude price per barrel.
-value: $84.77 (Dec 11)
-asOf: '2026-12-11'
-trend: down
+value: $90.01 (Dec 18)
+asOf: '2026-12-18'
+trend: up
 leans: neutral
-note: Settled down 6% on Dec 11 and 7.5% on the week, as Israel's new prime minister was seen as less hawkish on Iran and Gulf exports recovered. Tanker attacks near Hormuz continue. Secondary source.
+note: Rose 6.2% on the week as Iran's Guards reported more tanker blasts near Hormuz and US crude stocks fell. Middle East exports run near prewar levels, which caps the rally. Secondary source.
 watch: Above $130 for weeks points to Fracture or Hangover. Below $80 eases inflation.
 cadence: Daily
-source: Energy Edge market recap
-url: https://buttondown.com/bertbeck/archive/energy-edge-after-market-recap-friday-december-11/
+source: EnergyNow (Reuters settlement)
+url: https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/

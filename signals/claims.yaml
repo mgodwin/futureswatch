@@ -4,12 +4,12 @@ name: Weekly jobless claims
 domain: jobs
 order: 97
 measures: New claims for US unemployment insurance, four-week average.
-value: 191,750 (4-week avg)
-asOf: '2026-12-05'
+value: 187,000 (4-week avg)
+asOf: '2026-12-12'
 trend: down
 leans: climb
-note: Initial claims rose 12,000 to 193,000 in the week to Dec 5, after a 57-year low. The four-week average eased to 191,750 and continuing claims fell to 1.66 million. Secondary source.
+note: Initial claims fell 14,000 to 181,000 in the week to Dec 12, and the four-week average hit its lowest since 1969. Continuing claims rose to 1.68 million. Secondary source.
 watch: A four-week average above 260,000 is a classic early recession sign and points to Hangover. Under 220,000 says layoffs stay rare.
 cadence: Weekly, Thursday
-source: Department of Labor, via Verified Investing
-url: https://verifiedinvesting.com/blogs/us-economic-metrics/jobless-claims-week-ending-december-5-2026
+source: Department of Labor, via StockAnalysis
+url: https://stockanalysis.com/news/jobless-claims-december-17-2026/

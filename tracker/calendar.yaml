@@ -172,18 +172,18 @@
   event: G20 summit, Miami
   why: Trump meets Xi as the trade truce is due to be extended; a fourth meeting this year.
   url: https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20
-- id: 2026-10-12-update
-  date: '2026-12-21'
-  when: Dec 21
-  event: Next Futures Watch update
-  why: Weekly re-check of every signal and the odds.
-  url: null
 - id: 2026-12-22-pjm-results
   date: '2026-12-22'
   when: Dec 22
   event: PJM capacity auction results for 2029/30
   why: A fourth straight clear at the price cap and another shortfall would keep the grid strained.
   url: https://wp.optionbeast.com/2026/12/13/pjms-capacity-auction-closes-tuesday-five-states-tried-to-stop-it/
+- id: 2026-10-12-update
+  date: '2026-12-28'
+  when: Dec 28
+  event: Next Futures Watch update
+  why: Weekly re-check of every signal and the odds.
+  url: null
 - id: 2026-12-29-caseshiller
   date: '2026-12-29'
   when: Dec 29
@@ -200,7 +200,7 @@
   date: '2026-12-31'
   when: Dec 31
   event: Year-end LMArena leaderboard
-  why: Resolves the top-model check; markets favor Google about 88%.
+  why: Resolves the top-model check; after GPT-6.3 Astra took first place, markets favor OpenAI about 74% and Google about 9%.
   url: https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026
 - id: 2026-12-31-ukraine-truce
   date: '2026-12-31'
@@ -224,7 +224,7 @@
   date: '2027-01-10'
   when: Jan 10, 2027
   event: US–China tariff truce expires
-  why: Trump said on Dec 10 the truce will be extended but gave no length; a lapse would be a major Taiwan and trade signal.
+  why: Trump and Xi met at the G20 on Dec 14–15 but set no extension; a lapse would be a major Taiwan and trade signal.
   url: https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/092426-us-says-trade-truce-with-china-extended-till-jan-10-2027-ahead-of-trump-xi-meet
 - id: 2027-01-13-cpi
   date: '2027-01-13'

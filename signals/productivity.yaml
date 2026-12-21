@@ -4,12 +4,12 @@ name: Labor productivity
 domain: jobs
 order: 14
 measures: Output per hour worked in the US nonfarm business sector, year over year.
-value: +2.1%
+value: +2.4%
 asOf: 2026-09
-trend: flat
+trend: up
 leans: climb
-note: Third-quarter preliminary reading. The quarter itself rose 3.6% annualized as output grew 3.7% while hours were nearly flat.
+note: Third-quarter revised reading, up from 2.1% first reported. The quarter itself rose 4.9% annualized, the fastest since 2020, and unit labor costs fell.
 watch: Above 3% with falling hours points to AI replacing workers (Takeoff). Above 2.5% with rising jobs is benign.
 cadence: Quarterly
 source: Bureau of Labor Statistics
-url: https://www.bls.gov/productivity/
+url: https://www.bls.gov/news.release/prod2.nr0.htm

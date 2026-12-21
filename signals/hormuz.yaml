@@ -4,12 +4,12 @@ name: Strait of Hormuz
 domain: world
 order: 30
 measures: Whether the Gulf's oil shipping lane is open, the main channel from the Iran war to world prices.
-value: Mines and attacks; Houthis hit Saudi sites
-asOf: '2026-12-13'
-trend: flat
+value: More tanker blasts; Houthis hit Jeddah gas site
+asOf: '2026-12-20'
+trend: up
 leans: fracture
-note: Iran says five tankers hit mines, and the Houthis claimed strikes on a Saudi pipeline and Jeddah port. Israel's new prime minister is seen as less hawkish on Iran, and Gulf exports are recovering.
+note: Iran's Guards said four tankers exploded around the strait on Dec 19, and a Houthi drone hit an LPG facility in Jeddah on Dec 20. No casualties reported and no talks under way.
 watch: Attacks on shipping or Gulf states point to Fracture. Transits reopening ease oil and inflation.
 cadence: Daily
-source: Khaleej Times; The Defense Post
-url: https://thedefensepost.com/2026/12/13/houthis-claim-five-attacks-on-saudi-pipeline-jeddah-port-riyadh/
+source: The Defense Post; Al Jazeera
+url: https://thedefensepost.com/2026/12/19/irans-guards-say-four-more-tankers-exploded-in-hormuz-in-one-day/

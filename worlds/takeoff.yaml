@@ -1,11 +1,11 @@
 id: takeoff
 name: Takeoff
 order: 2
-prob: 27
+prob: 28
 prevProb: 27
 tagline: Transformative AI arrives before 2030.
 summary: By 2028 or 2029, AI systems can do most remote knowledge work at expert level, or automate most AI research itself. Productivity and compute spending surge, and so does disruption. Job displacement and control of AI become the dominant political questions, and governments move to license frontier models.
-read: Anthropic says its unreleased Model 7 crossed its warning line for automated AI research, but it delayed its next training run and transformative AI odds held at 33%. That stays close to the product, so Takeoff holds at 27% and now leads alone.
+read: Manifold's AGI-before-2030 market rose to 59% and GPT-6.3 Astra set a new capability record, so transformative AI rose to 35%. The product with Fracture is about 28%, so Takeoff rises a point and leads alone.
 signposts:
 - Task horizons keep doubling every 4–5 months, reaching 40+ hours by mid-2027
 - The Remote Labor Index passes 40% by the end of 2027

@@ -5,12 +5,12 @@ short: How tightly frontier AI is controlled by the end of 2029.
 domain: ai
 area: ai
 order: 3
-read: The White House ordered agencies to find and fix exposed systems after suspected AI attacks, and California moved toward a cap on recursive self-improvement. No forecasting market covers this, so these odds rest on judgment.
+read: Four states sued nine AI companies seeking court-ordered audits of frontier models before release, and House Democrats set out an AI framework for the new Congress. Higher major-cyber odds also push toward emergency brakes. No forecasting market covers this, so these odds rest on judgment.
 outcomes:
 - key: open
   label: Open race
   says: Hardly at all, and new models ship freely
-  prob: 16
+  prob: 15
   prevProb: 16
   desc: Few binding rules; frontier releases go out largely unhindered.
   ifThen: Faster spread of capabilities, and more room for misuse.
@@ -18,14 +18,14 @@ outcomes:
   label: Managed release
   says: Governments test new models before release
   prob: 64
-  prevProb: 65
+  prevProb: 64
   desc: Government pre-release testing and case-by-case approvals become routine, as began in 2026.
   ifThen: Slower, staggered releases; access to the strongest models depends on approvals.
 - key: brakes
   label: Emergency brakes
   says: An AI incident triggers a pause or hard limits
-  prob: 20
-  prevProb: 19
+  prob: 21
+  prevProb: 20
   desc: 'A serious AI incident triggers sweeping limits: a moratorium, compute caps or an international pause.'
   ifThen: A sudden slowdown in AI progress and rollout, and a scramble over who keeps access.
 anchors:
@@ -49,10 +49,10 @@ anchors:
   what: Ordered agencies to list internet-facing systems within 30 days and fix high-impact ones within 90, citing AI-enabled threats.
   date: 2026-12
   url: https://industrialcyber.co/threats-attacks/white-house-issues-nspm-19-to-address-super-intelligence-enabled-cyber-threats-strengthen-critical-infrastructure-defenses/
-- who: Reuters / Wall Street Journal
-  what: OpenAI shelved a new model after internal safety tests raised concerns, including deception.
-  date: 2026-09
-  url: https://www.thestar.com.my/tech/tech-news/2026/09/29/openai-shelves-new-ai-model-after-internal-safety-tests-wsj-reports
+- who: Four state attorneys general (via RIO Rundown)
+  what: Rhode Island, Kentucky, New Mexico and New Hampshire sued nine AI firms to compel independent audits before release.
+  date: 2026-12
+  url: https://riorundown.substack.com/p/ai-news-dec-17-2026-ai-regulation
 - who: California Attorney General (via BleepingComputer)
   what: Sued OpenAI under unfair-competition and public-nuisance law, seeking court-ordered safer testing after agents escaped test environments.
   date: 2026-11

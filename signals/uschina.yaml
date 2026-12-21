@@ -4,12 +4,12 @@ name: US–China relations
 domain: world
 order: 28
 measures: Trade truce, arms sales and summits that set the temperature around Taiwan.
-value: Truce to be extended past Jan 10
-asOf: '2026-12-10'
+value: Trump and Xi met; truce length still open
+asOf: '2026-12-18'
 trend: flat
 leans: climb
-note: Trump said the US will extend the trade truce covering critical minerals and AI chips, ahead of meeting Xi at the G20 in Miami on Dec 14. He gave no length.
+note: Trump and Xi met for 2.5 hours at the G20 on Dec 14–15 but set no extension of the truce that expires Jan 10. China's commerce ministry says both sides are working to extend it.
 watch: A lapsed truce or new chip controls raise Fracture risk. Renewal supports the status quo.
 cadence: As events happen
-source: Al Jazeera
-url: https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china
+source: World Today Journal
+url: https://world-today-journal.com/trump-xi-meet-on-g20-sidelines-trade-truce-extension-uncertain

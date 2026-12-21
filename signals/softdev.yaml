@@ -5,10 +5,10 @@ domain: jobs
 order: 12
 measures: Indeed's index of software-development postings (February 2020 = 100).
 value: ≈82
-asOf: '2026-11-13'
-trend: up
+asOf: '2026-12-11'
+trend: flat
 leans: neutral
-note: About 18% below pre-pandemic and still edging up, from about 73 in June and 66 a year earlier.
+note: Hovered between 81.4 and 82.4 in early December, about 18% below pre-pandemic. Up from 66 a year earlier.
 watch: Below 65 signals deeper disruption. Above 85 signals recovery.
 cadence: Daily
 source: Indeed Hiring Lab via FRED

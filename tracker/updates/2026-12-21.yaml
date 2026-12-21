@@ -1,0 +1,124 @@
+date: '2026-12-21'
+week: 11
+headline: GPT-6.3 Astra sets a new capability record and AGI odds rise, so Takeoff edges up to lead at 28%; Google's top-model check falls to 9%.
+summary: This update covers Dec 14 to Dec 21. OpenAI's GPT-6.3 Astra took the top spot on Epoch's index and LMArena, and Manifold's AGI-before-2030 market rose to 59%, so transformative AI rises two points and Takeoff leads at 28%. Oil rebounded to $90 on new tanker attacks, and markets now see an 85% chance of a January Fed hike.
+changes:
+- target: 'AI capability: Transformative AI'
+  from: 33
+  to: 35
+  why: Manifold's AGI-before-2030 market rose to 59% from 52% (rule a), and GPT-6.3 Astra set a record 175 on Epoch's index; the Metaculus median also reads June 2030.
+  url: https://manifold.markets/RemNi/will-we-get-agi-before-2030
+- target: 'AI capability: Powerful but jagged'
+  from: 59
+  to: 57
+  why: Same market move; real-work tests still show uneven gains, so jagged stays the leading outcome.
+  url: https://manifold.markets/RemNi/will-we-get-agi-before-2030
+- target: 'AI cyber: Contained'
+  from: 52
+  to: 51
+  why: OpenAI rated GPT-6.3 Astra at its highest cyber-risk level; no new $1B incident, so one point.
+  url: https://deploymentsafety.openai.com/gpt-6-3-astra
+- target: 'AI cyber: Major incident'
+  from: 40
+  to: 41
+  why: Same rating, and Google's restricted Gemini Titanium found over 100 unknown flaws in 48 hours; capability, not damage, so one point.
+  url: https://deploymentsafety.openai.com/gpt-6-3-astra
+- target: 'AI control: Open race'
+  from: 16
+  to: 15
+  why: Four states sued nine AI firms for pre-release audits, and House Democrats set out an AI framework; judgment, one point.
+  url: https://riorundown.substack.com/p/ai-news-dec-17-2026-ai-regulation
+- target: 'AI control: Emergency brakes'
+  from: 20
+  to: 21
+  why: A higher major-cyber risk moves control toward brakes, as the consistency rules require.
+  url: https://deploymentsafety.openai.com/gpt-6-3-astra
+- target: 'Gulf war: Settled'
+  from: 45
+  to: 44
+  why: Iran's Guards reported four more tanker blasts and the Houthis hit a Jeddah gas site; no talks, so one point.
+  url: https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility
+- target: 'Gulf war: Regional war'
+  from: 16
+  to: 17
+  why: Same attacks; Brent rose 6% to $90 but stays far below the $130 watch line, so one point.
+  url: https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility
+- target: 'Longevity: No aging drug; life expectancy rises'
+  from: 45
+  to: 46
+  why: CDC final data put 2025 life expectancy at a record 79.3 years, up from 79.0; one point.
+  url: https://www.cdc.gov/nchs/pressroom/releases/20261217.html
+- target: 'Longevity: No aging drug; life expectancy stalls'
+  from: 41
+  to: 40
+  why: Same data; a second straight record gain makes a stall a little less likely.
+  url: https://www.cdc.gov/nchs/pressroom/releases/20261217.html
+- target: 'Ukraine: Durable ceasefire or deal'
+  from: 52
+  to: 53
+  why: Polymarket's end-2027 ceasefire odds rose to 36% from 33% after the war's largest prisoner swap; one point.
+  url: https://www.frenzycap.com/predictions/event/polymarket/russia-x-ukraine-ceasefire-by
+- target: 'Ukraine: War continues'
+  from: 44
+  to: 43
+  why: Same market move; no wider talks are set.
+  url: https://www.frenzycap.com/predictions/event/polymarket/russia-x-ukraine-ceasefire-by
+- target: 'World: Steady Climb'
+  from: 26
+  to: 25
+  why: Faster AI progress moves a point to Takeoff.
+  url: https://manifold.markets/RemNi/will-we-get-agi-before-2030
+- target: 'World: Takeoff'
+  from: 27
+  to: 28
+  why: Transformative AI at 35% times one minus Fracture at 21% is about 28%.
+  url: https://manifold.markets/RemNi/will-we-get-agi-before-2030
+- target: Black Mirror (sci-fi)
+  from: 24
+  to: 23
+  why: Tracks Steady Climb, which slipped a point.
+  url: https://manifold.markets/RemNi/will-we-get-agi-before-2030
+- target: Singularity (sci-fi)
+  from: 9
+  to: 10
+  why: Its driver, transformative AI, rose two points.
+  url: https://agihunt.info/en/p/1a27e809d1b1f1d4b09996c2425
+- target: 'Check: The Fed hikes at its January meeting'
+  from: 74
+  to: 85
+  why: Kalshi and Polymarket both price about 85% after jobless claims hit a 57-year low.
+  url: https://defirate.com/odds/fed-decision/
+- target: 'Check: Google has the top model on LMArena'
+  from: 88
+  to: 9
+  why: GPT-6.3 Astra took first place on LMArena on Dec 15, and Polymarket's Google price fell to about 9%; a discrete event in the cited market.
+  url: https://coinstats.app/prediction-markets/odds/tech/which-company-has-best-ai-model-end-of-2026/
+- target: 'Check: NASA ranks 2026 the warmest year'
+  from: 96
+  to: 97
+  why: Polymarket edged up to about 97%.
+  url: https://polymarket.com/event/where-will-2026-rank-among-the-hottest-years-on-record
+- target: 'Check: Russia and Ukraine hold a 10+ day ceasefire by Mar 31'
+  from: 11
+  to: 14
+  why: Polymarket rose to about 14% after the largest prisoner swap of the war.
+  url: https://www.frenzycap.com/predictions/event/polymarket/russia-x-ukraine-ceasefire-by
+news:
+- text: OpenAI's GPT-6.3 Astra took first place on LMArena's text board and scored a record 175 on Epoch's index; OpenAI rated it Critical for cyber risk.
+  date: '2026-12-16'
+  url: https://www.advanceintelligence.ai/story/2026-12-15-20
+- text: Russia and Ukraine swapped 1,002 prisoners, the most of the war, and US envoys met both sides on policing the holiday truces.
+  date: '2026-12-17'
+  url: https://thedefensepost.com/2026/12/17/kushner-witkoff-talks-ukraine-russia/
+- text: Four states sued nine US and Chinese AI companies to force independent audits of frontier models before release.
+  date: '2026-12-17'
+  url: https://riorundown.substack.com/p/ai-news-dec-17-2026-ai-regulation
+- text: Jobless claims fell to 181,000 and the four-week average hit its lowest since 1969.
+  date: '2026-12-17'
+  url: https://stockanalysis.com/news/jobless-claims-december-17-2026/
+- text: US life expectancy reached a record 79.3 years in 2025, CDC final data show.
+  date: '2026-12-17'
+  url: https://www.cdc.gov/nchs/pressroom/releases/20261217.html
+- text: Brent rose 6% on the week to $90 after Iran's Guards reported more tanker blasts, and a Houthi drone hit a Jeddah gas facility.
+  date: '2026-12-20'
+  url: https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility
