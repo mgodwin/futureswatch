@@ -1,0 +1,15 @@
+id: aicodeshare
+tracking: active
+name: AI share of new code
+domain: ai
+order: 109
+measures: Share of new code at Google that is AI-generated, as the company reports it.
+value: 75%
+asOf: 2026-04
+trend: up
+leans: takeoff
+note: Google's CEO said 75% of new code is AI-generated and approved by engineers, up from about 50% in autumn 2025. Anthropic reports 96% of its merged changes are agent-written, and Sonar's survey puts the wider industry near 65% by developers' own estimates.
+watch: Google or a comparable big-tech firm above 90% by the end of 2027 puts ai-written-code nearly all or agents-run in front. A plateau under 80% through 2027 points to AI writing most, not all, code.
+cadence: Irregular (earnings calls and conferences)
+source: Google (via Digital Applied)
+url: https://www.digitalapplied.com/blog/ai-share-of-own-work-tech-companies-disclosed-figures

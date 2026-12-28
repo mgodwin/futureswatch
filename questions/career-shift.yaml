@@ -1,0 +1,56 @@
+id: career-shift
+tracking: active
+title: Will people leave AI-exposed careers for trades and teaching?
+short: Whether Americans move away from AI-exposed office careers into trades, teaching and care work by the end of 2029, and whether it reaches mid-career workers.
+domain: education
+area: work
+order: 45
+read: Computer science majors fell 12.4% this fall while community college enrollment grew and health majors rose 2% to 6%, and two-year HVAC enrollment jumped about 29% in 2025 and another 17% in 2026. Registered apprentices are up only modestly, to about 714,000, and the evidence so far is about young people choosing a first career, not mid-career workers switching, and AI's share of the cause is unproven.
+outcomes:
+- key: edges
+  label: Stays at the edges
+  says: No, only a modest drift at the edges
+  prob: 20
+  prevProb: null
+  desc: By fall 2029 computer science enrollment levels off or recovers, vocational two-year enrollment grows under about 5% a year, and registered apprentices stay under about 800,000. Mid-career switching stays near normal.
+  ifThen: The 2025–26 swing toward trades looks like a correction after years of pushing everyone to college. AI changes office work without sending many people out of it.
+- key: young
+  label: The young shift first
+  says: The young shift, mid-career workers mostly stay
+  prob: 50
+  prevProb: null
+  desc: Computer science enrollment ends 2029 at least 25% below 2025, vocational, health and teaching programs keep growing faster than four-year degrees, and apprentices pass about 800,000. Few workers past 30 change fields.
+  ifThen: A generation picks its first job differently, and the shortage of electricians, HVAC techs and nurses eases. Office fields age, as fewer young people enter them.
+- key: broad
+  label: Mid-career switching too
+  says: Yes, many mid-career workers switch too
+  prob: 30
+  prevProb: null
+  desc: On top of the youth shift, large numbers of office workers over 30 retrain, with adult (25+) vocational enrollment, alternative teacher certification and apprentices all surging, apprentices passing about 1M.
+  ifThen: Career changes into hands-on and people-facing work become a mainstream midlife move. Trade pay growth slows as more people compete, and teaching gains a wave of second-career entrants just as school enrollment shrinks.
+anchors:
+- who: National Student Clearinghouse
+  what: Fall 2026 preliminary data shows computer science majors down 12.4% at four-year colleges, community colleges the only sector growing (+1.2%), and health majors up 2% to 6%.
+  date: 2026-10
+  url: https://www.studentclearinghouse.org/news/total-higher-ed-enrollment-holds-steady-in-preliminary-fall-enrollment-trends-report/
+- who: National Student Clearinghouse (via ACHR News)
+  what: Two-year HVAC program enrollment grew about 29% in 2025 and another 16.7% in 2026, while vocational two-year colleges overall slowed to 2.8% growth in spring 2026.
+  date: 2026-06
+  url: https://www.achrnews.com/articles/166376-hvac-enrollment-is-outperforming-broader-vocational-education
+- who: US Department of Labor (via Work Shift)
+  what: About 714,000 active registered apprentices, up from 679,000 in April 2025; new starts dipped, and Jobs for the Future projects the 1M goal falls about 150,000 short by 2030.
+  date: 2026-11
+  url: https://workshift.org/one-million-apprentices-two-years-to-go/
+- who: Teach For America and Teachers of Tomorrow (via Eduupi)
+  what: Teach For America applications rose 43% from 2022 to 2025, and Teachers of Tomorrow alternative-certification applications rose 30% in 2026, with many applicants citing AI. Secondary reporting.
+  date: 2026-09
+  url: https://eduupi.com/2026/09/30/ai-vulnerable-jobs-teaching-trades-shift/
+- who: Pew Research Center (via Eduupi)
+  what: 73% of adults under 30 expect AI to reduce job opportunities, up from 61% two years earlier.
+  date: 2026-09
+  url: https://eduupi.com/2026/09/30/ai-vulnerable-jobs-teaching-trades-shift/
+signals:
+- csmajors
+- apprentices
+- canaries
+- gradunemp

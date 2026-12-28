@@ -49,6 +49,14 @@ anchors:
   what: 36% that the BLS software developer page shows at least 1.8M jobs when it resolves; the page now lists 1.72M. Thinly traded.
   date: 2026-11
   url: https://manifold.markets/ZviMowshowitz/will-the-bls-show-growth-in-softwar
+- who: Hosseini and Lichtinger (SSRN, 65M workers)
+  what: At firms that adopt generative AI, junior employment falls relative to non-adopters, mainly through slower hiring, while senior employment trends stay largely unchanged.
+  date: 2026-06
+  url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5425555
+- who: Stack Overflow (from Indeed, Stanford and NBER data)
+  what: Since 2022, junior developer postings are down 64% and mid-level down 13%, while senior and lead demand is up 11% and seniors' share of hires rose from 37% to 43%.
+  date: 2026-10
+  url: https://stackoverflow.blog/2026/10/22/is-ai-really-reshaping-the-developer-market/
 signals:
 - softdev
 - techjobs

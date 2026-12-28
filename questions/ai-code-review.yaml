@@ -1,0 +1,54 @@
+id: ai-code-review
+tracking: active
+title: Will AI replace human code review?
+short: Whether most code changes at US software companies merge with no human reviewer by the end of 2029.
+domain: ai
+area: work
+order: 44
+read: Vercel lets an AI reviewer merge 58% of changes in its largest codebase with no human, Intercom auto-approves about 19% of its changes, and one review vendor says about 15% of its customers' code merges automatically. Changes touching security, payments and infrastructure still go to a person everywhere, and most companies still require a human approval on every change.
+outcomes:
+- key: human
+  label: A human signs off
+  says: No, a person still approves nearly every change
+  prob: 20
+  prevProb: null
+  desc: At the end of 2029 most large US software companies still require a human approval on nearly every change, and AI-only merges stay under about a quarter of changes, held back by auditors, security rules or a costly AI-approved failure.
+  ifThen: AI review becomes a first pass that people confirm. Reviewing AI-written code becomes the bottleneck and a big share of engineers' time.
+- key: routine
+  label: AI merges routine changes
+  says: AI merges routine changes, people check risky ones
+  prob: 50
+  prevProb: null
+  desc: At most large US software companies, more than half of changes merge with no human reviewer, but changes to security, payments, data and infrastructure still need a person.
+  ifThen: Review splits by risk, like Vercel's system today. Engineers spend their review time on the few changes that can really hurt, and on the classifier that decides which those are.
+- key: aionly
+  label: People only audit
+  says: Yes, people review only a small sample
+  prob: 30
+  prevProb: null
+  desc: At most large US software companies, more than 90% of changes merge with no human reviewer, risky ones included. People audit samples, review incidents and set the rules AI reviewers follow.
+  ifThen: Code review stops being a daily task. Software quality depends on tests, monitoring and AI reviewers, and accountability rules for failures in software become a live issue for regulators and insurers.
+anchors:
+- who: Vercel
+  what: An AI reviewer merges 58% of pull requests in Vercel's largest monorepo with no human. Authentication, payments, data integrity, security, infrastructure and very large changes still go to a person.
+  date: 2026-04
+  url: https://vercel.com/blog/58-percent-of-prs-in-our-largest-monorepo-merge-without-human-review
+- who: Intercom
+  what: Over 19% of pull requests in its two main codebases are auto-approved with no human; AI-written backend changes were reverted 0.53% of the time against 5.39% for human-written ones.
+  date: 2026-04
+  url: https://www.intercom.com/blog/ai-is-approving-our-pull-requests-heres-how-we-made-it-safe
+- who: Greptile CEO (via i10x)
+  what: About 15% of code going through Greptile's AI reviewer auto-merges, and near 50% at the heaviest users. Vendor's own figure.
+  date: 2026-12
+  url: https://i10x.ai/news/daksh-gupta-greptile-ai-code-review-auto-merge-precision
+- who: Study of 33,596 agent-written pull requests (via PRLens)
+  what: 61% of agent-written pull requests in public repositories had no recorded human review. Open source only, and not all were merged.
+  date: 2026-08
+  url: https://prlens.dev/guides/agent-pull-requests-nobody-reviews
+- who: GitHub (via AgentConn)
+  what: Copilot code review can now submit an approving review that satisfies required-approval branch rules, removing the technical need for a human approver.
+  date: 2026-12
+  url: https://agentconn.com/blog/ai-code-review-merge-rights/
+signals:
+- aicodeshare
+- metr
