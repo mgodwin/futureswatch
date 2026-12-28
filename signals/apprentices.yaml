@@ -1,0 +1,15 @@
+id: apprentices
+tracking: active
+name: Registered apprentices
+domain: jobs
+order: 110
+measures: Active registered apprentices in the US, from the Department of Labor.
+value: ≈714,000
+asOf: 2026-11
+trend: up
+leans: neutral
+note: Up from 679,000 in April 2025, mostly because fewer apprentices dropped out; new starts dipped. Trade school and HVAC program enrollment is rising much faster than apprenticeships.
+watch: Above 800,000 by late 2028 fits the young-shift outcome of career-shift; past 1M, with adult retraining surging, points to mid-career switching. Flat near 700,000 points to the shift staying at the edges.
+cadence: Quarterly (apprenticeship.gov)
+source: US Department of Labor (via Work Shift)
+url: https://workshift.org/one-million-apprentices-two-years-to-go/

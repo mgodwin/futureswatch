@@ -1,0 +1,71 @@
+id: ai-written-code
+tracking: active
+title: Will AI write all the software at companies?
+short: How much of the new code at US software companies AI writes by the end of 2029, and whether people still decide what gets built.
+domain: ai
+area: work
+order: 43
+read: Google says 75% of its new code is AI-generated, Shopify and Airbnb say more than half, and Anthropic says its agents wrote 96% of merged changes in late November 2026. Across the wider industry, developers in Sonar's survey estimate about 65% of their committed code is AI-written or heavily assisted, so near-total AI authorship is already real at the frontier and spreading.
+outcomes:
+- key: helper
+  label: Still a helper
+  says: No, people still write most of the code
+  prob: 8
+  prevProb: null
+  desc: At most large US software companies, AI writes under half of new code at the end of 2029, because of quality problems, security rules, cost or a backlash after costly failures.
+  ifThen: AI stays an autocomplete and a pair programmer. Engineering teams look much as they did in 2025, and the software-engineers squeeze stays mild.
+- key: most
+  label: Most, with people typing too
+  says: AI writes most code, people still write a lot
+  prob: 30
+  prevProb: null
+  desc: AI writes 50% to 90% of new code at most large US software companies, with frontier labs above 90%. Engineers still write the hardest or riskiest parts by hand.
+  ifThen: Engineers split their time between steering agents and coding the tricky parts. Fewer people ship more software, mostly by thinning junior hiring.
+- key: nearlyall
+  label: Nearly all, people steer
+  says: AI writes nearly all code, people decide what to build
+  prob: 47
+  prevProb: null
+  desc: AI writes 90% or more of new code at most large US software companies by the end of 2029. People still choose what to build, sign off on designs and own failures.
+  ifThen: Hand-written code becomes rare. The job turns into specifying, reviewing and owning systems, teams shrink, and the value of an engineer rests on judgment and domain knowledge.
+- key: handsoff
+  label: Agents run the product
+  says: Yes, agents build and run products with little human say
+  prob: 15
+  prevProb: null
+  desc: At many large software companies, agents decide most design and build choices and ship and operate whole products, with people only setting goals and budgets. Few engineers own any system directly.
+  ifThen: Software is made more like electricity is bought. Engineering headcount falls sharply even at growing firms, and the software-engineers broad decline becomes likely.
+anchors:
+- who: Google (CEO at Cloud Next)
+  what: 75% of new code at Google is AI-generated and approved by engineers, up from about 50% in autumn 2025 and over a quarter in late 2024.
+  date: 2026-04
+  url: https://www.digitalapplied.com/blog/ai-share-of-own-work-tech-companies-disclosed-figures
+- who: Anthropic (via Sulat)
+  what: Internal agents authored 96.4% of merged changes on 30 November 2026, up from low single digits in early 2025. Agents have remit for 96% of AI research workstreams but final authority for only 19%. Self-reported.
+  date: 2026-12
+  url: https://news.sulat.com/2026/12/22/cherny-software-singularity/
+- who: Shopify, Airbnb and Uber (earnings remarks)
+  what: Shopify says well over 50% of its code is AI-written and Airbnb nearly 60%; Uber says more than 10% is written autonomously by agents. Company definitions differ.
+  date: 2026-05
+  url: https://www.digitalapplied.com/blog/ai-share-of-own-work-tech-companies-disclosed-figures
+- who: GitHub Octoverse 2026
+  what: More than 40% of pull requests on GitHub started from a detectable coding agent's first draft in September 2026.
+  date: 2026-10
+  url: https://bardak.ai/posts/how-much-code-is-written-by-ai
+- who: Sonar developer survey
+  what: Developers who use AI estimate about 65% of their committed code is AI-generated or significantly assisted. Self-estimates, AI users only.
+  date: 2026-11
+  url: https://bardak.ai/posts/how-much-code-is-written-by-ai
+- who: METR
+  what: Frontier models now complete verifiable software tasks that take people up to about 27 to 39 hours, up from about 50 minutes in early 2025, with very wide error bars.
+  date: 2026-11
+  url: https://news.sulat.com/2026/12/22/cherny-software-singularity/
+- who: Manifold market
+  what: 20% that by February 2027 an AI agent can fully replace any professional developer across all technical work. Thinly traded.
+  date: 2026-12
+  url: https://manifold.markets/HawkeyePierce/as-predicted-by-ai-2027-will-ai-sur
+signals:
+- aicodeshare
+- metr
+- eci
+- softdev
