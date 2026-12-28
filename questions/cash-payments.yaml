@@ -1,0 +1,55 @@
+id: cash-payments
+tracking: active
+title: Will the government send people cash, or a basic income?
+short: Whether Washington sends checks to most adults, or creates a recurring basic income or AI dividend, by the end of 2029.
+domain: economy
+area: money
+order: 42
+read: No federal checks are approved. The $2,000 tariff dividend never reached a vote, the White House's $5,000 dividend was tied to a midterm sweep that didn't happen, and Sanders' $1,000 AI dividend bill is stalled. But Washington sent checks in four of the last seven recessions, including all of the last three, so a downturn would likely bring them; a permanent basic income is much less likely.
+outcomes:
+- key: none
+  label: No checks
+  says: No, no new checks to most adults
+  prob: 55
+  prevProb: null
+  desc: No federal payment reaches most US adults before the end of 2029. Targeted payments, such as to service members, retirees or the unemployed, and refundable tax credits don't count.
+  ifThen: The safety net stays unemployment insurance and existing programs. Talk of AI dividends stays talk.
+- key: checks
+  label: One-time checks
+  says: Yes, one-time checks, but no basic income
+  prob: 41
+  prevProb: null
+  desc: A federal law sends at least $300 per adult to most US adults, once or in a few rounds, as a stimulus, tariff or AI dividend, without creating an ongoing payment.
+  ifThen: Checks arrive in a downturn or an election year and help for a few months. The question of an ongoing income floor comes back with the next wave of layoffs.
+- key: ubi
+  label: A recurring basic income
+  says: Yes, a recurring federal basic income or AI dividend
+  prob: 4
+  prevProb: null
+  desc: A federal law creates a recurring payment, at least $1,000 a year and meant to continue, to most US adults, such as a universal basic income or an AI dividend paid from a fund or tax.
+  ifThen: A new income floor for everyone, most likely after AI-driven unemployment above 8%. It changes the politics of automation and adds a large, lasting budget cost.
+anchors:
+- who: Congressional Research Service
+  what: Washington sent direct payments in the downturns of 1975, 2001 and 2008–2009, of up to $300–$600 per adult; it added three rounds in 2020–2021. The 1980–82 and 1990–91 recessions brought none.
+  date: 2020-03
+  url: https://www.everycrsreport.com/reports/IN11256.html
+- who: Taxpayers.net (status tracker)
+  what: No tariff rebate bill has passed either chamber. The Supreme Court struck down the IEEPA tariffs in February 2026, and the White House's $5,000 dividend was conditioned on Republicans winning both chambers, which they didn't.
+  date: 2026-11
+  url: https://taxpayers.net/guides/tariff-rebate-checks
+- who: Sen. Bernie Sanders (via Fortune)
+  what: Proposed an AI sovereign wealth fund that would pay every American about $1,000 a year; it has not advanced. The Vice President said the administration prefers giving people a stake in AI companies over cash.
+  date: 2026-06
+  url: https://www.fortune.com/2026/06/18/bernie-sanders-ai-fund-bill-sam-altman-1000-payments/
+- who: Kalshi market
+  what: 28% that US unemployment tops 7% at some point before 2030, 41% for 6%.
+  date: 2026-12
+  url: https://kalshi.com/markets/kxu3max/how-high-will-unemployment-get-before-2030/kxu3max-30
+- who: Manifold forecasters
+  what: About 10% that any US state pays a universal basic income of $10,000 a year before 2030 (thin market, 21 traders).
+  date: 2026-11
+  url: https://manifold.markets/IsaacKing/will-any-state-in-the-us-implement-53cb5a6c42a0
+signals:
+- unemp
+- ailayoffs
+- laborshare

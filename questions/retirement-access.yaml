@@ -1,0 +1,48 @@
+id: retirement-access
+tracking: active
+title: Will laid-off workers get to tap their 401(k)s without penalty?
+short: Whether Washington waives the 10% early-withdrawal penalty on sizable 401(k) and IRA withdrawals for people hit by job losses, as it did in 2020, by the end of 2029.
+domain: economy
+area: money
+order: 41
+read: Today the penalty is waived only in narrow cases, such as leaving a job at 55 or later, a $1,000 a year emergency withdrawal, or a declared disaster, and income tax still applies. Congress waived it on up to $100,000 in 2020 at little upfront cost, which makes this the likeliest emergency step after cash checks if unemployment climbs past 7%.
+outcomes:
+- key: waived
+  label: Penalty waived
+  says: Yes, Congress waives the penalty for job losses
+  prob: 22
+  prevProb: null
+  desc: A federal law lets workers hit by job loss, a downturn or AI displacement withdraw at least $10,000 from a 401(k) or IRA before age 59½ without the 10% penalty. Narrow purpose rules like a first-home withdrawal, or the existing $1,000 and disaster exceptions, don't count.
+  ifThen: Laid-off workers get a cushion from their own savings, and many drain retirement accounts they won't rebuild. Withdrawals likely get spread-out taxes, as in 2020.
+- key: penalty-stays
+  label: Penalty stays
+  says: No, the penalty stays for most people
+  prob: 78
+  prevProb: null
+  desc: No broad waiver. Only today's exceptions and any narrow new ones apply.
+  ifThen: People who lose jobs before 59½ pay the penalty plus income tax to reach their savings, or turn to 401(k) loans and hardship withdrawals.
+anchors:
+- who: IRS (CARES Act guidance)
+  what: In 2020, people affected by COVID could take up to $100,000 from retirement plans without the 10% penalty and spread the income tax over three years.
+  date: 2020-06
+  url: https://www.irs.gov/pub/irs-drop/n-20-50.pdf
+- who: IRS
+  what: Existing exceptions to the 10% penalty include separating from a job at 55 or later, one emergency withdrawal of up to $1,000 a year since 2024, and up to $22,000 after a federally declared disaster.
+  date: 2026-01
+  url: https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-exceptions-to-tax-on-early-distributions
+- who: Kalshi market
+  what: 28% that US unemployment tops 7% at some point before 2030, 41% for 6%.
+  date: 2026-12
+  url: https://kalshi.com/markets/kxu3max/how-high-will-unemployment-get-before-2030/kxu3max-30
+- who: Historical base rate
+  what: In 2008–2010, with unemployment at 10%, Congress suspended required minimum distributions for retirees but did not waive the early-withdrawal penalty. Only 2020 brought a broad waiver.
+  date: 2009-01
+  url: null
+- who: Rep. John McGuire (via InvestmentNews)
+  what: The Home Savings Act would waive the penalty for home down payments, showing appetite in Congress for loosening the rule. It has not advanced, and the President said he is "not a huge fan" of tapping 401(k)s.
+  date: 2026-02
+  url: https://www.investmentnews.com/retirement-planning/advisors-raise-red-flags-at-proposal-for-penalty-free-401k-withdrawals/265199
+signals:
+- unemp
+- claims
+- ailayoffs
