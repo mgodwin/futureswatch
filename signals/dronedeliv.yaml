@@ -1,0 +1,15 @@
+id: dronedeliv
+tracking: active
+name: Drone deliveries
+domain: tech
+order: 108
+measures: Estimated US drone deliveries a day, from operators' cumulative delivery milestones.
+value: ≈7,000 a day
+asOf: 2026-11
+trend: up
+leans: neutral
+note: Walmart went from 1 million drone deliveries in late May to 2 million in November, about 6,000 a day with Wing and Zipline, and Amazon added at least several hundred a day. That is about 0.05% of US deliveries. The daily rate is our estimate from the milestones, not a figure operators report.
+watch: Above 50,000 a day by the end of 2027 puts the dent and bite outcomes of delivery-drones in play. Still under 20,000 a day at the end of 2027, or Part 108 delayed past mid-2027, points to drones staying a novelty.
+cadence: Irregular (company milestones)
+source: Walmart
+url: https://corporate.walmart.com/news/2026/11/walmart-expands-drone-delivery-network-with-zipline

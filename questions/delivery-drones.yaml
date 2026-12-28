@@ -1,0 +1,69 @@
+id: delivery-drones
+tracking: active
+title: Will delivery drones take work from delivery drivers?
+short: How many deliveries drones make each day in the US by the end of 2029, and how much of that work comes out of delivery drivers' and couriers' routes.
+domain: tech
+area: work
+order: 39
+read: Drones made roughly 7,000 US deliveries a day in late 2026, about 0.05% of US deliveries, with Walmart passing 2 million in November and Wing, Zipline and Amazon all expanding. The FAA's rule for routine beyond-sight flights (Part 108) cleared White House review on December 22 but is not yet published, and drones still carry only about five pounds over a few miles.
+outcomes:
+- key: stall
+  label: Stays a novelty
+  says: Drones stay a novelty in a few suburbs
+  prob: 25
+  prevProb: null
+  desc: Fewer than 50,000 US drone deliveries a day in late 2029, under about 0.3% of US deliveries. Part 108 slips or comes with tight limits, crashes or local pushback slow growth, or the cost per drop stays well above a van's.
+  ifThen: Drones remain a talking point in a few Sun Belt suburbs. Delivery drivers and gig couriers see no difference.
+- key: niche
+  label: Common, drivers barely notice
+  says: Common in some suburbs, drivers barely notice
+  prob: 35
+  prevProb: null
+  desc: 50,000 to 250,000 US drone deliveries a day in late 2029, about 0.3% to 1.5% of US deliveries, mostly small rush orders from Walmart, Amazon and restaurant hubs.
+  ifThen: Many suburban households can get a drone drop in 30 minutes. A sliver of short gig trips goes to drones, but the 1.1M light truck drivers and the gig courier pool keep growing with online shopping.
+- key: dent
+  label: A dent in gig delivery
+  says: Drones take a real share of short gig trips
+  prob: 28
+  prevProb: null
+  desc: 250,000 to 1M US drone deliveries a day in late 2029, about 1.5% to 6% of US deliveries, with drones doing a large share of food and convenience orders in the suburbs they serve.
+  ifThen: Gig couriers in drone-served suburbs lose many short, well-paid trips and earn less, while parcel van and truck routes barely change. Noise and privacy fights spread to city councils.
+- key: bite
+  label: Drones take a big bite
+  says: Over 1M drone drops a day cut courier work
+  prob: 12
+  prevProb: null
+  desc: More than 1M US drone deliveries a day in late 2029, over about 6% of US deliveries, meeting Uber and Zipline's stated target. Gig delivery hours fall in drone-served areas, and light truck driver jobs stop growing.
+  ifThen: Drone hubs at big-box stores and restaurants become normal infrastructure, and food and small-parcel courier work shrinks in the suburbs. Heavy parcels, apartments and dense downtowns still need drivers.
+anchors:
+- who: Walmart
+  what: Passed 2 million drone deliveries with Wing and Zipline by November 2026, five months after its first million, and is adding 300 Zipline sites on top of Wing's 270+ planned stores.
+  date: 2026-11
+  url: https://corporate.walmart.com/news/2026/11/walmart-expands-drone-delivery-network-with-zipline
+- who: Axis Intelligence (from operator releases)
+  what: Estimates at least about 4,800 US drone deliveries a day by mid-2026, about 0.03% of 5.5 billion US deliveries a year.
+  date: 2026-10
+  url: https://axis-intelligence.com/drone-delivery-statistics/
+- who: Uber and Zipline (via DroneLife)
+  what: Target 1 million Uber Eats drone deliveries a day across the US by the end of 2029, starting in Dallas and Houston. A company target, not a forecast.
+  date: 2026-08
+  url: https://dronelife.com/2026/08/17/uber-and-zipline-target-one-million-drone-deliveries-a-day-by-2029/
+- who: Amazon
+  what: Plans Prime Air drone delivery in nearly 500 US cities and towns by the end of 2026, about six times its earlier footprint, after crash-related pauses in 2025.
+  date: 2026-08
+  url: https://www.aboutamazon.com/news/transportation/amazon-prime-air-drone-delivery-expansion
+- who: Metaculus forecasters
+  what: The most drone deliveries made worldwide in any one year before 2031 is about 520 million, with a range of about 216 million to over 1 billion. Twelve forecasters; includes China.
+  date: 2026-12
+  url: https://www.metaculus.com/questions/43291/maximum-annual-drone-deliveries-before-2031/
+- who: UAShield (Part 108 tracker)
+  what: The FAA's beyond-visual-line-of-sight rule cleared White House review on December 22, 2026 but is not yet published; its statutory and executive-order deadlines have passed.
+  date: 2026-12
+  url: https://uashield.com/guides/part-108-bvlos-status
+- who: US Bureau of Labor Statistics
+  what: About 1.07M light truck drivers in 2025, the job most exposed to drone and robot delivery, with 6% growth projected from 2025 to 2035.
+  date: 2026-08
+  url: https://www.bls.gov/ooh/transportation-and-material-moving/delivery-truck-drivers-and-driver-sales-workers.htm
+signals:
+- dronedeliv
+- waymo
