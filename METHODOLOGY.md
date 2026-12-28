@@ -40,6 +40,7 @@ Some questions don't feed the worlds directly but must stay consistent with othe
 - `trade-blocs` Blocs harden is weighed in `cost-of-living`, `recession` and Fracture.
 - `us-debt` Debt crisis is weighed in `recession` (Severe or stagflationary) and `housing` (Sharp drop).
 - `us-transfer` Constitutional crisis is the US-strain axis in FRAME.md and is weighed in Dystopia.
+- `delivery-drones` stays consistent with `drivers`: a Driving jobs fall broadly path needs drones at the dent or big-bite level or a robotaxi and driverless-truck surge.
 
 ## The sci-fi lens
 
