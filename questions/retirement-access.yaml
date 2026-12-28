@@ -11,14 +11,14 @@ outcomes:
   label: Penalty waived
   says: Yes, Congress waives the penalty for job losses
   prob: 22
-  prevProb: null
+  prevProb: 22
   desc: A federal law lets workers hit by job loss, a downturn or AI displacement withdraw at least $10,000 from a 401(k) or IRA before age 59½ without the 10% penalty. Narrow purpose rules like a first-home withdrawal, or the existing $1,000 and disaster exceptions, don't count.
   ifThen: Laid-off workers get a cushion from their own savings, and many drain retirement accounts they won't rebuild. Withdrawals likely get spread-out taxes, as in 2020.
 - key: penalty-stays
   label: Penalty stays
   says: No, the penalty stays for most people
   prob: 78
-  prevProb: null
+  prevProb: 78
   desc: No broad waiver. Only today's exceptions and any narrow new ones apply.
   ifThen: People who lose jobs before 59½ pay the penalty plus income tax to reach their savings, or turn to 401(k) loans and hardship withdrawals.
 anchors:

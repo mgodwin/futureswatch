@@ -4,12 +4,12 @@ name: Epoch Capabilities Index
 domain: ai
 order: 37
 measures: A composite of many benchmarks that tracks how fast top models improve.
-value: 175 (GPT-6.3 Astra)
-asOf: '2026-12-16'
+value: 177.3 (GPT-Ada)
+asOf: '2026-12-21'
 trend: up
 leans: takeoff
-note: GPT-6.3 Astra retook the lead at 175, three points above Fable 5.2. The frontier rose from 164 to 175 in six months, ahead of Epoch's earlier trend line.
+note: OpenAI's GPT-Ada took the lead at 177.3, and Claude Opus 5.6 tied GPT-6.3 Astra at 174.7. The frontier rose from 169.4 in September, about 27 points a year, though Epoch warns its benchmarks are near saturation.
 watch: Gains well above 14 points a year point to Takeoff. A flat year points to a plateau.
 cadence: As new models are scored
-source: Epoch AI via AGI Hunt
-url: https://agihunt.info/en/p/1a27e809d1b1f1d4b09996c2425
+source: Epoch AI via BenchLeader
+url: https://www.benchleader.com/benchmarks/epoch_eci

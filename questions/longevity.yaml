@@ -18,14 +18,14 @@ outcomes:
   label: No aging drug; life expectancy rises
   says: No, but life expectancy rises past 80
   prob: 46
-  prevProb: 45
+  prevProb: 46
   desc: No proven aging treatment, but the latest NCHS figure published by the end of 2029 shows US life expectancy at 80.0 years or more.
   ifThen: Americans live longer because fewer die from overdoses, heart disease and COVID, and drugs like GLP-1s help. Progress is steady and ordinary, not a longevity revolution.
 - key: stall
   label: No aging drug; life expectancy stalls
   says: No, and life expectancy stalls
   prob: 40
-  prevProb: 41
+  prevProb: 40
   desc: No proven aging treatment, and the latest NCHS figure is between 79.0 and 79.9 years.
   ifThen: Life expectancy stays near its 2024 record. Longevity clinics and supplements keep selling, but the evidence for slowing aging stays thin.
 - key: fall

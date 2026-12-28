@@ -3,6 +3,6 @@ label: Driverless robotaxis run paid service in 25+ US metros
 order: 1
 prob: 75
 prevProb: 75
-note: Waymo is in 14 metros with 500k+ paid rides a week; Tesla runs unsupervised rides in six cities.
-source: Electrek
-url: https://electrek.co/2026/07/08/waymo-driverless-las-vegas-four-new-cities/
+note: Waymo is in 15 US cities with over 925,000 rides a week and 7,000+ cars; Tesla reports no ride counts.
+source: Waymo, via EVXL
+url: https://evxl.co/2026/12/23/waymo-2026-15-cities-7000-vehicles-925000-weekly-rides/

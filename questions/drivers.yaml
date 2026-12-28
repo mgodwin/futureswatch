@@ -5,7 +5,7 @@ short: How many US metros have driverless robotaxis by the end of 2029, and what
 domain: tech
 area: work
 order: 24
-read: Waymo carries more than 500,000 paid rides a week in 15 US metros, and Tesla runs small robotaxi fleets in eight Texas and Florida metros. Trucking jobs are flat on a year earlier, and Aurora now aims for about 200 driverless trucks by February 2027 against about 2.2M truck drivers.
+read: Waymo now gives more than 925,000 rides a week with over 7,000 cars in 15 US cities, nearly double its October count. Trucking jobs are flat on a year earlier, and Aurora aims for about 200 driverless trucks by February 2027 against about 2.2M truck drivers.
 outcomes:
 - key: stall
   label: Rollout stalls
@@ -17,14 +17,14 @@ outcomes:
 - key: spreading
   label: Spreading, jobs hold
   says: Robotaxis in 15 to 29 cities, and driving jobs hold
-  prob: 40
+  prob: 39
   prevProb: 40
   desc: 15–29 metros have public paid driverless rides from any company, and US driving jobs (trucking, couriers and ride-hail) are down less than 10% from 2025.
   ifThen: Hailing a driverless car is normal in many big cities, and ride-hail drivers earn less in those places. Most driving work, including long-haul trucking, still needs a person.
 - key: mainstream
   label: Mainstream in big cities
   says: Robotaxis in 30 or more cities, and driving jobs hold
-  prob: 47
+  prob: 48
   prevProb: 47
   desc: 30 or more metros have public paid driverless rides, but total US driving jobs are still down less than 10% from 2025.
   ifThen: Most large metros have robotaxis, and gig drivers there shift toward suburbs, airports and deliveries. Driverless trucks run a set of Sun Belt freight lanes. The job losses are real but slow.
@@ -36,10 +36,10 @@ outcomes:
   desc: US driving jobs fall 10% or more from 2025, with robotaxis and driverless trucks a main cause rather than a recession.
   ifThen: One of the largest groups of non-college jobs starts to shrink fast. Pressure grows for retraining money, robotaxi taxes and limits on driverless trucks.
 anchors:
-- who: Electrek
-  what: Waymo says it operates in 15 US metros with more than 500,000 paid rides a week; Tesla's Houston fleet is about 34 vehicles.
-  date: 2026-10
-  url: https://electrek.co/2026/10/27/waymo-expansion-250-square-miles-five-cities/
+- who: Waymo, via EVXL
+  what: Over 925,000 rides in the week before Dec 22, with more than 7,000 cars in 15 US cities.
+  date: 2026-12
+  url: https://evxl.co/2026/12/23/waymo-2026-15-cities-7000-vehicles-925000-weekly-rides/
 - who: Manifold market
   what: 59% that Waymo serves 20–29 of the top 50 US metros at the end of 2027, 22% for 30–39 and 4% for 40 or more. Thinly traded.
   date: 2026-11

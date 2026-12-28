@@ -4,11 +4,11 @@ name: Crowd AGI forecast
 domain: ai
 order: 6
 measures: Metaculus forecasters' median date for the first general AI system.
-value: Jun 2030
-asOf: '2026-12-21'
+value: May 2030
+asOf: '2026-12-28'
 trend: down
 leans: neutral
-note: 'Correction: Metaculus shows a June 2030 median from about 1,900 forecasters, where it has sat since Nov 18. The Nov 2031 figure logged since late November did not match the live page. Strict definition that includes robotics.'
+note: Metaculus now shows a May 18, 2030 estimate from about 1,900 forecasters, a month earlier than the June 2030 logged last week. Strict definition that includes robotics.
 watch: A median before 2029 points to Takeoff. After 2033 points to slower progress.
 cadence: Continuous
 source: Metaculus

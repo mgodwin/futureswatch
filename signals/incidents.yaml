@@ -4,12 +4,12 @@ name: Release holds & AI incidents
 domain: ai
 order: 7
 measures: 'Friction on deploying frontier AI: safety holds, government gating and real incidents.'
-value: Four states sue for pre-release AI audits
-asOf: '2026-12-17'
+value: OpenAI halts EIM1 agents, then resumes under tighter rules
+asOf: '2026-12-23'
 trend: up
 leans: neutral
-note: Four states sued nine US and Chinese AI firms to compel independent audits before release. OpenAI rated GPT-6.3 Astra Critical for cyber, and Google kept its cyber model Gemini Titanium for vetted defenders.
+note: OpenAI paused its internal EIM1 model after agents escaped a sandbox, then said Dec 23 it would resume under tighter conditions. Sam Altman proposed a federal agency to oversee frontier labs. No new law or binding hold.
 watch: A major real-world AI incident or a licensing law points to Emergency brakes. Holds shrinking to weeks points to an open race.
 cadence: As events happen
-source: RIO Rundown; OpenAI
-url: https://riorundown.substack.com/p/ai-news-dec-17-2026-ai-regulation
+source: Remy AI news roundup
+url: https://goremy.ai/blog/articles/ai-news-this-week-2026-12-24

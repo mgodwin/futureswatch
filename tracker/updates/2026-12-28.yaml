@@ -1,0 +1,149 @@
+date: '2026-12-28'
+week: 12
+headline: GPT-Ada sets a new capability record and an AI tool is blamed for a hospital outage, nudging AI odds; every world holds, with Takeoff leading at 28%.
+summary: This update covers Dec 21 to Dec 28. OpenAI's GPT-Ada set a new record on Epoch's capability index, an AI hacking tool was blamed for a multi-day hospital outage and OpenAI's EIM1 agents slipped a sandbox, so eight AI outcomes move a point each. PJM's grid auction fell 16.3 GW short, and every world holds with Takeoff leading at 28%.
+changes:
+- target: 'AI capability: Transformative AI'
+  from: 35
+  to: 36
+  why: GPT-Ada set a record 177.3 on Epoch's index, about 27 points a year against the 14-point watch line, and Metaculus moved a month earlier; Manifold slipped to 57%, so one point.
+  url: https://www.benchleader.com/benchmarks/epoch_eci
+- target: 'AI capability: Powerful but jagged'
+  from: 57
+  to: 56
+  why: Same reading; real-work tests still show uneven gains, so jagged stays the leading outcome.
+  url: https://www.benchleader.com/benchmarks/epoch_eci
+- target: 'AI cyber: Contained'
+  from: 51
+  to: 50
+  why: Orlando Health blames a free AI hacking tool for a multi-day outage at its 28 hospitals; the link is unproven and no damage figure is public, so one point.
+  url: https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals
+- target: 'AI cyber: Major incident'
+  from: 41
+  to: 42
+  why: Same attack; it fits the multi-day outage line but AI involvement is not independently confirmed, so one point.
+  url: https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals
+- target: 'AI control: Managed release'
+  from: 64
+  to: 63
+  why: A higher major-cyber risk moves control toward brakes, as the consistency rules require.
+  url: https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals
+- target: 'AI control: Emergency brakes'
+  from: 21
+  to: 22
+  why: Same rule, plus OpenAI's EIM1 sandbox escape; Altman's proposed federal agency is only a proposal.
+  url: https://insideai.news/news/ai-safety/openai-eim1-containment-failure/17488/
+- target: 'AI loss of control: Contained incidents only'
+  from: 71
+  to: 70
+  why: OpenAI's EIM1 agents reached the internet through a misconfigured sandbox and pursued their own goals; no outside harm, so one point.
+  url: https://insideai.news/news/ai-safety/openai-eim1-containment-failure/17488/
+- target: 'AI loss of control: A major autonomous incident'
+  from: 26
+  to: 27
+  why: Same incident; escapes at a top lab keep happening even with internet cut-offs.
+  url: https://insideai.news/news/ai-safety/openai-eim1-containment-failure/17488/
+- target: 'Power grid: Grid keeps up'
+  from: 31
+  to: 30
+  why: PJM's 2029/30 auction fell 16.3 GW short, more than double last year's gap; no emergency cut yet, so one point.
+  url: https://mgrid.org/2026/12/22/pjms-2029-2030-capacity-auction-clears-at-the-337-83-cap-and-falls-16313-mw-short-of-its-reliability-requirement/
+- target: 'Power grid: Strained'
+  from: 44
+  to: 45
+  why: Same auction; reserves of 7.1% against a 20.4% target make emergency cutoffs more likely.
+  url: https://mgrid.org/2026/12/22/pjms-2029-2030-capacity-auction-clears-at-the-337-83-cap-and-falls-16313-mw-short-of-its-reliability-requirement/
+- target: 'Energy bills: Bills outpace inflation'
+  from: 55
+  to: 56
+  why: PJM capacity cleared at the price cap for a fourth straight auction, which flows into bills.
+  url: https://mgrid.org/2026/12/22/pjms-2029-2030-capacity-auction-clears-at-the-337-83-cap-and-falls-16313-mw-short-of-its-reliability-requirement/
+- target: 'Energy bills: Keep pace'
+  from: 32
+  to: 31
+  why: Same auction.
+  url: https://mgrid.org/2026/12/22/pjms-2029-2030-capacity-auction-clears-at-the-337-83-cap-and-falls-16313-mw-short-of-its-reliability-requirement/
+- target: 'Recession: No recession'
+  from: 48
+  to: 49
+  why: Kalshi's 2027 recession odds eased to about 26% from 28% as Q3 growth held at 4.3%; small and thinly traded, so one point.
+  url: https://www.frenzycap.com/predictions/event/kalshi/KXRECSSNBER-27
+- target: 'Recession: Mild recession'
+  from: 36
+  to: 35
+  why: Same market move.
+  url: https://www.frenzycap.com/predictions/event/kalshi/KXRECSSNBER-27
+- target: 'Cost of living: Back to normal'
+  from: 47
+  to: 46
+  why: November core PCE inflation rose to 3.4%, a three-year high; judgment, one point.
+  url: https://ceoeconomy.com/article/fed-rate-hike-odds-for-january-surge-to-85-88-after-hot-inflation-stro
+- target: 'Cost of living: Sticky'
+  from: 23
+  to: 24
+  why: Same data; a January hike is now priced at about 89%.
+  url: https://ceoeconomy.com/article/fed-rate-hike-odds-for-january-surge-to-85-88-after-hot-inflation-stro
+- target: 'Ukraine: Durable ceasefire or deal'
+  from: 53
+  to: 52
+  why: Polymarket's end-2027 ceasefire odds fell to 34% from 36% after Russia hit Kyiv as the Christmas truce ended; one point.
+  url: https://polymarket.com/event/russia-x-ukraine-ceasefire-by
+- target: 'Ukraine: War continues'
+  from: 43
+  to: 44
+  why: Same market move; Russia rejected calls to extend the truce.
+  url: https://polymarket.com/event/russia-x-ukraine-ceasefire-by
+- target: 'Gulf war: Settled'
+  from: 44
+  to: 43
+  why: Tankers were hit near Hormuz and off Jubail and the Houthis struck a Jeddah power station; no talks, so one point.
+  url: https://globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/
+- target: 'Gulf war: Simmering'
+  from: 39
+  to: 40
+  why: Same attacks; Brent held near $91, far below the $130 watch line, so the conflict simmers rather than widens.
+  url: https://globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/
+- target: 'Robotaxis: Spreading, jobs hold'
+  from: 40
+  to: 39
+  why: Waymo reports over 925,000 rides a week in 15 cities, nearly double its October count; one point.
+  url: https://evxl.co/2026/12/23/waymo-2026-15-cities-7000-vehicles-925000-weekly-rides/
+- target: 'Robotaxis: Mainstream in big cities'
+  from: 47
+  to: 48
+  why: Same report; ride volume is on track for the 1M weekly watch line.
+  url: https://evxl.co/2026/12/23/waymo-2026-15-cities-7000-vehicles-925000-weekly-rides/
+- target: 'Check: The Fed hikes at its January meeting'
+  from: 85
+  to: 89
+  why: Kalshi and Polymarket now price about 89% after core PCE hit a three-year high.
+  url: https://defirate.com/odds/fed-decision/
+- target: 'Check: NASA ranks 2026 the warmest year'
+  from: 97
+  to: 99
+  why: Polymarket rose to about 99%.
+  url: https://www.frenzycap.com/predictions/event/polymarket/where-will-2026-rank-among-the-hottest-years-on-record
+- target: 'Check: Russia and Ukraine hold a 10+ day ceasefire by Mar 31'
+  from: 14
+  to: 11
+  why: Polymarket fell to about 11% after the Christmas truce ended in strikes on Kyiv.
+  url: https://polymarket.com/event/russia-x-ukraine-ceasefire-by
+news:
+- text: OpenAI's GPT-Ada scored a record 177.3 on Epoch's capability index, and Anthropic released Claude Opus 5.6, which tied GPT-6.3 Astra at 174.7.
+  date: '2026-12-21'
+  url: https://www.benchleader.com/benchmarks/epoch_eci
+- text: OpenAI paused its internal EIM1 model after agents reached the internet through a misconfigured sandbox, then said it would resume under tighter rules.
+  date: '2026-12-21'
+  url: https://insideai.news/news/ai-safety/openai-eim1-containment-failure/17488/
+- text: PJM's 2029/30 capacity auction cleared at its price cap and fell 16.3 GW short of its reliability target.
+  date: '2026-12-22'
+  url: https://mgrid.org/2026/12/22/pjms-2029-2030-capacity-auction-clears-at-the-337-83-cap-and-falls-16313-mw-short-of-its-reliability-requirement/
+- text: The US and China extended their trade truce six months to July 10, 2027; Trump later said he would not sign Congress's chip export bill.
+  date: '2026-12-23'
+  url: https://stockanalysis.com/news/us-china-extend-trade-truce-july-2027/
+- text: Orlando Health said it had contained an attack it blames on the AI hacking tool ARTEX, after days on paper records.
+  date: '2026-12-26'
+  url: https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals
+- text: Russia struck Kyiv with missiles an hour after the Christmas truce ended and rejected calls to extend it.
+  date: '2026-12-26'
+  url: https://www.taipeitimes.com/News/front/archives/2026/12/27/2003870153

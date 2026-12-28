@@ -4,11 +4,11 @@ name: 2028 presidential odds
 domain: politics
 order: 43
 measures: Prediction-market odds of which party wins the 2028 presidential election.
-value: Democrats ≈67%
-asOf: '2026-12-21'
+value: Democrats ≈68%
+asOf: '2026-12-27'
 trend: flat
 leans: neutral
-note: Average of Kalshi (68.5%) and Polymarket (66.5%) on Dec 14, up half a point on the week.
+note: Kalshi 69.5% and Polymarket 66.5% for a Democratic win in 2028, about a point above last week. Reported neutrally; markets this far out move a lot.
 watch: Sets who controls AI, trade and energy policy in 2029. Moves of 10 points or more after the midterms matter.
 cadence: Live
 source: DeFi Rate (Kalshi, Polymarket)

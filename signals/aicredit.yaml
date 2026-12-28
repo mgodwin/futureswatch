@@ -4,12 +4,12 @@ name: AI credit stress
 domain: markets
 order: 36
 measures: Bond yields of CoreWeave, a heavily indebted AI cloud builder, as a gauge of strain in data-center debt.
-value: Near 19% bond yield
-asOf: '2026-11-27'
-trend: up
+value: ≈15% bond yield
+asOf: '2026-12-24'
+trend: down
 leans: hangover
-note: CoreWeave's bonds yielded close to 19% after eight executives sold shares on Nov 20, up from above 16% on Nov 6. No missed payment.
+note: CoreWeave's four dollar bonds yielded 14.0% to 15.3% on Dec 24, down from near 19% in late November, after a $4.3B investment-grade loan. S&P cut Nvidia, CoreWeave's backstop, one notch on Dec 22. No missed payment.
 watch: Yields above 15% for weeks, or a missed payment, point to Hangover. Below 10% eases the pressure.
 cadence: Weekly
-source: Basis Report
-url: https://www.basisreport.com/news/crwv-coreweave-insiders-sell-bond-yields-19-percent
+source: BondTerminal
+url: https://bondterminal.com/issuers/coreweave-inc

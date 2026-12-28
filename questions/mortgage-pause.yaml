@@ -11,14 +11,14 @@ outcomes:
   label: A national pause
   says: Yes, homeowners get a right to pause payments
   prob: 13
-  prevProb: null
+  prevProb: 13
   desc: A federal law, or an order from FHFA, HUD, VA or USDA, lets borrowers with federally backed mortgages (most US home loans) pause payments for at least six months on request, simply by stating a hardship, nationwide and not just in disaster areas. Missed payments can still be owed later.
   ifThen: Foreclosures stay low through the downturn and home prices fall less than jobs would suggest. The bill comes due later, as deferred payments tacked onto the loan.
 - key: case-by-case
   label: Case-by-case relief only
   says: No, relief stays case by case
   prob: 87
-  prevProb: null
+  prevProb: 87
   desc: No nationwide right to pause. Homeowners rely on existing servicer hardship programs, loan modifications and disaster-area relief.
   ifThen: In a bad downturn, laid-off homeowners must apply and qualify one by one, and foreclosures rise with unemployment, as after 2008.
 anchors:

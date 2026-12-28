@@ -2,7 +2,7 @@ id: climb
 name: Steady Climb
 order: 1
 prob: 25
-prevProb: 26
+prevProb: 25
 tagline: AI keeps getting better. The world absorbs it unevenly.
 summary: 'Frontier AI keeps improving fast but stays jagged: superhuman at coding, math and narrow tasks, unreliable at long open-ended work. Adoption spreads through companies over years, not months. Entry-level white-collar hiring stays weak and some careers shrink, but unemployment stays roughly between 4% and 6%. Markets wobble without breaking, and crises stay contained.'
 read: Jobless claims hit their lowest four-week average since 1969, but faster AI progress takes a point from this world. It slips to 25%, a point behind Hangover.

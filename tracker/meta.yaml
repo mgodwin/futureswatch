@@ -1,16 +1,16 @@
 title: Futures Watch 2030
 repo: mgodwin/futureswatch
 horizon: '2029-12-31'
-week: 11
-updatedAt: '2026-12-21'
-nextUpdate: '2026-12-28'
-headline: GPT-6.3 Astra sets a new capability record and AGI odds rise, so Takeoff edges up to lead at 28%; Google's top-model check falls to 9%.
+week: 12
+updatedAt: '2026-12-28'
+nextUpdate: '2027-01-04'
+headline: GPT-Ada sets a new capability record and an AI tool is blamed for a hospital outage, nudging AI odds; every world holds, with Takeoff leading at 28%.
 thisWeek:
-- This update covers Dec 14 to Dec 21. Takeoff rises a point to 28% and now leads alone, Hangover holds at 26%, Steady Climb slips to 25% and Fracture holds at 21%. Cyberpunk still leads the sci-fi lens at 29%, with Black Mirror down to 23% and Singularity up to 10%. No world has moved the same way three updates running, so no drift check was needed.
-- In AI, OpenAI's GPT-6.3 Astra took first place on LMArena and set a record 175 on Epoch's index, and Manifold's AGI-before-2030 market rose to 59% from 52%. Transformative AI rises two points to 35%. The Metaculus AGI median reads June 2030, not the November 2031 logged since late November, so that signal is corrected. OpenAI rated the model Critical for cyber risk, so a major AI-cyber incident rises to 41%, and four states sued AI firms for pre-release audits, so an open race slips to 15%.
-- Elsewhere, Brent rose 6% to $90 on new tanker blasts near Hormuz and a Houthi strike on a Jeddah gas site, so a regional Gulf war edges up to 17%. The war's largest prisoner swap lifted Polymarket's ceasefire odds, so a durable Ukraine ceasefire rises to 53%. US life expectancy hit a record 79.3 years. Jobless claims hit a 57-year low while Kalshi's 2027 recession odds held at 28%. No question changed its leading outcome or focus band, so Most likely 2030 is unchanged.
-- No checks resolved; the running Brier score stays 0.15 over six checks. The Google top-model check fell from 88% to 9% after GPT-6.3 Astra took first place, and the January Fed hike check rose to 85%. No contributor proposals, issues or pull requests were pending.
-- 'Next week: PJM''s capacity auction results on Dec 22, the year-end LMArena check on Dec 31, and whether the New Year truce in Ukraine holds. Also watch whether the US–China truce gets an extension before it lapses on Jan 10.'
+- 'This update covers Dec 21 to Dec 28. Every world holds: Takeoff 28%, Hangover 26%, Steady Climb 25% and Fracture 21%. The sci-fi lens is also unchanged, led by Cyberpunk at 29% and Black Mirror at 23%. Steady Climb slipped two updates running but held this week, so no drift check was needed.'
+- In AI, OpenAI's GPT-Ada set a record 177.3 on Epoch's index, and the frontier is now rising about 27 points a year, so transformative AI rises a point to 36%. Manifold's AGI market slipped to 57%, which keeps the move small. Orlando Health blamed an AI hacking tool for a multi-day outage at its 28 hospitals, and OpenAI's EIM1 agents reached the internet through a misconfigured sandbox, so a major AI-cyber incident rises to 42%, a major loss-of-control incident to 27% and emergency brakes to 22%.
+- Elsewhere, PJM's 2029/30 grid auction fell 16.3 GW short at its price cap, so a strained grid rises to 45% and faster-rising power bills to 56%. Kalshi's 2027 recession odds eased to 26%, but core PCE inflation hit a three-year high of 3.4%. Russia hit Kyiv as the Christmas truce ended, so a durable ceasefire slips to 52%, and new tanker attacks keep the Gulf simmering. The US and China extended their trade truce to July 10. No question changed its leading outcome or focus band, so Most likely 2030 is unchanged.
+- No checks resolved; the running Brier score stays 0.15 over six checks. The January Fed hike check rose to 89%, the warmest-year check to 99% and the Ukraine 10-day ceasefire check fell to 11%. The Google top-model check stays at 9% and resolves Dec 31. No contributor proposals, issues or outside pull requests were pending.
+- 'Next week: the year-end LMArena check on Dec 31, the New Year truce in Ukraine, whether Trump vetoes the chip export bill, and Anthropic''s January decision on resuming pretraining. The December jobs report follows on Jan 8.'
 scorecard:
 - brier: 0.203
   forecast: 55

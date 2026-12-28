@@ -4,12 +4,12 @@ name: Grid stress (PJM)
 domain: energy
 order: 23
 measures: Supply margins on the largest US grid, home to most data-center growth.
-value: 6.8 GW short for 2028/29
-asOf: '2026-09-30'
+value: 16.3 GW short for 2029/30
+asOf: '2026-12-22'
 trend: up
 leans: neutral
-note: The gap from the capped July auction is still open. FERC accepted PJM's backstop procurement to fill it but suspended it until Feb 28, 2027. No emergency cuts to data centers have been reported.
+note: PJM's 2029/30 auction cleared at the $337.83 cap and fell 16,313 MW short, more than double the prior two shortfalls. Reserves came in at 7.1% against a 20.4% target. No emergency cuts to data centers have been reported.
 watch: Any actual emergency cut to data centers means Strained. Rolling blackouts mean Crisis.
 cadence: Yearly auctions; emergencies as they happen
-source: PJM Inside Lines
-url: https://insidelines.pjm.com/ferc-accepts-pjm-reliability-backstop-proposal/
+source: MGRID (PJM results)
+url: https://mgrid.org/2026/12/22/pjms-2029-2030-capacity-auction-clears-at-the-337-83-cap-and-falls-16313-mw-short-of-its-reliability-requirement/

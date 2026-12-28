@@ -5,7 +5,7 @@ short: Average yearly US consumer price inflation (CPI-U, December to December) 
 domain: economy
 area: money
 order: 28
-read: Prices rose 0.4% in October and core prices 0.3%, after 3.7% annual inflation in September, though oil has since fallen nearly 20%. The Fed, bond markets and Fannie Mae all expect inflation to settle near or below its usual range, so cheaper living is possible but not the base case.
+read: Core PCE inflation rose to 3.4% in November, a three-year high, and the Fed is expected to hike again in January. Bond markets and Fannie Mae still expect inflation to settle near its usual range, so sticky prices are a little more likely but not the base case.
 outcomes:
 - key: cheaper
   label: Living gets noticeably cheaper
@@ -17,14 +17,14 @@ outcomes:
 - key: normal
   label: Back to normal
   says: Inflation back to a normal 2 to 3%
-  prob: 47
+  prob: 46
   prevProb: 47
   desc: CPI averages 2% to 3% a year.
   ifThen: Prices keep rising, but slowly enough that most people stop noticing. Any AI savings get absorbed into normal inflation.
 - key: sticky
   label: Sticky
   says: Inflation stuck at 3 to 4%
-  prob: 23
+  prob: 24
   prevProb: 23
   desc: CPI averages 3% to 4% a year.
   ifThen: Cost of living stays a top complaint. Rates stay high, and wages only just keep up.
@@ -45,7 +45,7 @@ anchors:
   date: 2026-09
   url: https://federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm
 - who: Treasury market (5-year breakeven)
-  what: Bond prices imply about 2.1% yearly CPI inflation over the next five years.
+  what: Bond prices imply about 2.2% yearly CPI inflation over the next five years.
   date: 2026-12
   url: https://data.finzdata.com/macro/t5yie
 - who: Fannie Mae Economic and Strategic Research
