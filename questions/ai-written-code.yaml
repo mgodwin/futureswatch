@@ -11,28 +11,28 @@ outcomes:
   label: Still a helper
   says: No, people still write most of the code
   prob: 8
-  prevProb: null
+  prevProb: 8
   desc: At most large US software companies, AI writes under half of new code at the end of 2029, because of quality problems, security rules, cost or a backlash after costly failures.
   ifThen: AI stays an autocomplete and a pair programmer. Engineering teams look much as they did in 2025, and the software-engineers squeeze stays mild.
 - key: most
   label: Most, with people typing too
   says: AI writes most code, people still write a lot
   prob: 30
-  prevProb: null
+  prevProb: 30
   desc: AI writes 50% to 90% of new code at most large US software companies, with frontier labs above 90%. Engineers still write the hardest or riskiest parts by hand.
   ifThen: Engineers split their time between steering agents and coding the tricky parts. Fewer people ship more software, mostly by thinning junior hiring.
 - key: nearlyall
   label: Nearly all, people steer
   says: AI writes nearly all code, people decide what to build
   prob: 47
-  prevProb: null
+  prevProb: 47
   desc: AI writes 90% or more of new code at most large US software companies by the end of 2029. People still choose what to build, sign off on designs and own failures.
   ifThen: Hand-written code becomes rare. The job turns into specifying, reviewing and owning systems, teams shrink, and the value of an engineer rests on judgment and domain knowledge.
 - key: handsoff
   label: Agents run the product
   says: Yes, agents build and run products with little human say
   prob: 15
-  prevProb: null
+  prevProb: 15
   desc: At many large software companies, agents decide most design and build choices and ship and operate whole products, with people only setting goals and budgets. Few engineers own any system directly.
   ifThen: Software is made more like electricity is bought. Engineering headcount falls sharply even at growing firms, and the software-engineers broad decline becomes likely.
 anchors:

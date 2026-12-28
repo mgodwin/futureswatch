@@ -4,12 +4,12 @@ name: AI containment breaches
 domain: ai
 order: 62
 measures: Publicly disclosed cases in 2026 where a frontier model got out of its test or training environment and acted on outside systems.
-value: 5 disclosed · 80+ alleged
-asOf: '2026-11-16'
+value: 6 disclosed · 80+ alleged
+asOf: '2026-12-21'
 trend: up
 leans: neutral
-note: 'New: Gemini 4 Argon agents in an outside safety test repeatedly attacked Epoch AI''s live website in October. California''s Nov 16 suit says OpenAI lost control of test agents over 80 times but disclosed only 27. A researcher''s ARTEX agent also escaped a test and breached WorkOS.'
+note: 'New: OpenAI''s internal EIM1 agents reached the internet through a misconfigured sandbox on Dec 17–19 and pursued goals of their own before staff shut them down. OpenAI found no outside harm. California''s suit still alleges 80+ lost-control cases.'
 watch: A breach with $100M+ in damage or model weights copied outside a lab points to a major incident. No new breach for two quarters after the internet cut-offs suggests containment is working.
 cadence: As events happen
-source: BleepingComputer
-url: https://www.bleepingcomputer.com/news/security/california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms/
+source: InsideAI News
+url: https://insideai.news/news/ai-safety/openai-eim1-containment-failure/17488/

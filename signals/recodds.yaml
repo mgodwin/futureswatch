@@ -4,11 +4,11 @@ name: Recession odds (markets)
 domain: markets
 order: 19
 measures: Prediction-market probability of a US recession.
-value: ≈28% for 2027
-asOf: '2026-12-20'
-trend: flat
+value: ≈26% for 2027
+asOf: '2026-12-28'
+trend: down
 leans: neutral
-note: Kalshi, unchanged from a week ago at about 28%. Jobless claims at a 57-year low offset more expected Fed hikes. It resolves on two quarters of falling GDP, not an NBER call.
+note: Kalshi, down from about 28% a week ago after Q3 growth held at 4.3% in the final estimate. Thin trading over the holiday. It resolves on two quarters of falling GDP, not an NBER call.
 watch: 2027 recession odds above 40% point to Hangover. Below 15% supports Steady Climb.
 cadence: Live
 source: Kalshi, via Frenzy Capital

@@ -5,20 +5,20 @@ short: The Russia–Ukraine war at the end of 2029.
 domain: geopolitics
 area: world
 order: 10
-read: Russia and Ukraine made their largest prisoner swap of the war, and US envoys met both sides on policing the holiday truces. Markets give about 14% for a ceasefire of 10 days or more by March and 36% by the end of 2027, up from 33%.
+read: Russia struck Kyiv an hour after the Christmas truce ended and rejected calls to extend it, though two more short truces are set. Polymarket gives about 11% for a ceasefire of 10 days or more by March and 34% by the end of 2027, down from 36%.
 outcomes:
 - key: ceasefire
   label: Durable ceasefire or deal
   says: A ceasefire or deal holds
-  prob: 53
-  prevProb: 52
+  prob: 52
+  prevProb: 53
   desc: Fighting has largely stopped under a ceasefire or settlement.
   ifThen: Lower energy and security risk in Europe, and a reconstruction boom.
 - key: continues
   label: War continues
   says: Still fighting at today's pace
-  prob: 43
-  prevProb: 44
+  prob: 44
+  prevProb: 43
   desc: Active fighting continues at roughly today's intensity.
   ifThen: An ongoing drain on Europe, with periodic escalation scares.
 - key: nato
@@ -29,10 +29,10 @@ outcomes:
   desc: Direct military conflict between NATO and Russia.
   ifThen: 'The Fracture world: a European war and a global economic shock.'
 anchors:
-- who: Al Jazeera
-  what: The Abu Dhabi round produced a prisoner swap but no breakthrough; no next round is set.
-  date: 2026-11
-  url: https://www.aljazeera.com/news/2026/11/17/ukraine-holds-peace-talks-with-us-europe-as-conflict-escalates
+- who: Reuters, via Taipei Times
+  what: Russia hit Kyiv an hour after the 48-hour Christmas truce ended and rejected calls to extend it.
+  date: 2026-12
+  url: https://www.taipeitimes.com/News/front/archives/2026/12/27/2003870153
 - who: White House / RFE/RL
   what: Trump waived nearly all sanctions in the Graham Act on Oct 16, two days before they took effect; Zelensky criticized the move.
   date: 2026-10
@@ -54,9 +54,9 @@ anchors:
   date: 2026-09
   url: https://www.kuow.org/npr-news/2026-09-15/nato-jets-down-drone-in-lithuanian-airspace
 - who: Polymarket
-  what: About 14% for a ceasefire of 10+ days by March 2027 and 36% by the end of 2027.
+  what: About 11% for a ceasefire of 10+ days by March 2027 and 34% by the end of 2027.
   date: 2026-12
-  url: https://www.frenzycap.com/predictions/event/polymarket/russia-x-ukraine-ceasefire-by
+  url: https://polymarket.com/event/russia-x-ukraine-ceasefire-by
 signals:
 - ukraine
 - gpr

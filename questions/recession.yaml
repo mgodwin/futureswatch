@@ -5,19 +5,19 @@ short: The US economy through 2029.
 domain: economy
 area: money
 order: 5
-read: Kalshi's 2027 recession odds rose to about 28% after the Fed hiked to 4.00–4.25% and its officials penciled in two more hikes for 2027. Jobless claims stay near historic lows and unemployment is 4.0%, so the labor market has not cracked.
+read: Kalshi's 2027 recession odds eased to about 26% after Q3 growth held at 4.3% in the final estimate. Core PCE inflation hit a three-year high of 3.4% and markets price about 89% for a January hike, but jobless claims sit at a 57-year low.
 outcomes:
 - key: none
   label: No recession
   says: No recession
-  prob: 48
+  prob: 49
   prevProb: 48
   desc: Growth continues; any slowdown stays shallow.
   ifThen: Rates and yields stay relatively high, and AI investment carries growth.
 - key: mild
   label: Mild recession
   says: A short, mild recession
-  prob: 36
+  prob: 35
   prevProb: 36
   desc: A short downturn; unemployment rises one to two points.
   ifThen: A year or so of layoffs and hiring freezes, followed by rate cuts.
@@ -30,17 +30,17 @@ outcomes:
   ifThen: Deep job losses, falling asset prices and a heavy policy response.
 anchors:
 - who: Kalshi
-  what: About 28% for a US recession in 2027, up from 26% a week earlier; it resolves on two quarters of falling GDP.
+  what: About 26% for a US recession in 2027, down from 28% a week earlier; it resolves on two quarters of falling GDP.
   date: 2026-12
   url: https://www.frenzycap.com/predictions/event/kalshi/KXRECSSNBER-27
-- who: BLS / Kalshi
-  what: November CPI held at 3.7% with core at 2.9%; Kalshi prices about 74% for a January hike.
+- who: BEA / Kalshi
+  what: November core PCE inflation hit 3.4%, a three-year high; Kalshi prices about 88% for a January hike.
   date: 2026-12
-  url: https://unusualwhales.com/news/fed-january-hike-odds-rise-2026-12-12
-- who: BEA, via StockAnalysis
-  what: Q3 real GDP growth was revised up to a 4.3% annual rate from 3.4%, the fastest in three years.
-  date: 2026-11
-  url: https://stockanalysis.com/news/us-gdp-revised-up-q3-2026/
+  url: https://news.kalshi.com/p/fed-interest-rate-odds-january-hike
+- who: BEA, via CEO Economy
+  what: Q3 real GDP growth held at a 4.3% annual rate in the final estimate, the fastest since 2023.
+  date: 2026-12
+  url: https://ceoeconomy.com/article/fed-rate-hike-odds-for-january-surge-to-85-88-after-hot-inflation-stro
 - who: Federal Reserve
   what: Raised its range to 4.00–4.25% on Dec 9 in a 12–0 vote; the median official sees 4.6% by end-2027.
   date: 2026-12

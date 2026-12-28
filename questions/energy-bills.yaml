@@ -5,19 +5,19 @@ short: Whether US residential electricity prices outpace inflation by the end of
 domain: energy
 area: money
 order: 29
-read: Household electricity prices are up about 42% since 2020 against about 30% for all prices, and they are still running ahead of inflation. EIA expects the increase to slow to 2.7% in 2027, but data-center demand and capacity costs in regions like PJM keep pushing the other way.
+read: Household electricity prices are up about 42% since 2020 against about 30% for all prices, and they are still running ahead of inflation. EIA expects the increase to slow to 2.7% in 2027, but PJM's capacity price cleared at its cap again for 2029/30, which keeps pushing bills up.
 outcomes:
 - key: faster
   label: Bills outpace inflation
   says: They rise faster than other prices
-  prob: 55
+  prob: 56
   prevProb: 55
   desc: The CPI electricity index rises at least 3% more than all-items CPI over the three years.
   ifThen: Power bills take a growing bite of household budgets, especially near data-center hubs in Virginia, Pennsylvania, Ohio and Texas. Pressure grows to make data centers pay more of grid costs.
 - key: pace
   label: Keep pace
   says: They rise in line with other prices
-  prob: 32
+  prob: 31
   prevProb: 32
   desc: Electricity prices end within 3% of all-items CPI, either way.
   ifThen: Bills keep rising in dollars but not as a share of income. New solar, batteries and gas roughly match new demand.
@@ -42,9 +42,9 @@ anchors:
   date: 2026-05
   url: https://www.eurekalert.org/news-releases/1128659
 - who: PJM Interconnection
-  what: The 2028/29 capacity auction cleared at the price cap, 6.8 GW short of its target; capacity costs flow into bills.
-  date: 2026-07
-  url: https://marylandmatters.org/2026/07/15/pjm-interconnection-electricity-price-hits-cap-again-in-latest-auction/
+  what: The 2029/30 capacity auction cleared at the $337.83 cap and fell 16.3 GW short; capacity costs flow into bills.
+  date: 2026-12
+  url: https://mgrid.org/2026/12/22/pjms-2029-2030-capacity-auction-clears-at-the-337-83-cap-and-falls-16313-mw-short-of-its-reliability-requirement/
 - who: Historical base rate (BLS CPI, our calculation)
   what: Electricity fell about 8% against all-items CPI from 2010 to 2020, then rose about 10% faster from 2020 to 2026.
   date: 2026-11

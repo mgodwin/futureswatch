@@ -53,6 +53,10 @@ anchors:
   what: 'Resolved NO on Nov 5: AI had not begun meaningfully improving itself by August 2026, on a strict bar of models training more capable successors.'
   date: 2026-11
   url: https://manifold.markets/MaxHarms/will-ai-be-recursively-self-improvi
+- who: Axios (via Crypto Briefing)
+  what: Top labs now ship new models weeks apart, a pace Axios credits to automated AI research; Anthropic says Claude writes over 90% of its merged code.
+  date: 2026-12
+  url: https://cryptobriefing.com/ai-labs-release-models-in-weeks/
 signals:
 - rnd
 - metr

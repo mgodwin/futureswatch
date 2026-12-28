@@ -11,21 +11,21 @@ outcomes:
   label: No checks
   says: No, no new checks to most adults
   prob: 55
-  prevProb: null
+  prevProb: 55
   desc: No federal payment reaches most US adults before the end of 2029. Targeted payments, such as to service members, retirees or the unemployed, and refundable tax credits don't count.
   ifThen: The safety net stays unemployment insurance and existing programs. Talk of AI dividends stays talk.
 - key: checks
   label: One-time checks
   says: Yes, one-time checks, but no basic income
   prob: 41
-  prevProb: null
+  prevProb: 41
   desc: A federal law sends at least $300 per adult to most US adults, once or in a few rounds, as a stimulus, tariff or AI dividend, without creating an ongoing payment.
   ifThen: Checks arrive in a downturn or an election year and help for a few months. The question of an ongoing income floor comes back with the next wave of layoffs.
 - key: ubi
   label: A recurring basic income
   says: Yes, a recurring federal basic income or AI dividend
   prob: 4
-  prevProb: null
+  prevProb: 4
   desc: A federal law creates a recurring payment, at least $1,000 a year and meant to continue, to most US adults, such as a universal basic income or an AI dividend paid from a fund or tax.
   ifThen: A new income floor for everyone, most likely after AI-driven unemployment above 8%. It changes the politics of automation and adds a large, lasting budget cost.
 anchors:

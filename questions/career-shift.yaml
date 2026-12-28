@@ -11,21 +11,21 @@ outcomes:
   label: Stays at the edges
   says: No, only a modest drift at the edges
   prob: 20
-  prevProb: null
+  prevProb: 20
   desc: By fall 2029 computer science enrollment levels off or recovers, vocational two-year enrollment grows under about 5% a year, and registered apprentices stay under about 800,000. Mid-career switching stays near normal.
   ifThen: The 2025–26 swing toward trades looks like a correction after years of pushing everyone to college. AI changes office work without sending many people out of it.
 - key: young
   label: The young shift first
   says: The young shift, mid-career workers mostly stay
   prob: 50
-  prevProb: null
+  prevProb: 50
   desc: Computer science enrollment ends 2029 at least 25% below 2025, vocational, health and teaching programs keep growing faster than four-year degrees, and apprentices pass about 800,000. Few workers past 30 change fields.
   ifThen: A generation picks its first job differently, and the shortage of electricians, HVAC techs and nurses eases. Office fields age, as fewer young people enter them.
 - key: broad
   label: Mid-career switching too
   says: Yes, many mid-career workers switch too
   prob: 30
-  prevProb: null
+  prevProb: 30
   desc: On top of the youth shift, large numbers of office workers over 30 retrain, with adult (25+) vocational enrollment, alternative teacher certification and apprentices all surging, apprentices passing about 1M.
   ifThen: Career changes into hands-on and people-facing work become a mainstream midlife move. Trade pay growth slows as more people compete, and teaching gains a wave of second-career entrants just as school enrollment shrinks.
 anchors:

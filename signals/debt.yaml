@@ -4,12 +4,12 @@ name: US debt stress
 domain: markets
 order: 38
 measures: The federal deficit and demand at long-term Treasury auctions, the pressure behind high yields.
-value: Deficit $2.1T (12-mo) · 30-yr 5.26%
-asOf: '2026-12-11'
-trend: flat
+value: Deficit $2.1T (12-mo) · 30-yr 5.43%
+asOf: '2026-12-24'
+trend: up
 leans: hangover
-note: CBO's 12-month deficit stood at $2.1T through October; no November figure found yet. The 30-year yield closed at 5.26% on Dec 11, down from 5.37% a week earlier. Secondary source.
+note: CBO's 12-month deficit stood at $2.1T through October; no November figure found yet. The 30-year yield closed at 5.43% on Dec 24, up from 5.26% on Dec 11. Secondary source.
 watch: A weak auction or a 30-year yield above 6% points to Hangover. A deficit under $1.5T eases the pressure.
 cadence: Monthly (CBO); auctions weekly
-source: CBO via CRFB; US Treasury via FactIQ
+source: CBO via CRFB; US Treasury via ECM Source
 url: https://www.crfb.org/blogs/12-month-rolling-deficit-21-trillion-october-2026

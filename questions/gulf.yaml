@@ -5,19 +5,19 @@ short: The Iran war and the Strait of Hormuz by the end of 2029.
 domain: geopolitics
 area: world
 order: 11
-read: Iran's Guards said four more tankers exploded around Hormuz on Dec 19, and a Houthi drone hit a gas facility in Jeddah the next day. Brent rose 6% on the week to $90, and no talks are under way.
+read: Projectiles hit tankers near Hormuz and off Jubail on Dec 25–26, Iran says four more ships hit mines, and the Houthis struck a Jeddah power station. Brent held near $91 and no talks are under way, so the conflict simmers without widening.
 outcomes:
 - key: settled
   label: Settled
   says: 'Yes: Hormuz reopens and a ceasefire holds'
-  prob: 44
-  prevProb: 45
+  prob: 43
+  prevProb: 44
   desc: Hormuz reopens and a durable ceasefire or deal holds.
   ifThen: Oil drifts back toward $70–80 and inflation pressure eases.
 - key: simmering
   label: Simmering
   says: On-and-off fighting, with Hormuz closing again and again
-  prob: 39
+  prob: 40
   prevProb: 39
   desc: On-and-off fighting with recurring Hormuz disruptions.
   ifThen: Oil stays volatile and elevated, a lasting drag through inflation.
@@ -25,14 +25,14 @@ outcomes:
   label: Regional war
   says: A wider Gulf war, with oil over $150
   prob: 17
-  prevProb: 16
+  prevProb: 17
   desc: A sustained wider war involving Gulf states, with oil above $150 for months.
   ifThen: An oil shock big enough to tip the world into recession.
 anchors:
-- who: Al Jazeera
-  what: A Houthi drone hit the Khazeen gas facility in Jeddah on Dec 20, after a strike on a Jazan power station.
+- who: Global Oil Shock (UKMTO, Saudi-led coalition)
+  what: Tankers were hit near Hormuz and off Jubail on Dec 25–26, and the Houthis struck a Jeddah power station on Dec 27.
   date: 2026-12
-  url: https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility
+  url: https://globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/
 - who: UK Maritime Trade Operations, via CBS
   what: October is the worst month for attacks on Hormuz shipping since March, with 10 in one week and one ship sunk.
   date: 2026-10

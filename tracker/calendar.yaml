@@ -178,12 +178,6 @@
   event: PJM capacity auction results for 2029/30
   why: A fourth straight clear at the price cap and another shortfall would keep the grid strained.
   url: https://wp.optionbeast.com/2026/12/13/pjms-capacity-auction-closes-tuesday-five-states-tried-to-stop-it/
-- id: 2026-10-12-update
-  date: '2026-12-28'
-  when: Dec 28
-  event: Next Futures Watch update
-  why: Weekly re-check of every signal and the odds.
-  url: null
 - id: 2026-12-29-caseshiller
   date: '2026-12-29'
   when: Dec 29
@@ -200,13 +194,13 @@
   date: '2026-12-31'
   when: Dec 31
   event: Year-end LMArena leaderboard
-  why: Resolves the top-model check; after GPT-6.3 Astra took first place, markets favor OpenAI about 74% and Google about 9%.
+  why: Resolves the top-model check; GPT-6.3 Astra still leads, and markets favor OpenAI about 91% and Google about 9%.
   url: https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026
 - id: 2026-12-31-ukraine-truce
   date: '2026-12-31'
   when: Dec 31–Jan 2
   event: Russia–Ukraine New Year truce
-  why: Whether the first agreed truce holds tests the odds of a longer ceasefire.
+  why: Russia hit Kyiv as soon as the Christmas truce ended; whether this one holds tests the odds of a longer ceasefire.
   url: https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold
 - id: 2027-01-03-congress
   date: '2027-01-03'
@@ -214,18 +208,30 @@
   event: New Congress sworn in
   why: The midterm result takes effect; sets the agenda on AI, trade and the budget.
   url: null
+- id: 2026-10-12-update
+  date: '2027-01-04'
+  when: Jan 4, 2027
+  event: Next Futures Watch update
+  why: Weekly re-check of every signal and the odds.
+  url: null
+- id: 2027-01-07-ukraine-truce
+  date: '2027-01-06'
+  when: Jan 6–8, 2027
+  event: Russia–Ukraine Orthodox Christmas truce
+  why: The third two-day holiday truce; Russia has rejected calls to extend them.
+  url: https://www.taipeitimes.com/News/front/archives/2026/12/27/2003870153
 - id: 2027-01-08-jobs
   date: '2027-01-08'
   when: Jan 8, 2027
   event: December jobs report
   why: Unemployment and payrolls ahead of the January Fed meeting.
   url: https://www.bls.gov/schedule/news_release/empsit.htm
-- id: 2027-01-15-truce
+- id: 2027-01-10-entity-rule
   date: '2027-01-10'
   when: Jan 10, 2027
-  event: US–China tariff truce expires
-  why: Trump and Xi met at the G20 on Dec 14–15 but set no extension; a lapse would be a major Taiwan and trade signal.
-  url: https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/092426-us-says-trade-truce-with-china-extended-till-jan-10-2027-ahead-of-trump-xi-meet
+  event: US pause on the blacklist subsidiaries rule ends
+  why: The trade-truce extension may not cover it; letting it lapse alongside new chip curbs would strain US–China ties.
+  url: https://stockanalysis.com/news/us-china-extend-trade-truce-july-2027/
 - id: 2027-01-13-cpi
   date: '2027-01-13'
   when: Jan 13, 2027
@@ -254,7 +260,7 @@
   date: '2027-01-27'
   when: Jan 26–27, 2027
   event: Fed rate decision
-  why: Markets price about 74% for another hike; resolves the January Fed check.
+  why: Markets price about 89% for another hike; resolves the January Fed check.
   url: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 - id: 2027-03-31-ascend
   date: '2027-03-31'
@@ -268,6 +274,12 @@
   event: Starcloud-2 launch
   why: The first orbital satellite built for both AI training and inference.
   url: https://siliconangle.com/2026/08/21/starcloud-raises-250m-to-build-ai-data-centers-in-orbit/
+- id: 2027-01-15-truce
+  date: '2027-07-10'
+  when: Jul 10, 2027
+  event: US–China tariff truce expires
+  why: Extended six months on Dec 23 from Jan 10; a lapse would be a major Taiwan and trade signal.
+  url: https://stockanalysis.com/news/us-china-extend-trade-truce-july-2027/
 - id: 2027-12-01-artemis
   date: '2027-12-01'
   when: Late 2027

@@ -5,19 +5,19 @@ short: US grid stress from data-center demand by the end of 2029.
 domain: energy
 area: tech
 order: 7
-read: During July's record peak, PJM came within one step of cutting power to large loads, and the 2028/29 capacity shortfall says the squeeze is structural. Congress passed a permitting overhaul on Dec 1 that speeds transmission and makes data centers pay for their own power.
+read: PJM's 2029/30 auction fell 16.3 GW short at the price cap, more than double the prior shortfall, so the squeeze is growing. No grid operator has yet cut power to data centers in an emergency, and Congress passed a permitting overhaul on Dec 1 that makes data centers pay for their own power.
 outcomes:
 - key: keepsup
   label: Grid keeps up
   says: Yes, with modest price rises
-  prob: 31
+  prob: 30
   prevProb: 31
   desc: No forced cuts to large loads; prices rise modestly.
   ifThen: Gas, solar, batteries and restarts fill the gap, and AI growth isn't power-limited.
 - key: strained
   label: Strained
   says: Strained, with emergency cutoffs to data centers
-  prob: 44
+  prob: 45
   prevProb: 44
   desc: At least one grid operator actually cuts power to data centers in an emergency, and prices spike in hot spots.
   ifThen: Higher bills in places like the PJM region and Texas, and local pushback against data centers.
@@ -30,9 +30,9 @@ outcomes:
   ifThen: Power becomes the binding limit on AI, and blackouts force emergency policy.
 anchors:
 - who: PJM Interconnection
-  what: The 2028/29 capacity auction cleared at the price cap and came in 6.8 GW short of its target.
-  date: 2026-07
-  url: https://marylandmatters.org/2026/07/15/pjm-interconnection-electricity-price-hits-cap-again-in-latest-auction/
+  what: The 2029/30 capacity auction cleared at the $337.83 cap and fell 16.3 GW short, up from 6.8 GW for 2028/29.
+  date: 2026-12
+  url: https://mgrid.org/2026/12/22/pjms-2029-2030-capacity-auction-clears-at-the-337-83-cap-and-falls-16313-mw-short-of-its-reliability-requirement/
 - who: US Department of Energy
   what: Emergency orders in May and June let PJM cut large loads with backup power as a last step before rolling blackouts.
   date: 2026-07

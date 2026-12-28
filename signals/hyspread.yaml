@@ -4,12 +4,12 @@ name: Junk bond spread
 domain: markets
 order: 96
 measures: Extra yield investors demand to hold US high-yield corporate bonds over Treasuries, in percentage points.
-value: 3.71 pts
-asOf: '2026-12-17'
-trend: flat
+value: 3.55 pts
+asOf: '2026-12-23'
+trend: down
 leans: neutral
-note: Jumped to 3.89 points on Dec 16, then eased to 3.71 as CoreWeave closed a $4.3B investment-grade loan. Up from 3.30 a month ago and still low by history. Secondary source mirroring FRED.
+note: Eased to 3.55 points by Dec 23 from a 3.89 peak on Dec 16, as AI credit worries calmed. Still above 3.30 a month ago and low by history. Secondary source mirroring FRED.
 watch: A spread above 5 points points to Hangover or recession. Back under 3 says credit markets see no strain.
 cadence: Daily
 source: ICE BofA index, via Equibles
-url: https://equibles.com/economicdata/bamlh0a0hym2/2026-12-18
+url: https://equibles.com/economicdata/bamlh0a0hym2/2026-12-23
