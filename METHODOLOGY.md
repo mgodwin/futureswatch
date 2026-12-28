@@ -41,6 +41,7 @@ Some questions don't feed the worlds directly but must stay consistent with othe
 - `us-debt` Debt crisis is weighed in `recession` (Severe or stagflationary) and `housing` (Sharp drop).
 - `us-transfer` Constitutional crisis is the US-strain axis in FRAME.md and is weighed in Dystopia.
 - `delivery-drones` stays consistent with `drivers`: a Driving jobs fall broadly path needs drones at the dent or big-bite level or a robotaxi and driverless-truck surge.
+- `mortgage-pause`, `retirement-access` and `cash-payments` stay consistent with `recession` and `ai-jobs`: each is scored mostly as the chance of a severe downturn (unemployment above 7%) times the chance Washington responds that way, so a rise in Severe or Mass disruption moves them up. `cash-payments` A recurring basic income stays at or below `inequality` An income floor appears.
 
 ## The sci-fi lens
 

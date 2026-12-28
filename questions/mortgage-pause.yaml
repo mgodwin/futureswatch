@@ -1,0 +1,44 @@
+id: mortgage-pause
+tracking: active
+title: Will the government let people pause their mortgages?
+short: Whether Washington gives homeowners a nationwide right to pause mortgage payments in a downturn, as it did in 2020, by the end of 2029.
+domain: economy
+area: money
+order: 40
+read: Unemployment is 4.0%, and homeowners who lose a job can already ask their servicer for hardship forbearance, but approval isn't automatic. The only nationwide right to pause came in the 2020 pandemic; the deeper 2008 crash brought loan modifications instead, so a pause probably needs unemployment well above 7%, which Kalshi gives 28% before 2030.
+outcomes:
+- key: pause
+  label: A national pause
+  says: Yes, homeowners get a right to pause payments
+  prob: 13
+  prevProb: null
+  desc: A federal law, or an order from FHFA, HUD, VA or USDA, lets borrowers with federally backed mortgages (most US home loans) pause payments for at least six months on request, simply by stating a hardship, nationwide and not just in disaster areas. Missed payments can still be owed later.
+  ifThen: Foreclosures stay low through the downturn and home prices fall less than jobs would suggest. The bill comes due later, as deferred payments tacked onto the loan.
+- key: case-by-case
+  label: Case-by-case relief only
+  says: No, relief stays case by case
+  prob: 87
+  prevProb: null
+  desc: No nationwide right to pause. Homeowners rely on existing servicer hardship programs, loan modifications and disaster-area relief.
+  ifThen: In a bad downturn, laid-off homeowners must apply and qualify one by one, and foreclosures rise with unemployment, as after 2008.
+anchors:
+- who: CARES Act (via Consumer Financial Protection Bureau)
+  what: In 2020, borrowers with federally backed mortgages got a legal right to up to 360 days of forbearance on request, later extended to as long as 18 months; about 7 million borrowers used forbearance.
+  date: 2022-03
+  url: https://files.consumerfinance.gov/f/documents/cfpb_characteristics-of-mortgage-borrowers-during-covid-19-pandemic_report_2022-03.pdf
+- who: Kalshi market
+  what: 28% that US unemployment tops 7% at some point before 2030, 41% for 6%. The level at which a national pause becomes politically likely.
+  date: 2026-12
+  url: https://kalshi.com/markets/kxu3max/how-high-will-unemployment-get-before-2030/kxu3max-30
+- who: Historical base rate
+  what: Of the last two deep downturns, only 2020 brought a nationwide pause. In 2008–2010, with unemployment at 10%, Washington offered loan modifications (HAMP) instead, and millions of homes were foreclosed.
+  date: 2020-03
+  url: null
+- who: FHA and Fannie Mae servicing rules (via CrowdfundedWealth)
+  what: Borrowers can already request hardship forbearance of up to 12 months on FHA and Fannie Mae loans, but servicers must approve it.
+  date: 2026-11
+  url: https://www.crowdfundedwealth.com/articles/mortgage-forbearance-loan-modification-2026-fha-va-fannie-rules-cfpb
+signals:
+- unemp
+- claims
+- payrolls
