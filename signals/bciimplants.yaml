@@ -1,0 +1,15 @@
+id: bciimplants
+tracking: active
+name: Neuralink implant patients
+domain: health
+order: 112
+measures: Number of people who have received Neuralink's N1 brain implant, the largest US brain-computer interface program, as reported by Neuralink or major outlets.
+value: ≈26
+asOf: 2026-11
+trend: up
+leans: neutral
+note: Fortune counted about 26 users in November 2026, up from seven a year earlier; a fan-run tracker counts at least 38 by December. All have paralysis, ALS or stroke. A 20-patient pivotal ALS trial was cleared in late 2026.
+watch: Pivotal enrollment complete and an FDA filing by 2028 raises the Implants for paralysis outcome on brain-augmentation. Any implant in a healthy volunteer, or a memory indication, raises the boost outcomes. A trial halt for safety lowers both.
+cadence: Irregular (company updates)
+source: Fortune
+url: https://fortune.com/2026/11/21/elon-musk-neuralink-synchron-brain-implant-race-ai-mental-privacy/
