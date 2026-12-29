@@ -16,8 +16,8 @@ sections:
   text: This is the least settled area. The best guess is that the AI boom goes through a sharp correction and recovers, with a recession about as likely as not. Home prices roughly hold in real terms, with a slow slide nearly as likely. Investors most likely keep buying US debt calmly, though bond scares are a real risk. Electricity bills probably outpace inflation, and the gains from AI mostly go to owners, with no new income floor. If a downturn comes, one-time checks are the likeliest federal response, about two in five by 2029, while a penalty-free 401(k) raid, a national mortgage pause or a permanent basic income are long shots.
   questions: [ai-boom, recession, housing, us-debt, energy-bills, inequality, cash-payments, retirement-access, mortgage-pause]
 - area: health
-  text: Medicine moves forward incrementally. A few AI-discovered drugs may be approved, but a wave of cures by 2029 is unlikely. Nothing slows human aging yet, and life expectancy is about as likely to stall as to rise. A pandemic on the scale of COVID is unlikely in any given few years.
-  questions: [medicine, longevity, pandemic]
+  text: Medicine moves forward incrementally. A few AI-discovered drugs may be approved, but a wave of cures by 2029 is unlikely. Nothing slows human aging yet, and life expectancy is about as likely to stall as to rise. Brain implants most likely stay in trials, though one for paralysis could be approved; a proven memory boost for healthy people is a long shot, so the everyday memory aid is AI. A pandemic on the scale of COVID is unlikely in any given few years.
+  questions: [medicine, longevity, brain-augmentation, pandemic]
 - area: tech
   text: Smart glasses become a real product category but not an everyday one. Fusion most likely doesn't reach net energy in a power-plant-style machine before 2030, though about a one-in-three chance says it does. The power grid is strained by AI data centers, and data centers in orbit stay at the demo stage.
   questions: [xr-glasses, fusion, power-grid, orbital-compute]

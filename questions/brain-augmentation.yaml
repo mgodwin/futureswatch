@@ -1,0 +1,69 @@
+id: brain-augmentation
+tracking: active
+title: Will we get brain boosts like better memory?
+short: The furthest that brain implants and memory-boosting devices get in the US by the end of 2029, from still experimental to proven boosts for healthy people.
+domain: health
+area: health
+order: 47
+read: No brain implant is on the US market yet; Neuralink's roughly 26 to 30-plus patients, all with paralysis or ALS, use theirs to control devices, and its first pivotal trial of 20 ALS patients was cleared in late 2026. Memory boosts are still lab results, and the biggest test of a home memory device, Cognito's 673-person Alzheimer's trial, missed its main goal in November 2026.
+outcomes:
+- key: experimental
+  label: Still experimental
+  says: No, implants and memory boosts stay in trials
+  prob: 53
+  prevProb: null
+  desc: By the end of 2029 the FDA has not authorized (approved, De Novo or humanitarian exemption) any permanent brain-computer interface, and no device or drug is authorized to improve memory. Temporary recording electrodes don't count.
+  ifThen: Implants stay in trials of a few dozen patients each, and stimulation headsets stay unproven wellness gadgets. For most people the only memory upgrade is AI that remembers things for them.
+- key: paralysis
+  label: Implants for paralysis
+  says: Implants reach paralyzed patients, not memory
+  prob: 27
+  prevProb: null
+  desc: The FDA authorizes at least one permanent brain-computer interface to restore communication or movement, such as for ALS or spinal cord injury, but nothing is authorized or proven to boost memory.
+  ifThen: Brain implants become a real, if rare and costly, medical product, with insurers and Medicare deciding who pays. Talk of implants for healthy people grows louder, but no healthy person can get one.
+- key: memory
+  label: Memory help for patients
+  says: Yes, for patients with memory loss
+  prob: 12
+  prevProb: null
+  desc: The FDA authorizes a device, implanted or not, to treat memory loss or cognitive decline in a condition such as Alzheimer's or brain injury, but no boost is proven in healthy people.
+  ifThen: Memory devices start reaching people with dementia or brain injuries, much as hearing aids did. Healthy people buy unapproved look-alikes, and regulators debate off-label use.
+- key: healthy
+  label: Proven boost for healthy people
+  says: Yes, even healthy people get a proven boost
+  prob: 8
+  prevProb: null
+  desc: A sham-controlled, pre-registered trial of at least 200 healthy adults shows a device, implant or drug improves working memory or recall with benefits lasting at least a month, and an independent trial confirms it. This applies whatever the FDA has authorized.
+  ifThen: Cognitive enhancement becomes a real consumer and workplace question. Expect fights over fairness, testing in schools and pressure on workers to use it, and a market that runs ahead of the evidence.
+anchors:
+- who: Fortune
+  what: About 26 people use Neuralink's implant, all severely disabled; no brain implant is on the US market yet.
+  date: 2026-11
+  url: https://fortune.com/2026/11/21/elon-musk-neuralink-synchron-brain-implant-race-ai-mental-privacy/
+- who: Singularity Hub
+  what: FDA cleared Neuralink's 20-patient pivotal ALS trial, its last major step before seeking approval; Synchron's trials are paused for a redesign.
+  date: 2026-12
+  url: https://singularityhub.com/2026/12/07/fda-approves-pivotal-clinical-trial-for-neuralinks-brain-computer-interface/
+- who: Metaculus forecasters
+  what: Median date for FDA letting Neuralink sell its implant is December 2032, with the early end near late 2029.
+  date: 2026-12
+  url: https://www.metaculus.com/questions/4966/when-will-the-us-fda-grant-neuralink-permission-to-sell-and-implant-a-brain-machine-interface-device-into-general-consumers
+- who: Manifold forecasters
+  what: 21% that Neuralink releases a mass-market commercial implant by 2030.
+  date: 2026-12
+  url: https://manifold.markets/lukalotl/will-neuralink-release-a-mass-marke
+- who: Cognito Therapeutics HOPE trial (via Neurology Live)
+  what: Its 40 Hz light-and-sound device missed its main goal in 663 Alzheimer's patients; mild cases looked better, and a De Novo filing is being weighed.
+  date: 2026-11
+  url: https://www.neurologylive.com/view/spectris-misses-primary-end-point-pivotal-hope-trial-alzheimer-disease
+- who: Nia Therapeutics
+  what: FDA breakthrough designation for a closed-loop implant for memory loss after brain injury; first-in-human study still to come.
+  date: 2026-03
+  url: https://www.yahoo.com/news/articles/nia-therapeutics-plans-fih-memory-122224624.html
+- who: Reinhart lab (Nature Neuroscience, via STAT)
+  what: Four days of mild scalp stimulation improved word recall in 120 older adults, with most of the gain lasting a month; not yet independently replicated at scale.
+  date: 2022-08
+  url: https://www.statnews.com/2022/08/22/brain-stimulation-electricity-boosts-short-and-long-term-memory/
+signals:
+- bciimplants
+- dailyai
