@@ -1,0 +1,15 @@
+id: aiwork
+tracking: active
+name: Paid work for AI
+domain: jobs
+order: 111
+measures: Pay to people who train, test and do tasks for AI, using Mercor's daily payouts to experts as the main gauge, converted to full-time job equivalents.
+value: ≈$4M/day · ≈5,500 FTE
+asOf: 2026-11
+trend: up
+leans: neutral
+note: Mercor says it pays experts over $4M a day at about $90 an hour, roughly 5,500 full-time jobs. Sign-ups dwarf the work, with 5M on Mercor, 900,000 on Scale's Outlier and 590,000 on RentAHuman, and contractors report falling pay. Company figures.
+watch: Work for AI worth 100,000+ full-time jobs by 2028 makes the gain outcome of ai-job-creation more likely. Payouts that stall or fall, or rates dropping under about $40 an hour, point to it staying a niche.
+cadence: Irregular (company announcements; checked monthly)
+source: Mercor, via AI Work Expert
+url: https://www.aiworkexpert.com/blog/human-data-industry-2026

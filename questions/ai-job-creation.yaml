@@ -1,0 +1,67 @@
+id: ai-job-creation
+tracking: active
+title: Will AI create enough new jobs to offset the ones it takes?
+short: Whether, by the end of 2029, AI's new jobs, including paid work training, testing and running errands for AI, make up for the US jobs it removes or stops being created.
+domain: economy
+area: work
+order: 46
+read: Estimates disagree. LinkedIn counts about 1.3 million new AI roles worldwide and Moody's reportedly finds AI added about 800,000 more US jobs than it automated, but economist Gad Levanon puts jobs displaced or never created closer to 4 million, and AI-exposed payrolls are slipping. Paid work for AI itself is real but small; Mercor's payouts work out to only about 5,500 full-time jobs.
+outcomes:
+- key: gain
+  label: More jobs than it takes
+  says: Yes, AI adds more jobs than it removes
+  prob: 22
+  prevProb: 22
+  desc: By late 2029 the weight of published estimates (Fed, BLS-based research, Moody's, Goldman Sachs, Brookings) puts AI's net effect on US jobs since late 2022 at a gain of more than 1 million. New work includes AI building and deployment, data centers and power, and paid work training, testing and serving AI.
+  ifThen: The optimists' pattern from past technologies repeats. The fight shifts to who gets the new jobs and whether laid-off office workers can reach them.
+- key: offset
+  label: Roughly even, different work
+  says: Roughly, but the new jobs are different work
+  prob: 43
+  prevProb: 43
+  desc: Estimates of the net effect fall within about 1 million either way. Headcount roughly holds, but many new jobs are in different places, need different skills or pay less than the ones lost.
+  ifThen: Totals look calm while particular groups, like junior office workers, take the hit. Retraining, wage insurance and job-quality debates matter more than mass unemployment.
+- key: short
+  label: Losses outrun new jobs
+  says: No, AI takes over 1 million more jobs than it adds
+  prob: 35
+  prevProb: 35
+  desc: The weight of estimates puts the net loss above 1 million US jobs, counting jobs displaced and jobs firms stopped creating. Work done for AI stays a small, low-paid gig niche as AI learns those tasks too.
+  ifThen: A slowly shrinking labor force can mask it at first, but the next recession exposes it. Pressure builds for AI taxes, hiring incentives and income support.
+anchors:
+- who: Moody's Analytics (via CNBC, secondhand)
+  what: Reportedly estimates AI has added over 800,000 more US jobs than it automated since late 2022. Not found in Moody's own research.
+  date: 2026-12
+  url: https://explainx.ai/blog/ai-labor-market-not-killing-jobs-evercore-moodys-adp-gallup-cnbc-december-2026
+- who: Gad Levanon (via Fortune)
+  what: Finance, information and business services have 1.5M to 2.6M fewer jobs than trend; AI is creating far too few jobs to offset that.
+  date: 2026-12
+  url: https://fortune.com/2026/12/24/economists-late-ai-jobs-still-underestimating-gad-levanon/
+- who: LinkedIn (via World Economic Forum)
+  what: AI has added about 1.3 million new roles worldwide in two years, such as AI engineers and data annotators, plus 600,000 data center jobs.
+  date: 2026-01
+  url: https://weforum.org/stories/2026/01/ai-has-already-added-1-3-million-new-jobs-according-to-linkedin-data/
+- who: Moody's
+  what: From 2023 to 2025, US data scientist jobs rose 37% while data-entry jobs fell 18% and customer service jobs 9%. Unemployment is a poor gauge of AI.
+  date: 2026-11
+  url: https://www.secureworld.io/hubfs/documents/Moodys_Outlook_AI_Global_30Nov2026.pdf
+- who: Mercor
+  what: Pays experts over $4M a day at about $90 an hour on average, roughly 5,500 full-time jobs. Company figures, via AI Work Expert.
+  date: 2026-11
+  url: https://www.aiworkexpert.com/blog/human-data-industry-2026
+- who: RentAHuman (via Built In)
+  what: About 590,000 people signed up to do physical tasks for AI agents, against about 11,300 open tasks and 5,500 filled.
+  date: 2026-03
+  url: https://builtin.com/articles/what-is-rentahuman
+- who: World Economic Forum
+  what: Expects 170M jobs created and 92M displaced worldwide by 2030, a net gain of 78M, across all forces, not AI alone.
+  date: 2025-01
+  url: https://www.weforum.org/publications/the-future-of-jobs-report-2025/
+signals:
+- aiwork
+- payrolls
+- techjobs
+- canaries
+- ailayoffs
+- aiadoption
+- unemp

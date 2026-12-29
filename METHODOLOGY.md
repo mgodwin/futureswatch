@@ -42,6 +42,7 @@ Some questions don't feed the worlds directly but must stay consistent with othe
 - `us-transfer` Constitutional crisis is the US-strain axis in FRAME.md and is weighed in Dystopia.
 - `delivery-drones` stays consistent with `drivers`: a Driving jobs fall broadly path needs drones at the dent or big-bite level or a robotaxi and driverless-truck surge.
 - `ai-written-code`, `ai-code-review` and `career-shift` stay consistent with `software-engineers` and `ai-jobs`: Agents run the product or People only audit makes a software-engineers Broad decline more likely, and `career-shift` Mid-career switching rises with `ai-jobs` Mass disruption, though it can run higher because people switch on expectations as well as job losses.
+- `ai-job-creation` stays consistent with `ai-jobs` and `permanent-underclass`: Losses outrun new jobs can coexist with `ai-jobs` Significant but absorbed while a shrinking labor force masks it, but `ai-jobs` Mass disruption implies it, and More jobs than it takes makes `permanent-underclass` Displaced workers are reabsorbed more likely.
 - `mortgage-pause`, `retirement-access` and `cash-payments` stay consistent with `recession` and `ai-jobs`: each is scored mostly as the chance of a severe downturn (unemployment above 7%) times the chance Washington responds that way, so a rise in Severe or Mass disruption moves them up. `cash-payments` A recurring basic income stays at or below `inequality` An income floor appears.
 
 ## The sci-fi lens
