@@ -670,7 +670,7 @@ footer p { margin: 0 0 6px; }
   }
 
   // Home order: everyday-life questions first. Any question not listed follows in file order.
-  var HOME_ORDER = ["housing", "ai-jobs", "permanent-underclass", "software-engineers", "ai-written-code", "ai-code-review", "career-shift", "energy-bills", "cost-of-living", "recession", "cash-payments", "retirement-access", "mortgage-pause", "drivers", "delivery-drones", "higher-ed",
+  var HOME_ORDER = ["housing", "ai-jobs", "permanent-underclass", "ai-job-creation", "software-engineers", "ai-written-code", "ai-code-review", "career-shift", "energy-bills", "cost-of-living", "recession", "cash-payments", "retirement-access", "mortgage-pause", "drivers", "delivery-drones", "higher-ed",
     "medicine", "longevity", "brain-augmentation", "creative-work", "ai-capability", "ai-boom", "inequality", "xr-glasses", "humanoid-robots", "ai-race", "ai-self-improvement",
     "ai-loss-of-control", "power-grid", "taiwan", "pandemic", "ai-cyber", "ai-control", "us-china-ai", "fusion", "climate", "ukraine", "gulf", "us-power", "orbital-compute"];
   function homeRank(q) { var i = HOME_ORDER.indexOf(q.id); return i < 0 ? 1000 + num(q.order) : i; }
